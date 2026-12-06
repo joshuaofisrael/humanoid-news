@@ -35,10 +35,12 @@ Append an object to `content/articles.json` (newest order is handled automatical
  "publish_at":"2026-10-29T11:00:00+00:00",
  "image":{ ... see below ... }}
 ```
+Topic hubs in `build.py` (`HUB_DEFS`) stay indexable only when a hub matches at least three stories. A hub that matches exactly one story is still written, with `noindex`, and it is left off the topics index and the sitemap.
+
 `publish_at` is optional. When it is set (ISO-8601, UTC), `build.py` keeps the article out of the site until that instant. The GitHub Actions workflow `.github/workflows/publish-scheduled.yml` runs at 11:05, 15:05 and 19:05 UTC, rebuilds, and commits `docs/` only if a due article is not on the site yet. On 29 October 2026 London is UTC+0, so those runs are five minutes after 11:00, 15:00 and 19:00 UK time, late enough that the post is due and not early. Preview a later clock locally with `PUBLISH_AS_OF=2026-10-29T19:30:00+00:00 python3 build.py` (do not commit that preview output).
 **Editorial rules (mandatory; also shown on /standards.html):**
 1. **Fetch the real sources first** (open every URL; don't rely on search snippets). Every fact, number, date and quote must appear in a cited source. Use the source's publication date (not an estimate) and the event date as stated.
-2. Prefer primary sources (company/regulator release, filing) plus one reputable outlet. Say who said it: "according to X", "X said", "the company says". Mark company claims as the company's own.
+2. Prefer primary sources (company/regulator release, filing, research paper, or a first party demonstration) plus one reputable outlet. When one of those exists, cite it ahead of a post on X or an aggregator rewrite. Say who said it: "according to X", "X said", "the company says". Mark company claims as the company's own. The public byline is `Humanoid Beat editorial team` (set as `BYLINE` in `build.py`). Do not use a personal name.
 3. Original wording; never copy or closely paraphrase a source. At most one brief quote (about 15 words or fewer), attributed.
 4. No stated or implied wrongdoing, fault or incompetence about any named person or company unless an authoritative source says it, and then attribute it. No speculation about individuals.
 5. Opinion/analysis/speculation goes only in `analysis` (rendered under an "Analysis" label). Never mix it into `body`. If it isn't in a source and isn't labelled analysis, leave it out. When in doubt, leave it out.
