@@ -2,6 +2,11 @@
 
 > Independent, answer-first news on humanoid robots: Tesla Optimus, Figure, Agility, Boston Dynamics, Unitree, 1X and more.
 
+## Guides
+- [How a humanoid robot walks, grips and stays upright](https://humanoidbeat.com/guides/how-a-humanoid-robot-works.html): Balance, joints, batteries and hands, using the spec sheets Unitree, Boston Dynamics, Agility and 1X have actually published.
+- [Humanoid makers: prices, pilots and targets they have published](https://humanoidbeat.com/guides/humanoid-makers-what-they-have-published.html): Who has a public price, who has a named customer and a task, and who has only an executive target. Figures are the companies' own.
+- [How to read a humanoid robot pilot announcement](https://humanoidbeat.com/guides/how-to-read-a-humanoid-pilot-announcement.html): Place, task, robot count, clock and speaker: a way to read humanoid pilot claims, with GXO, AGCO, Føtex, Schaeffler and Foxconn as examples.
+
 ## Articles
 - [NVIDIA just open-sourced the motion engine behind its humanoid stack, and it runs a Unitree G1 in real time](https://humanoidbeat.com/news/nvidia-motionbricks-open-source-real-time-motion-model-unitree-g1-soma.html): NVIDIA Research has released MotionBricks, a real-time generative motion model with pretrained Unitree G1 and SOMA human models, under Apache 2.0 code. NVIDIA says it is now part of GR00T Whole-Body Control.
 - [This humanoid carries 200 pounds through rain and snow, and its maker won't rule out arming it](https://humanoidbeat.com/news/foundation-phantom-mkii-humanoid-200-lb-payload-ip67-cortex-ii-military.html): San Francisco start-up Foundation Future Industries has unveiled Phantom MKII, a 6ft, 195lb humanoid it says carries 200lb, is rated IP67 and runs 4-6 hours. Its CEO says the company would consider arming robots if the US military asked.
@@ -143,7 +148,7 @@
 
 ## About
 - [About](https://humanoidbeat.com/about.html)
-- [Editorial standards](https://humanoidbeat.com/standards.html)
+- [Editorial policy](https://humanoidbeat.com/standards.html)
 - [Corrections](https://humanoidbeat.com/corrections.html)
 - [Contact](https://humanoidbeat.com/contact.html)
 - [Image policy](https://humanoidbeat.com/image-policy/)
