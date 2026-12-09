@@ -5,7 +5,7 @@ Run:  python3 build.py        (needs Pillow; cairosvg only for the site icons)
 Content: content/articles.json   Source images: src-img/   Output: docs/ (GitHub Pages)
 See README.md for the daily routine (adding articles, images, 'why it's trending' posts).
 """
-import json, os, html, datetime, shutil, re
+import json, os, html, datetime, shutil, re, importlib.util
 
 # ---------------------------------------------------------------- config
 SITE_URL = "https://humanoidbeat.com"  # <-- ONLY place to change the domain
@@ -21,6 +21,23 @@ OUT = "docs"; ASSET_VER = "9"
 TODO_IMAGES = []
 SAME_AS = ["https://x.com/TheCharismaCat1"]  # verified real profiles only (Tech Beat Daily on X, the news account that posts HumanoidBeat stories)
 A = json.load(open("content/articles.json", encoding="utf-8"))
+
+def _load_content(mod_name):
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "content", mod_name + ".py")
+    spec = importlib.util.spec_from_file_location(mod_name, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+_ADDENDA = dict(_load_content("addenda").ADDENDA)
+_ADDENDA.update(_load_content("addenda_b").ADDENDA_B)
+_PAGES = _load_content("pages_extra")
+_GUIDES = _load_content("guides")
+for _a in A:
+    _extra = _ADDENDA.get(_a["slug"])
+    if _extra:
+        _a["body"] = list(_a["body"]) + list(_extra)
+        _a["updated"] = "2026-12-09"
 # ---- LEGAL-HOLD GATE (Joshua's global rule, 27 Oct 2026; see legal_gate.py + README). Fails closed: if the gate
 # cannot run, the build stops and nothing deploys. HOLD_REVIEW items are removed here and never rendered.
 import legal_gate
@@ -507,6 +524,7 @@ FAQ = [
     ("Is anything on HumanoidBeat investment advice?", "No. Articles about funding rounds or listed companies report what was announced. They are not recommendations to buy, sell or hold any security."),
 ]
 FAQ_LINKS = {"What happens if you get something wrong?": ' See the <a href="corrections.html">corrections policy</a>.', "How can I contact HumanoidBeat?": ' Go to the <a href="contact.html">contact page</a>.', "Where do your facts come from?": ' Read our <a href="standards.html">editorial standards</a>.'}
+sections += _PAGES.HOME_GUIDES
 sections += '<section class="sec faq" id="faq"><div class="w prose"><h2 class="sh">Frequently asked questions</h2>' + "".join(f'<details><summary><h3>{esc(q)}</h3></summary><p>{esc(ans)}{FAQ_LINKS.get(q, "")}</p></details>' for q, ans in FAQ) + "</div></section>"
 FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in FAQ]}
 hero = (f'<section class="hero hero-photo"><picture><source type="image/webp" srcset="img/hero-1200.webp 1200w, img/hero-1920.webp 1920w" sizes="100vw">'
@@ -610,6 +628,13 @@ legal = {
 "privacy.html": ("Privacy Policy", f"<h1>Privacy Policy</h1><p>This policy explains how {L}, operator of {NAME}, handles information.</p><h2>What we collect</h2><p>{analytics}Our hosting provider may log standard technical data (such as IP address and browser type) for security and operations. If you contact us through the contact form, your name, email address and message are sent by email to the site owner via the FormSubmit.co form service, and we keep them only to respond.</p><h2>Google Analytics 4</h2><p>We use Google Analytics 4, a web analytics service provided by Google, to understand how visitors use this site. It collects information such as pages viewed, time on page, referring site, approximate location (country or city, derived from IP address, which Google Analytics 4 does not store), device, browser and operating system. Where you consent, it sets first-party cookies (such as _ga and _ga_*) to distinguish visits. Analytics and advertising storage are set to denied by default using Google Consent Mode, and analytics cookies are only set after you give consent through the consent choice delivered by Google; without consent, Google may receive limited cookieless signals. Learn how Google uses data at <a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>. You can opt out of Google Analytics with the <a href=\"https://tools.google.com/dlpage/gaoptout\" rel=\"noopener\">Google Analytics opt-out browser add-on</a>.</p><h2>Advertising</h2><p>This site uses Google AdSense. Google and its advertising partners use cookies and similar technologies to serve and measure ads, including ads based on your previous visits to this or other websites. You can learn how Google uses data from sites that use its services, and manage ad personalisation, at <a href=\"https://policies.google.com/technologies/ads\" rel=\"noopener\">policies.google.com/technologies/ads</a>. Visitors in the EU and UK are shown a consent choice delivered by Google. We do not run a separate consent banner.</p><h2>Google advertising cookies and your choices</h2><p>Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google’s use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href=\"https://adssettings.google.com/\" rel=\"nofollow noopener\">Google Ads Settings</a>. Alternatively, you can opt out of a third-party vendor’s use of cookies for personalized advertising at <a href=\"https://www.aboutads.info/choices/\" rel=\"nofollow noopener\">aboutads.info/choices</a>. For more information, see <a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"nofollow noopener\">how Google uses information from sites or apps that use its services</a>.</p><h2>Sharing</h2><p>We do not sell personal information.</p><h2>Your rights</h2><p>You may request access to or deletion of information you sent us through our <a href=\"contact.html\">contact page</a>.</p><h2>Governing law</h2><p>This policy is governed by the laws of the State of Florida, USA.</p>"),
 "disclaimer.html": ("Disclaimer", f"<h1>Disclaimer</h1><p>Content on {NAME} is for general information only and is not investment, legal or professional advice. We work to verify facts against cited sources but cannot guarantee completeness or accuracy. Reports of funding, earnings or company plans are summaries of announcements, not recommendations to buy, sell or hold any security. Images are AI-generated illustrations and not photographs of real events. {NAME} is not affiliated with any company it covers unless stated. Company names, product names and logos are trademarks of their owners. {NAME} is owned and operated by {L}, and this disclaimer is governed by the laws of the State of Florida, USA.</p>"),
 }
+legal["about.html"] = ("About", _PAGES.about_html(NAME))
+legal["standards.html"] = ("Editorial policy", _PAGES.standards_html(NAME))
+legal["contact.html"] = ("Contact", _PAGES.contact_html(NAME, FORM, CONTACT))
+legal["corrections.html"] = ("Corrections", _PAGES.corrections_html(NAME, CONTACT, CLOG))
+legal["terms.html"] = ("Terms of Use", _PAGES.terms_html(NAME, L, LLC))
+legal["disclaimer.html"] = ("Disclaimer", _PAGES.disclaimer_html(NAME, L))
+legal["privacy.html"] = (legal["privacy.html"][0], legal["privacy.html"][1] + _PAGES.PRIVACY_MORE)
 CR = "<p>© 2026 Joshua Israel Ventures LLC. All rights reserved. HumanoidBeat is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p>"
 for f in ("terms.html", "privacy.html", "disclaimer.html"): legal[f] = (legal[f][0], legal[f][1] + CR)
 for f, (t, c) in legal.items(): page(f, f"{t} | {NAME}", (f"{t} for {NAME}, operated by {LLC}." if f in ("terms.html","privacy.html","disclaimer.html") else f"{t} for {NAME}."), f'<div class="prose page">{c}</div>', 0)
@@ -630,8 +655,10 @@ for h in HUBS:
     latest = next_reads(h["items"][:4], "Latest in this topic", "../img/", lambda b: "../news/" + b["slug"] + ".html")
     cmp = compare_box("Check another topic", [(o["slug"] + ".html", o["name"]) for o in HUBS if o is not h][:3])
     byline = f'<p class="byline">By <a rel="author" href="{SITE_URL}/about.html">{NAME} Staff</a></p>'
+    essay = _PAGES.HUB_ESSAYS.get(h["slug"], "")
+    intro_html = essay if essay else f'<p>{esc(h["intro"])}</p>'
     page(f"topics/{h['slug']}.html", ht if len(ht) <= 65 else h["h1"], HUB_META.get(h["slug"]) or ((h["intro"][:155].rsplit(" ", 1)[0] + "…") if len(h["intro"]) > 158 else h["intro"]),
-         f'<div class="prose page hub">{hub_crumbs}<h1>{esc(h["h1"])}</h1>{byline}<p>{esc(h["intro"])}</p><p class="meta">{len(h["items"])} stories · last updated <time datetime="{h["items"][0]["date"]}">{fd(h["items"][0]["date"])}</time></p>{latest}{gh}{('<p>See every pilot side by side in our <a href="../humanoid-robot-deployment-tracker.html">humanoid robot deployment tracker</a>.</p>' if h["slug"] == "deployments" and len(_TRK_EARLY) >= 5 else "")}<ul class="hub-list">{lst}</ul>{cmp}<h2>Other topics</h2><p>{others}</p></div>', 1, [hld, hub_bld])
+         f'<div class="prose page hub">{hub_crumbs}<h1>{esc(h["h1"])}</h1>{byline}{intro_html}<p class="meta">{len(h["items"])} stories · last updated <time datetime="{h["items"][0]["date"]}">{fd(h["items"][0]["date"])}</time></p>{latest}{gh}{('<p>See every pilot side by side in our <a href="../humanoid-robot-deployment-tracker.html">humanoid robot deployment tracker</a>.</p>' if h["slug"] == "deployments" and len(_TRK_EARLY) >= 5 else "")}<ul class="hub-list">{lst}</ul>{cmp}<h2>Other topics</h2><p>{others}</p></div>', 1, [hld, hub_bld])
 # Topic index
 if HUBS:
     lis = "".join(f'<li><a href="{h["slug"]}.html"><strong>{esc(h["name"])}</strong></a> <span class="meta">({len(h["items"])} stories)</span><br>{esc(h["intro"])}</li>' for h in HUBS)
@@ -641,7 +668,7 @@ if HUBS:
     topics_bld = crumbs_ld([("News", f"{SITE_URL}/"), ("Topics", f"{SITE_URL}/topics/")])
     page("topics/index.html", "Humanoid robot topics | HumanoidBeat",
          "Browse HumanoidBeat by company and theme: Figure, Unitree, Agility, NVIDIA, deployments, research, funding and regional coverage.",
-         f'<div class="prose page">{topics_crumbs}<h1>Topics</h1><p class="byline">By <a rel="author" href="{SITE_URL}/about.html">{NAME} Staff</a></p><p>These pages group our humanoid robot reporting by company and theme. The sources for each claim live on the story.</p><ul class="hub-list">{lis}</ul></div>', 1, [ild, topics_bld])
+         f'<div class="prose page">{topics_crumbs}<h1>Topics</h1><p class="byline">By <a rel="author" href="{SITE_URL}/about.html">{NAME} Staff</a></p>{_PAGES.TOPICS_INTRO}<ul class="hub-list">{lis}</ul></div>', 1, [ild, topics_bld])
 
 # ---------------------------------------------------------------- deployment tracker (evergreen, linkable; every row links to a sourced story)
 TRK = json.load(open("content/tracker.json")) if os.path.exists("content/tracker.json") else []
@@ -686,11 +713,21 @@ page("404.html", f"Page not found | {NAME}", "Page not found.", f'<div class="pr
 # sitemap (with image extension), robots, llms, feed, indexnow key
 
 # Image policy (Joshua 9 Nov 2026): /image-policy/ with Source captions
-_img_pol = """<h1>Image policy</h1><p class="byline">By <a rel="author" href="../about.html">Humanoid News Staff</a></p><p>Most images on HumanoidBeat are AI-generated illustrations. They do not show real events, real photographs or real people as they actually appeared, and they are not photos of the events we report. Under each one, the words "AI-generated image" are a link to this page.</p><p>Some articles use Creative Commons photographs. These are credited under the image with the photographer, the licence and a link to the original.</p>"""
+_img_pol = _PAGES.image_policy_html()
 page("image-policy/index.html", f"Image policy | {NAME}", f"Image policy for {NAME}: how AI-generated and Creative Commons images are labelled.", f'<div class="prose page">{_img_pol}</div>', 1)
 
-LEGAL_LASTMOD = {"about.html": "2026-11-20", "standards.html": "2026-11-20"}
-urls = [("", max(a.get("updated", a["date"]) for a in A), None)] + [(f"news/{a['slug']}.html", a.get("updated", a["date"]), a["_og"]) for a in A] + ([("topics/", max(h["items"][0].get("updated", h["items"][0]["date"]) for h in HUBS), None)] if HUBS else []) + [(f"topics/{h['slug']}.html", h["items"][0].get("updated", h["items"][0]["date"]), None) for h in HUBS] + ([(TRK_PATH, _upd, None)] if TRK_PATH else []) + [(f, LEGAL_LASTMOD.get(f, BUILD_DATE), None) for f in legal] + [("image-policy/", "2026-11-20", None)]
+for _g in _GUIDES.GUIDES:
+    _gurl = f"{SITE_URL}/{_g['path']}"
+    _gld = {"@context": "https://schema.org", "@type": "Article", "headline": _g["title"], "description": _g["desc"],
+            "datePublished": "2026-12-09", "dateModified": "2026-12-09", "inLanguage": "en", "mainEntityOfPage": _gurl,
+            "author": {"@type": "Organization", "name": NAME + " Staff"}, "publisher": PUB,
+            "image": [SITE_URL + "/img/og-default.jpg"]}
+    _gt = _g["title"] + " | " + NAME
+    page(_g["path"], _gt if len(_gt) <= 70 else _g["title"], _g["desc"],
+         f'<div class="prose page"><h1>{esc(_g["title"])}</h1>{_g["html"]}</div>', 1, _gld, "article")
+
+LEGAL_LASTMOD = {f: "2026-12-09" for f in ("about.html", "standards.html", "contact.html", "privacy.html", "corrections.html", "terms.html", "disclaimer.html")}
+urls = [("", max(a.get("updated", a["date"]) for a in A), None)] + [(f"news/{a['slug']}.html", a.get("updated", a["date"]), a["_og"]) for a in A] + ([("topics/", "2026-12-09", None)] if HUBS else []) + [(f"topics/{h['slug']}.html", "2026-12-09", None) for h in HUBS] + ([(TRK_PATH, _upd, None)] if TRK_PATH else []) + [(g["path"], "2026-12-09", None) for g in _GUIDES.GUIDES] + [(f, LEGAL_LASTMOD.get(f, BUILD_DATE), None) for f in legal] + [("image-policy/", "2026-12-09", None)]
 def sm(u, d, im):
     x = f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{d}</lastmod>"
     if im: x += f"<image:image><image:loc>{im['url']}</image:loc></image:image>"
@@ -702,7 +739,7 @@ bots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "Clau
 open(OUT + "/ads.txt", "w").write("")  # AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
 open(OUT + "/robots.txt", "w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\nSitemap: {SITE_URL}/news-sitemap.xml\n")
 open(OUT + f"/{INDEXNOW_KEY}.txt", "w").write(INDEXNOW_KEY)
-open(OUT + "/llms.txt", "w").write(f"# {NAME}\n\n> {DESC}\n\n## Articles\n" + "".join(f"- [{a['title']}]({SITE_URL}/news/{a['slug']}.html): {a['summary']}\n" for a in A) + "\n## Topics\n- [Topics](" + SITE_URL + "/topics/): Hubs by company and theme\n" + "".join(f"- [{h['h1']}]({SITE_URL}/topics/{h['slug']}.html)\n" for h in HUBS) + (f"\n## Resources\n- [Humanoid robot deployment tracker]({SITE_URL}/{TRK_PATH}): every humanoid pilot and deployment we have reported, with sources\n" if TRK_PATH else "") + f"\n## About\n- [About]({SITE_URL}/about.html)\n- [Editorial standards]({SITE_URL}/standards.html)\n- [Corrections]({SITE_URL}/corrections.html)\n- [Contact]({SITE_URL}/contact.html)\n- [Image policy]({SITE_URL}/image-policy/)\n- [RSS]({SITE_URL}/feed.xml)\n")
+open(OUT + "/llms.txt", "w").write(f"# {NAME}\n\n> {DESC}\n\n## Guides\n" + "".join(f"- [{g['title']}]({SITE_URL}/{g['path']}): {g['desc']}\n" for g in _GUIDES.GUIDES) + f"\n## Articles\n" + "".join(f"- [{a['title']}]({SITE_URL}/news/{a['slug']}.html): {a['summary']}\n" for a in A) + "\n## Topics\n- [Topics](" + SITE_URL + "/topics/): Hubs by company and theme\n" + "".join(f"- [{h['h1']}]({SITE_URL}/topics/{h['slug']}.html)\n" for h in HUBS) + (f"\n## Resources\n- [Humanoid robot deployment tracker]({SITE_URL}/{TRK_PATH}): every humanoid pilot and deployment we have reported, with sources\n" if TRK_PATH else "") + f"\n## About\n- [About]({SITE_URL}/about.html)\n- [Editorial policy]({SITE_URL}/standards.html)\n- [Corrections]({SITE_URL}/corrections.html)\n- [Contact]({SITE_URL}/contact.html)\n- [Image policy]({SITE_URL}/image-policy/)\n- [RSS]({SITE_URL}/feed.xml)\n")
 def rfc(d): return datetime.datetime.fromisoformat(d + "T12:00:00+00:00").strftime("%a, %d %b %Y %H:%M:%S +0000")
 def rfc_article(a):
     raw = (a.get("publish_at") or "").strip()
