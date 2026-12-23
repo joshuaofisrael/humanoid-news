@@ -106,6 +106,34 @@ figcaption{font-size:.82rem;color:var(--mute);margin-top:8px}
 @media(max-width:760px){.next-reads ul{grid-template-columns:1fr}.next-reads img{width:84px;height:47px}}
 .hub-list{padding-left:18px}.hub-list li{margin:0 0 14px}
 .tbl{overflow-x:auto;margin:18px 0;border:1px solid var(--line);border-radius:12px}.tbl table{border-collapse:collapse;width:100%;min-width:720px;font-size:.93rem}.tbl th,.tbl td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}.tbl th{background:var(--bg2);font-weight:600}.tbl tr:last-child td{border-bottom:0}
+.prose.tracker{max-width:1180px}
+.tbl.matrix table{min-width:1180px;font-size:.86rem}
+.sum-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+.sum-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.sum-card h2{font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.sum-n{font-size:1.8rem;font-weight:800;margin:0;color:var(--acc)}
+.sum-card p{margin:.35em 0 0;color:var(--mute);font-size:.88rem}
+.share-bar{margin:18px 0 8px}
+.share-card{margin:16px 0 8px}
+.share-card img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;display:block;background:var(--card)}
+.trk-filters{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:16px 0}
+.trk-filters label{font-weight:600;margin-right:8px}
+.trk-filters select{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font:700 .72rem/1.6 ui-monospace,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line)}
+.pill.announced{background:#fbbf2418;color:#fcd34d;border-color:#fbbf2455}
+.pill.pilot{background:#22d3ee1a;color:#67e8f9;border-color:#22d3ee44}
+.pill.operating{background:#a3e6351a;color:#bef264;border-color:#a3e63555}
+.pill.customer-confirmed{background:#a3e6351a;color:#bef264;border-color:#a3e63555}
+.pill.vendor-only{background:#fbbf2418;color:#fcd34d;border-color:#fbbf2455}
+.cost-calc{margin:28px 0;padding:18px 18px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg2)}
+.cost-calc h2{margin-top:0}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+.calc label{display:block;font-weight:600;margin-bottom:4px}
+.calc input{width:100%;padding:8px 10px;font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px}
+.calc-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.calc-out{margin:12px 0 18px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.calc-result{font-size:1.15rem}
+@media(max-width:760px){.sum-cards{grid-template-columns:1fr 1fr}.calc-grid{grid-template-columns:1fr}}
 
 /* style-pass 2026-11-05: article media ratio, footer wrap, mobile nav */
 .a-hero img{aspect-ratio:1200/630;object-fit:cover}
