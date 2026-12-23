@@ -139,7 +139,8 @@
 - [Humanoid robot funding, regulation and standards](https://humanoidbeat.com/topics/funding-policy.html)
 
 ## Resources
-- [Humanoid robot deployment tracker](https://humanoidbeat.com/humanoid-robot-deployment-tracker.html): every humanoid pilot and deployment we have reported, with sources
+- [Humanoid robot deployment tracker](https://humanoidbeat.com/humanoid-robot-deployment-tracker.html): evidence matrix of announced, pilot and operating humanoid deployments, with a CSV download
+- [Operating cost per productive hour](https://humanoidbeat.com/news/humanoid-robot-prices-compared-2026.html#operating-cost): worksheet using your own supervision, maintenance, uptime and energy assumptions
 
 ## About
 - [About](https://humanoidbeat.com/about.html)

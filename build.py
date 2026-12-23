@@ -5,7 +5,7 @@ Run:  python3 build.py        (needs Pillow; cairosvg only for the site icons)
 Content: content/articles.json   Source images: src-img/   Output: docs/ (GitHub Pages)
 See README.md for the daily routine (adding articles, images, 'why it's trending' posts).
 """
-import json, os, html, datetime, shutil, re
+import json, os, html, datetime, shutil, re, csv
 
 # ---------------------------------------------------------------- config
 SITE_URL = "https://humanoidbeat.com"  # <-- ONLY place to change the domain
@@ -15,7 +15,7 @@ ISSUES = "https://github.com/joshuaofisrael/humanoid-news/issues"; BUILD_DATE = 
 CF_BEACON_TOKEN = os.environ.get("CF_BEACON_TOKEN", "c57c4cfd589c401789eda8ad19dece62")  # Cloudflare Web Analytics token; "" = disabled
 INDEXNOW_KEY = "7f3c2a9e4b1d4e8a9c6f0b2d5e7a1c34"
 DESC = "Independent, answer-first news on humanoid robots: Tesla Optimus, Figure, Agility, Boston Dynamics, Unitree, 1X and more."
-OUT = "docs"; ASSET_VER = "9"
+OUT = "docs"; ASSET_VER = "10"
 # ----------------------------------------------------------------
 
 TODO_IMAGES = []
@@ -98,10 +98,13 @@ def make_images(name, spec):
     im.save(f"{OUT}/img/{name}-1200.webp", "WEBP", quality=76, method=6)
     im.resize((600, 315), Image.LANCZOS).save(f"{OUT}/img/{name}-600.webp", "WEBP", quality=74, method=6)
 
+def clean_alt(s):
+    return re.sub(r"\s*\(AI-generated image\)", "", s or "").strip()
+
 def img_tag(name, alt, eager=False, sizes="(max-width:760px) 100vw, 520px", r=""):
     ld = 'fetchpriority="high"' if eager else 'loading="lazy"'
     return (f'<img src="{r}img/{name}-1200.webp" srcset="{r}img/{name}-600.webp 600w, {r}img/{name}-1200.webp 1200w" sizes="{sizes}" '
-            f'width="1200" height="630" alt="{esc(alt)}" {ld} decoding="async">')
+            f'width="1200" height="630" alt="{esc(clean_alt(alt))}" {ld} decoding="async">')
 
 
 # ---------------------------------------------------------------- inline images
@@ -127,15 +130,15 @@ def make_inline(slug, n, spec):
     return {"name": name, "w": w, "h": h, "w6": 600, "h6": round(H * 600 / W), "src": p, "srcw": W}
 
 def inline_fig(m, spec):
-    cap = f'<a class="src" href="{SITE_URL}/image-policy/">AI-generated image</a>'
+    cap = f'<a class="src" href="{SITE_URL}/image-policy/">Source</a>'
     return (f'<figure class="inl"><img src="../img/{m["name"]}-1200.webp" srcset="../img/{m["name"]}-600.webp 600w, ../img/{m["name"]}-1200.webp 1200w" '
-            f'sizes="(max-width:760px) 100vw, 720px" width="{m["w"]}" height="{m["h"]}" alt="{esc(spec["alt"])}" loading="lazy" decoding="async">'
+            f'sizes="(max-width:760px) 100vw, 720px" width="{m["w"]}" height="{m["h"]}" alt="{esc(clean_alt(spec["alt"]))}" loading="lazy" decoding="async">'
             f'<figcaption>{cap}</figcaption></figure>')
 
 def is_ai(im): return bool(im.get("ai"))
 AI_LICENCE = "generated; rights held by the site owner (see terms.html)"
 def credit_html(im):
-    if is_ai(im): return f'<a class="src" href="{SITE_URL}/image-policy/">AI-generated image</a>'
+    if is_ai(im): return f'<a class="src" href="{SITE_URL}/image-policy/">Source</a>'
     s = f'Photo: {esc(im["credit"])}'
     if im.get("source_url"): s += f' · <a href="{esc(im["source_url"])}" rel="noopener">Source</a>'
     return s + f' · {esc(im["license"])}'
@@ -194,13 +197,13 @@ if os.path.exists(OUT + "/og.svg"): os.remove(OUT + "/og.svg")
 def has_img(a): return bool(a.get("image"))
 for a in A:
     if has_img(a): make_images(a["slug"], a["image"])
-    a["_og"] = {"url": f"{SITE_URL}/img/{a['slug']}.jpg", "alt": a["image"]["alt"]} if has_img(a) else None
+    a["_og"] = {"url": f"{SITE_URL}/img/{a['slug']}.jpg", "alt": clean_alt(a["image"]["alt"])} if has_img(a) else None
 
 def card(a, feat=False, eager=False):
     im = ""
     if has_img(a):
         sizes = "(max-width:760px) 100vw, 620px" if feat else "(max-width:760px) 100vw, 520px"
-        cap = f'<figcaption><a class="src" href="{SITE_URL}/image-policy/">AI-generated image</a></figcaption>'
+        cap = f'<figcaption><a class="src" href="{SITE_URL}/image-policy/">Source</a></figcaption>'
         im = f'<figure class="shot"><div class="im">{img_tag(a["slug"], a["image"]["alt"], eager, sizes)}</div>{cap}</figure>'
     tag = '<span class="tag trend">Trending</span> ' if a.get("kind") == "trending" else ""
     return (f'<article class="card reveal{" feat" if feat else ""}">{im}<div class="tx">{tag}<span class="tag">{esc(a["cat"])}</span>'
@@ -358,7 +361,7 @@ def crumbs_ld(pairs):
 
 def next_reads(items, heading, img_prefix, href_for):
     lis = []
-    cap = f'<figcaption><a class="src" href="{SITE_URL}/image-policy/">AI-generated image</a></figcaption>'
+    cap = f'<figcaption><a class="src" href="{SITE_URL}/image-policy/">Source</a></figcaption>'
     for b in items:
         thumb = ""
         if has_img(b):
@@ -501,7 +504,7 @@ FAQ = [
     ("What does HumanoidBeat cover?", f"HumanoidBeat covers news about humanoid robots from any company or lab, including Tesla Optimus, Figure, Agility Robotics, Boston Dynamics, Unitree, 1X, XPENG and NVIDIA's robotics platforms. Stories cover new robots, AI models, factory and retail pilots, funding announcements, and government standards and safety rules."),
     ("Where do your facts come from?", "Every article lists its sources at the bottom with links, such as company announcements, regulator releases, research papers and reputable news outlets. We attribute company claims to the company, write in our own words, and leave out anything we cannot trace to a cited source."),
     ("How often do you publish?", "We publish new humanoid robotics stories on most days, usually several a day when there is real news. The newest stories are at the top of this page and in our RSS feed."),
-    ("Are the images real photos?", "No. Images on HumanoidBeat are AI-generated, photorealistic illustrations, and each one carries a \"Source\" link to our image policy. They do not show real people or the actual events described."),
+    ("Are the images real photos?", "No. Images on HumanoidBeat are photorealistic illustrations made for the story, and each one carries a Source link to our image policy. They do not show real people or the actual events described."),
     ("What happens if you get something wrong?", "We correct it in the article, update its \"Last updated\" date, and log significant corrections on our corrections page. You can report an error through the contact page."),
     ("How can I contact HumanoidBeat?", "Use the contact form on our contact page for tips, corrections or other questions. Corrections can also be reported on our public issue tracker, which is linked from the contact page."),
     ("Is anything on HumanoidBeat investment advice?", "No. Articles about funding rounds or listed companies report what was announced. They are not recommendations to buy, sell or hold any security."),
@@ -510,9 +513,37 @@ FAQ_LINKS = {"What happens if you get something wrong?": ' See the <a href="corr
 sections += '<section class="sec faq" id="faq"><div class="w prose"><h2 class="sh">Frequently asked questions</h2>' + "".join(f'<details><summary><h3>{esc(q)}</h3></summary><p>{esc(ans)}{FAQ_LINKS.get(q, "")}</p></details>' for q, ans in FAQ) + "</div></section>"
 FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in FAQ]}
 hero = (f'<section class="hero hero-photo"><picture><source type="image/webp" srcset="img/hero-1200.webp 1200w, img/hero-1920.webp 1920w" sizes="100vw">'
-        f'<img class="hero-bg" src="img/hero.jpg" width="1920" height="1080" alt="Dark metallic humanoid robot with glowing cyan eyes in a factory (AI-generated image)" fetchpriority="high" decoding="async"></picture>'
-        f'<div class="hero-shade"></div>{HERO_SVG}<div class="w"><div class="hero-tx"><span class="kicker">Humanoid robotics · daily</span><p class="byline">By <a rel="author" href="about.html">{NAME} Staff</a></p><h1>The humanoid robot race, <em>answered first.</em></h1><p>{esc(DESC)}</p><a class="btn" href="#latest">Read the latest</a><a class="btn ghost" href="feed.xml">RSS feed</a><p class="cap"><a href="{SITE_URL}/image-policy/">AI-generated image</a></p></div></div></section>')
+        f'<img class="hero-bg" src="img/hero.jpg" width="1920" height="1080" alt="Dark metallic humanoid robot with glowing cyan eyes in a factory" fetchpriority="high" decoding="async"></picture>'
+        f'<div class="hero-shade"></div>{HERO_SVG}<div class="w"><div class="hero-tx"><span class="kicker">Humanoid robotics · daily</span><p class="byline">By <a rel="author" href="about.html">{NAME} Staff</a></p><h1>The humanoid robot race, <em>answered first.</em></h1><p>{esc(DESC)}</p><a class="btn" href="#latest">Read the latest</a><a class="btn ghost" href="feed.xml">RSS feed</a><p class="cap"><a href="{SITE_URL}/image-policy/">Source</a></p></div></div></section>')
 page("index.html", f"{NAME}: Humanoid Robot News & Analysis", DESC, hero + sections, 0, ld=FAQ_LD, extra_head='<link rel="preload" as="image" type="image/webp" href="img/hero-1200.webp" imagesrcset="img/hero-1200.webp 1200w, img/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">')
+
+COST_CALC = '''<section class="cost-calc" id="operating-cost">
+<h2>Operating cost per productive hour</h2>
+<p>A list price is not an operating cost. This worksheet turns figures you enter into a cost per productive hour. Every field is your assumption. The result is not a quote, a forecast, or a claim that a robot costs less than a person.</p>
+<form id="cost-calc" class="calc" novalidate>
+<div class="calc-grid">
+<p><label for="cc-price">Robot purchase price (USD)</label><input id="cc-price" name="price" type="number" min="0" step="1" inputmode="decimal" value=""></p>
+<p><label for="cc-deploy">One-time deployment cost (USD)</label><input id="cc-deploy" name="deploy" type="number" min="0" step="1" inputmode="decimal" value="0"></p>
+<p><label for="cc-years">Years you spread the purchase over</label><input id="cc-years" name="years" type="number" min="0.1" step="0.1" inputmode="decimal" value=""></p>
+<p><label for="cc-hours">Hours the robot is powered on, per year</label><input id="cc-hours" name="hours" type="number" min="0" step="1" inputmode="decimal" value=""></p>
+<p><label for="cc-uptime">Share of those hours that count as productive work (%)</label><input id="cc-uptime" name="uptime" type="number" min="0" max="100" step="0.1" inputmode="decimal" value=""></p>
+<p><label for="cc-maint">Maintenance and software, per year (USD)</label><input id="cc-maint" name="maint" type="number" min="0" step="1" inputmode="decimal" value=""></p>
+<p><label for="cc-kwh">Energy use while powered on (kWh per hour)</label><input id="cc-kwh" name="kwh" type="number" min="0" step="0.01" inputmode="decimal" value=""></p>
+<p><label for="cc-kwhprice">Electricity price (USD per kWh)</label><input id="cc-kwhprice" name="kwhprice" type="number" min="0" step="0.001" inputmode="decimal" value=""></p>
+<p><label for="cc-suphours">Supervisor hours per robot hour</label><input id="cc-suphours" name="suphours" type="number" min="0" step="0.01" inputmode="decimal" value=""></p>
+<p><label for="cc-supwage">Supervisor cost (USD per hour)</label><input id="cc-supwage" name="supwage" type="number" min="0" step="0.01" inputmode="decimal" value=""></p>
+</div>
+<p class="calc-actions"><button type="submit" class="btn">Calculate cost per productive hour</button> <button type="button" class="btn ghost" id="cc-share">Copy a link to these assumptions</button></p>
+</form>
+<p class="meta">Published list prices on this page can be typed in as a starting purchase price. They are still the companies' figures, and they exclude tax, shipping and duties. Leave a field blank if you do not have a number. A blank field is treated as zero only after you calculate, and the result will say which inputs were missing.</p>
+<div id="cc-out" class="calc-out" hidden>
+<p class="calc-result"><strong>Cost per productive hour:</strong> <span id="cc-rate"></span></p>
+<ul id="cc-break"></ul>
+<p id="cc-note" class="meta"></p>
+</div>
+<p class="note"><strong>What this does not do.</strong> It does not estimate labour savings, payback, or whether a robot should replace a person. Supervision, maintenance, uptime and energy often dominate the hourly figure. If a source has not published those numbers, treat them as unknown and test your own range.</p>
+<p>See which deployments have published hours, units or supervision on the <a href="../humanoid-robot-deployment-tracker.html">humanoid robot deployment tracker</a>.</p>
+</section>'''
 
 _by_slug = {x["slug"]: x for x in A}
 for a in A:
@@ -568,7 +599,8 @@ for a in A:
         ld["image"] += [{"@type": "ImageObject", "url": f"{SITE_URL}/img/{m['name']}-1200.webp", "width": m["w"], "height": m["h"], "caption": sp.get("caption") or sp["alt"]} for m, sp in a["_inl"]]
     upd = a.get("updated", a["date"])
     ana = "".join(f'<aside class="note analysis"><h2>Analysis</h2><p>{p}</p></aside>' for p in a.get("analysis", []))
-    dis = f'<aside class="note"><strong>Note:</strong> {a["disclaimer"]}</aside>' if a.get("disclaimer") else ""
+    _dis = re.sub(r"\s*The image is an AI-generated illustration, not a photo of the Føtex trial\.", "", a.get("disclaimer") or "")
+    dis = f'<aside class="note"><strong>Note:</strong> {_dis}</aside>' if _dis else ""
     why = ""
     if a.get("kind") == "trending" and a.get("why"):
         why = '<aside class="why"><h2>Why it\'s trending</h2><ul>' + "".join(f"<li>{w}</li>" for w in a["why"]) + "</ul></aside>"
@@ -586,7 +618,8 @@ for a in A:
     bld = crumbs_ld([(name, absu) for name, _href, absu in trail])
     cmp = explainer_compare(a, rels)
     byline = f'<p class="byline">By <a rel="author" href="{SITE_URL}/about.html">{NAME} Staff</a> · Published {published_html(a)} · Last updated <time datetime="{upd}">{fd(upd)}</time></p>'
-    c = f'{fig}<article class="prose art">{crumbs}<p style="margin:18px 0 0">{tag}<span class="tag">{esc(a["cat"])}</span></p><h1>{esc(a["title"])}</h1>{byline}{body}{ana}{why}{dis}{follow_html}{cmp}<div class="src"><h2>Sources</h2><p class="meta">Every factual claim above comes from these sources. See our <a href="../standards.html">editorial standards</a> and <a href="../corrections.html">corrections policy</a>.</p><ul>{src}</ul></div>{rel}<p><a href="{SITE_URL}/">← All news</a></p></article>'
+    extra = COST_CALC if a["slug"] == "humanoid-robot-prices-compared-2026" else ""
+    c = f'{fig}<article class="prose art">{crumbs}<p style="margin:18px 0 0">{tag}<span class="tag">{esc(a["cat"])}</span></p><h1>{esc(a["title"])}</h1>{byline}{body}{ana}{why}{dis}{extra}{follow_html}{cmp}<div class="src"><h2>Sources</h2><p class="meta">Every factual claim above comes from these sources. See our <a href="../standards.html">editorial standards</a> and <a href="../corrections.html">corrections policy</a>.</p><ul>{src}</ul></div>{rel}<p><a href="{SITE_URL}/">← All news</a></p></article>'
     page(f"news/{a['slug']}.html", seo_title(a), META_DESC.get(a["slug"], a["summary"]), c, 1, [ld, bld], "article", a["_og"])
 
 L = f"<strong>{LLC}</strong>"
@@ -602,13 +635,13 @@ CONTACT = (f'<p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a></p>' if EMAIL else '
 analytics = "We use Cloudflare Web Analytics, a privacy-focused service that measures page views without cookies or cross-site tracking. " if CF_BEACON_TOKEN else ""
 FORM = f'''<h2>Send us a message</h2><div id="thanks" class="note" role="status" tabindex="-1" hidden><h2>Thank you</h2><p>Your message has been sent. We will reply if a response is needed.</p></div><form id="cf" class="cf" method="POST" action="https://formsubmit.co/{FORM_TO}" data-ajax="https://formsubmit.co/ajax/{FORM_TO}"><p><label for="cf-name">Name</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120"></p><p><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200"></p><p><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="6" required maxlength="4000"></textarea></p><input type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0"><input type="hidden" name="_subject" value="HumanoidBeat contact"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="{SITE_URL}/contact.html?sent=1#thanks"><p><button type="submit" class="btn">Send message</button></p><p id="cf-err" role="alert" hidden>Sorry, the message could not be sent. Please try again, or use the GitHub link below.</p><p class="fine">Messages are emailed to the site owner only so we can respond. They are not shared or sold. See our <a href="privacy.html">privacy policy</a>.</p></form>'''
 legal = {
-"about.html": ("About", f"<h1>About {NAME}</h1><p>{NAME} is an independent publication covering humanoid robots: the companies, the technology, the deployments and the policy. Every story is written originally, leads with the answer, and links to the sources its facts come from. We do not invent facts or quotes. See our <a href=\"standards.html\">editorial standards</a>, <a href=\"corrections.html\">corrections policy</a> and <a href=\"contact.html\">contact page</a>.</p><h2>Who writes the stories</h2><p class=\"byline\">By <a rel=\"author\" href=\"about.html\">{NAME} Staff</a></p><p>Humanoid News Staff is the editorial desk for this site. Every story uses that byline. We do not publish staff biographies or personal credentials. The desk follows the <a href=\"standards.html\">editorial standards</a> and logs meaningful fixes on the <a href=\"corrections.html\">corrections</a> page.</p><h2>Images</h2><p>All images on {NAME} are AI-generated, photorealistic scenes created for illustration. Each one is labelled <a href=\"image-policy/\">AI-generated image</a>, and that label links to the image policy. They are generic and do not depict real people or real news events.</p>"),
+"about.html": ("About", f"<h1>About {NAME}</h1><p>{NAME} is an independent publication covering humanoid robots: the companies, the technology, the deployments and the policy. Every story is written originally, leads with the answer, and links to the sources its facts come from. We do not invent facts or quotes. See our <a href=\"standards.html\">editorial standards</a>, <a href=\"corrections.html\">corrections policy</a> and <a href=\"contact.html\">contact page</a>.</p><h2>Who writes the stories</h2><p class=\"byline\">By <a rel=\"author\" href=\"about.html\">{NAME} Staff</a></p><p>Humanoid News Staff is the editorial desk for this site. Every story uses that byline. We do not publish staff biographies or personal credentials. The desk follows the <a href=\"standards.html\">editorial standards</a> and logs meaningful fixes on the <a href=\"corrections.html\">corrections</a> page.</p><h2>Images</h2><p>Most images on {NAME} are photorealistic illustrations made for the story. Each one has a small <a href=\"image-policy/\">Source</a> link to the image policy. They are generic and do not depict real people or real news events.</p>"),
 "contact.html": ("Contact", f"<h1>Contact</h1>{FORM}<h2>Alternative: public issue tracker</h2>{CONTACT}<p>For corrections, please include the article link, the sentence in question, and a source that supports the fix. Please do not post private personal information in a public issue. See our <a href=\"corrections.html\">corrections policy</a>.</p>"),
 "corrections.html": ("Corrections Policy", f"<h1>Corrections Policy</h1><p>We aim to be accurate. If we get something wrong, we fix it and say so.</p><h2>How we correct</h2><ul><li>Factual errors are corrected in the article as soon as they are verified, and the article's <strong>Last updated</strong> date changes.</li><li>Significant corrections are logged below with the date and what changed.</li><li>If a claim cannot be verified against a cited source, we soften it or remove it.</li><li>We will review and, where justified, remove or amend content about a named person or company on request, once the concern is identified and the sources checked.</li></ul><h2>How to report an error</h2>{CONTACT}<h2>Corrections log</h2>{CLOG}"),
-"standards.html": ("Editorial Standards", f"<h1>Editorial Standards: Sources and Ethics</h1><h2>Sourcing</h2><ul><li>Every factual claim must trace to a named, linkable source (company announcement, regulator or government release, filing, or reputable news outlet) listed at the bottom of the article.</li><li>We prefer primary sources and say when a claim is only a company's own statement (\"according to the company\").</li><li>We do not publish unsourced numbers, dates, or quotes. If we cannot verify something, we leave it out.</li></ul><h2>Original writing</h2><ul><li>Articles are written in our own words. We use only brief, attributed quotations.</li></ul><h2>Fairness</h2><ul><li>We do not state or imply wrongdoing by any person or company unless an authoritative source reports it, and then we attribute it.</li><li>We do not speculate about individuals.</li></ul><h2>Opinion and analysis</h2><ul><li>Analysis and opinion are clearly labelled as such and kept separate from reported facts.</li></ul><h2>Company announcements vs. verified claims</h2><ul><li>Statements, figures and timelines that come from a company's own announcement are attributed to that company, and we say when they have not been independently verified.</li><li>We describe something as confirmed only where an independent source we cite supports it.</li><li>Targets, forecasts and roadmaps stated by companies are reported as their targets, not as outcomes. We do not promise or imply any result for readers, customers or investors.</li></ul><h2>Images</h2><ul><li>Images are AI-generated photorealistic scenes. Each is labelled \"AI-generated image\", and that label links to the <a href=\"image-policy/\">image policy</a> page. They do not depict real identifiable people or real news events.</li></ul><h2>Not advice</h2><ul><li>Nothing on the site is investment, legal, medical or other professional advice. Articles about funding or listed companies are reports of announcements, not recommendations.</li></ul><h2>Updates</h2><ul><li>Each article shows its published and last-updated dates. See the <a href=\"corrections.html\">corrections policy</a>.</li><li>Stories are bylined Humanoid News Staff, the site's editorial desk. That byline links to the about page. It is not a personal biography.</li></ul><p>Independence: {NAME} is not affiliated with the companies it covers unless stated. Ownership details are in our <a href=\"terms.html\">Terms of Use</a>.</p><p><em>Last updated: 20 November 2026.</em></p>"),
+"standards.html": ("Editorial Standards", f"<h1>Editorial Standards: Sources and Ethics</h1><h2>Sourcing</h2><ul><li>Every factual claim must trace to a named, linkable source (company announcement, regulator or government release, filing, or reputable news outlet) listed at the bottom of the article.</li><li>We prefer primary sources and say when a claim is only a company's own statement (\"according to the company\").</li><li>We do not publish unsourced numbers, dates, or quotes. If we cannot verify something, we leave it out.</li></ul><h2>Original writing</h2><ul><li>Articles are written in our own words. We use only brief, attributed quotations.</li></ul><h2>Fairness</h2><ul><li>We do not state or imply wrongdoing by any person or company unless an authoritative source reports it, and then we attribute it.</li><li>We do not speculate about individuals.</li></ul><h2>Opinion and analysis</h2><ul><li>Analysis and opinion are clearly labelled as such and kept separate from reported facts.</li></ul><h2>Company announcements vs. verified claims</h2><ul><li>Statements, figures and timelines that come from a company's own announcement are attributed to that company, and we say when they have not been independently verified.</li><li>We describe something as confirmed only where an independent source we cite supports it.</li><li>Targets, forecasts and roadmaps stated by companies are reported as their targets, not as outcomes. We do not promise or imply any result for readers, customers or investors.</li></ul><h2>Images</h2><ul><li>Images are photorealistic illustrations. Each has a small <a href=\"image-policy/\">Source</a> link to the image policy page. They do not depict real identifiable people or real news events.</li></ul><h2>Not advice</h2><ul><li>Nothing on the site is investment, legal, medical or other professional advice. Articles about funding or listed companies are reports of announcements, not recommendations.</li></ul><h2>Updates</h2><ul><li>Each article shows its published and last-updated dates. See the <a href=\"corrections.html\">corrections policy</a>.</li><li>Stories are bylined Humanoid News Staff, the site's editorial desk. That byline links to the about page. It is not a personal biography.</li></ul><p>Independence: {NAME} is not affiliated with the companies it covers unless stated. Ownership details are in our <a href=\"terms.html\">Terms of Use</a>.</p><p><em>Last updated: 20 November 2026.</em></p>"),
 "terms.html": ("Terms of Use", f"<h1>Terms of Use</h1><p>These Terms govern your use of {NAME}, owned and operated by {L} (\"we\"). By using the site you agree to them.</p><h2>Content</h2><p>All original content is © 2026 {LLC}. You may share links and brief quotations with attribution. Third-party trademarks belong to their owners and are used for identification only.</p><h2>No warranty</h2><p>The site is provided \"as is\" without warranties of any kind. To the fullest extent permitted by law, {LLC} is not liable for any damages arising from your use of the site.</p><h2>Governing law</h2><p>These Terms are governed by the laws of the State of Florida, USA, and any dispute shall be resolved in the state or federal courts located in Florida.</p><h2>Changes</h2><p>We may update these Terms; continued use means acceptance.</p>"),
 "privacy.html": ("Privacy Policy", f"<h1>Privacy Policy</h1><p>This policy explains how {L}, operator of {NAME}, handles information.</p><h2>What we collect</h2><p>{analytics}Our hosting provider may log standard technical data (such as IP address and browser type) for security and operations. If you contact us through the contact form, your name, email address and message are sent by email to the site owner via the FormSubmit.co form service, and we keep them only to respond.</p><h2>Google Analytics 4</h2><p>We use Google Analytics 4, a web analytics service provided by Google, to understand how visitors use this site. It collects information such as pages viewed, time on page, referring site, approximate location (country or city, derived from IP address, which Google Analytics 4 does not store), device, browser and operating system. Where you consent, it sets first-party cookies (such as _ga and _ga_*) to distinguish visits. Analytics and advertising storage are set to denied by default using Google Consent Mode, and analytics cookies are only set after you give consent through the consent choice delivered by Google; without consent, Google may receive limited cookieless signals. Learn how Google uses data at <a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>. You can opt out of Google Analytics with the <a href=\"https://tools.google.com/dlpage/gaoptout\" rel=\"noopener\">Google Analytics opt-out browser add-on</a>.</p><h2>Advertising</h2><p>This site uses Google AdSense. Google and its advertising partners use cookies and similar technologies to serve and measure ads, including ads based on your previous visits to this or other websites. You can learn how Google uses data from sites that use its services, and manage ad personalisation, at <a href=\"https://policies.google.com/technologies/ads\" rel=\"noopener\">policies.google.com/technologies/ads</a>. Visitors in the EU and UK are shown a consent choice delivered by Google. We do not run a separate consent banner.</p><h2>Google advertising cookies and your choices</h2><p>Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google’s use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href=\"https://adssettings.google.com/\" rel=\"nofollow noopener\">Google Ads Settings</a>. Alternatively, you can opt out of a third-party vendor’s use of cookies for personalized advertising at <a href=\"https://www.aboutads.info/choices/\" rel=\"nofollow noopener\">aboutads.info/choices</a>. For more information, see <a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"nofollow noopener\">how Google uses information from sites or apps that use its services</a>.</p><h2>Sharing</h2><p>We do not sell personal information.</p><h2>Your rights</h2><p>You may request access to or deletion of information you sent us through our <a href=\"contact.html\">contact page</a>.</p><h2>Governing law</h2><p>This policy is governed by the laws of the State of Florida, USA.</p>"),
-"disclaimer.html": ("Disclaimer", f"<h1>Disclaimer</h1><p>Content on {NAME} is for general information only and is not investment, legal or professional advice. We work to verify facts against cited sources but cannot guarantee completeness or accuracy. Reports of funding, earnings or company plans are summaries of announcements, not recommendations to buy, sell or hold any security. Images are AI-generated illustrations and not photographs of real events. {NAME} is not affiliated with any company it covers unless stated. Company names, product names and logos are trademarks of their owners. {NAME} is owned and operated by {L}, and this disclaimer is governed by the laws of the State of Florida, USA.</p>"),
+"disclaimer.html": ("Disclaimer", f"<h1>Disclaimer</h1><p>Content on {NAME} is for general information only and is not investment, legal or professional advice. We work to verify facts against cited sources but cannot guarantee completeness or accuracy. Reports of funding, earnings or company plans are summaries of announcements, not recommendations to buy, sell or hold any security. Images are illustrations and not photographs of real events. {NAME} is not affiliated with any company it covers unless stated. Company names, product names and logos are trademarks of their owners. {NAME} is owned and operated by {L}, and this disclaimer is governed by the laws of the State of Florida, USA.</p>"),
 }
 CR = "<p>© 2026 Joshua Israel Ventures LLC. All rights reserved. HumanoidBeat is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p>"
 for f in ("terms.html", "privacy.html", "disclaimer.html"): legal[f] = (legal[f][0], legal[f][1] + CR)
@@ -649,36 +682,156 @@ _bys = {a["slug"]: a for a in A}
 TRK = [t for t in TRK if t["story"] in _bys]
 TRK_SLUGS = {t["story"] for t in TRK}
 TRK_PATH = "humanoid-robot-deployment-tracker.html"
+TRK_CSV = "humanoid-robot-deployment-tracker.csv"
+TRK_CARD = "img/deployment-matrix-summary.png"
+STAGE_LABEL = {"announced": "Announced", "pilot": "Pilot", "operating": "Operating"}
+CONF_LABEL = {"customer-confirmed": "Customer-confirmed", "vendor-only": "Vendor-only"}
+
+def _trk_counts(rows):
+    stages = {k: sum(1 for t in rows if t.get("stage") == k) for k in STAGE_LABEL}
+    confs = {k: sum(1 for t in rows if t.get("confirmation") == k) for k in CONF_LABEL}
+    hours_known = sum(1 for t in rows if t.get("known_hours") and not str(t.get("known_hours")).lower().startswith("unknown"))
+    return stages, confs, hours_known
+
+def write_tracker_csv(rows):
+    path = os.path.join(OUT, TRK_CSV)
+    fields = ["id", "robot", "where", "stage", "confirmation", "tasks", "units", "supervision", "known_hours", "unknowns", "status", "evidence_date", "evidence", "story_url"]
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        for t in rows:
+            w.writerow({
+                "id": t.get("id", ""),
+                "robot": t["robot"],
+                "where": t["where"],
+                "stage": t.get("stage", ""),
+                "confirmation": t.get("confirmation", ""),
+                "tasks": t["tasks"],
+                "units": t.get("units", "Unknown"),
+                "supervision": t.get("supervision", "Unknown"),
+                "known_hours": t.get("known_hours", "Unknown"),
+                "unknowns": t.get("unknowns", ""),
+                "status": t["status"],
+                "evidence_date": t.get("evidence_date", _bys[t["story"]]["date"]),
+                "evidence": t.get("evidence", ""),
+                "story_url": f"{SITE_URL}/news/{t['story']}.html",
+            })
+
+def write_tracker_card(rows, updated):
+    from PIL import Image, ImageDraw, ImageFont
+    stages, confs, hours_known = _trk_counts(rows)
+    im = Image.new("RGB", (1200, 630), "#0a0e14")
+    d = ImageDraw.Draw(im)
+    try:
+        font_lg = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 42)
+        font_md = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 26)
+        font_sm = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 20)
+    except OSError:
+        font_lg = font_md = font_sm = ImageFont.load_default()
+    d.rectangle((0, 0, 1200, 8), fill="#22d3ee")
+    d.text((48, 36), "HumanoidBeat deployment matrix", fill="#e8eef5", font=font_lg)
+    d.text((48, 96), f"{len(rows)} sourced entries  ·  updated {fd(updated)}", fill="#9fb0c3", font=font_md)
+    boxes = [
+        (48, 160, 270, "Announced", str(stages["announced"])),
+        (334, 160, 270, "Pilot", str(stages["pilot"])),
+        (620, 160, 270, "Operating", str(stages["operating"])),
+        (906, 160, 246, "Hours known", str(hours_known)),
+        (48, 360, 540, "Customer-confirmed", str(confs["customer-confirmed"])),
+        (612, 360, 540, "Vendor-only", str(confs["vendor-only"])),
+    ]
+    for x, y, w, label, value in boxes:
+        d.rounded_rectangle((x, y, x + w, y + 160), radius=16, fill="#111823", outline="#1f2b3a")
+        d.text((x + 20, y + 24), label, fill="#9fb0c3", font=font_sm)
+        d.text((x + 20, y + 68), value, fill="#22d3ee", font=font_lg)
+    d.text((48, 560), "humanoidbeat.com/humanoid-robot-deployment-tracker.html", fill="#9fb0c3", font=font_sm)
+    os.makedirs(OUT + "/img", exist_ok=True)
+    im.save(os.path.join(OUT, TRK_CARD), "PNG", optimize=True)
+
 if len(TRK) >= 5:
     _tu = f"{SITE_URL}/{TRK_PATH}"
-    _upd = max(_bys[t["story"]].get("updated", _bys[t["story"]]["date"]) for t in TRK)
-    _rows = "".join(f'<tr><td><strong>{esc(t["robot"])}</strong></td><td>{esc(t["where"])}</td><td>{esc(t["tasks"])}</td><td>{esc(t["status"])}</td><td><a href="news/{t["story"]}.html">Our report</a><br><span class="meta"><time datetime="{_bys[t["story"]]["date"]}">{fd(_bys[t["story"]]["date"])}</time></span></td></tr>' for t in TRK)
-    _intro = "Which humanoid robots are actually working, or being trialled, in factories, warehouses, shops and homes? This tracker lists every pilot, trial and deployment HumanoidBeat has reported, with the company, the site, the tasks and the status as stated in our sources."
-    _how = ("<h2>How this tracker works</h2><ul><li>Each row comes from a HumanoidBeat report, and each report links to its original sources at the bottom.</li>"
-            "<li>Status describes what the company or the cited outlet said. Company targets and plans are reported as targets, not outcomes, and robot counts are only listed where a source gives them.</li>"
-            "<li>We add a row when we report a new pilot or deployment, and update a row when the situation changes. Spot something missing or out of date? <a href=\"contact.html\">Tell us</a>.</li></ul>")
-    _tfaq = [("Where are humanoid robots being used today?", "In the reports we track, humanoid robots are being trialled or used mainly in car and parts factories (for example in China, Japan, South Korea and the US), in logistics, in one Danish supermarket restocking pilot and in a supervised home-cleaning service in San Francisco. Most are pilots or trials rather than large-scale deployments."),
+    _upd = "2026-12-23"
+    write_tracker_csv(TRK)
+    write_tracker_card(TRK, _upd)
+    _stages, _confs, _hours_known = _trk_counts(TRK)
+    def _pill(kind, value):
+        label = STAGE_LABEL.get(value) or CONF_LABEL.get(value) or value
+        return f'<span class="pill {esc(kind)} {esc(value)}">{esc(label)}</span>'
+    _rows = "".join(
+        f'<tr data-stage="{esc(t.get("stage",""))}" data-confirmation="{esc(t.get("confirmation",""))}">'
+        f'<td><strong>{esc(t["robot"])}</strong><br><span class="meta">{esc(t["where"])}</span></td>'
+        f'<td>{_pill("stage", t.get("stage",""))}</td>'
+        f'<td>{_pill("conf", t.get("confirmation",""))}</td>'
+        f'<td>{esc(t["tasks"])}</td>'
+        f'<td>{esc(t.get("units","Unknown"))}</td>'
+        f'<td>{esc(t.get("supervision","Unknown"))}</td>'
+        f'<td>{esc(t.get("known_hours","Unknown"))}</td>'
+        f'<td>{esc(t.get("unknowns",""))}</td>'
+        f'<td><a href="news/{t["story"]}.html">Our report</a><br><span class="meta"><time datetime="{esc(t.get("evidence_date", _bys[t["story"]]["date"]))}">{fd(t.get("evidence_date", _bys[t["story"]]["date"]))}</time></span>'
+        f'<br><span class="meta">{esc(t.get("evidence",""))}</span></td></tr>'
+        for t in TRK)
+    _cards = (
+        f'<div class="sum-cards" id="summary-cards">'
+        f'<article class="sum-card"><h2>Entries</h2><p class="sum-n">{len(TRK)}</p><p>Each row is tied to a dated HumanoidBeat report.</p></article>'
+        f'<article class="sum-card"><h2>Announced</h2><p class="sum-n">{_stages["announced"]}</p><p>A plan, order, exemption or target. Work has not been shown as under way.</p></article>'
+        f'<article class="sum-card"><h2>Pilot</h2><p class="sum-n">{_stages["pilot"]}</p><p>A trial, proof of concept or training run, as the cited source describes it.</p></article>'
+        f'<article class="sum-card"><h2>Operating</h2><p class="sum-n">{_stages["operating"]}</p><p>The source says the robots are working. That is still the source\'s claim.</p></article>'
+        f'<article class="sum-card"><h2>Customer-confirmed</h2><p class="sum-n">{_confs["customer-confirmed"]}</p><p>A named customer, or the site operator, is on the record in the cited reporting.</p></article>'
+        f'<article class="sum-card"><h2>Vendor-only</h2><p class="sum-n">{_confs["vendor-only"]}</p><p>The claim rests on the robot maker or a partner, without a customer confirmation in our sources.</p></article>'
+        f'<article class="sum-card"><h2>Hours published</h2><p class="sum-n">{_hours_known}</p><p>Rows where a source gave a visit length or a claimed task duration. Most rows have no hours.</p></article>'
+        f'</div>'
+    )
+    _share = (
+        '<div class="share-bar">'
+        f'<p><a class="btn" href="{TRK_CSV}" download>Download CSV</a> '
+        f'<a class="btn ghost" href="{TRK_CARD}" download>Download summary card</a> '
+        '<button type="button" class="btn ghost" id="trk-copy">Copy summary</button></p>'
+        f'<figure class="share-card"><img src="{TRK_CARD}" width="1200" height="630" alt="Summary card showing announced, pilot, operating, customer-confirmed and vendor-only counts from the HumanoidBeat deployment matrix" loading="lazy" decoding="async"><figcaption>Shareable summary card, generated from the matrix on this page.</figcaption></figure>'
+        '</div>'
+    )
+    _filters = (
+        '<form class="trk-filters" id="trk-filters">'
+        '<p><label for="flt-stage">Stage</label> <select id="flt-stage"><option value="">All stages</option><option value="announced">Announced</option><option value="pilot">Pilot</option><option value="operating">Operating</option></select></p>'
+        '<p><label for="flt-conf">Confirmation</label> <select id="flt-conf"><option value="">All rows</option><option value="customer-confirmed">Customer-confirmed</option><option value="vendor-only">Vendor-only</option></select></p>'
+        '<p class="meta" id="flt-count"></p>'
+        '</form>'
+    )
+    _intro = "Which humanoid robots are announced, in a pilot, or operating, and who actually confirmed it? This matrix lists every pilot, trial and deployment HumanoidBeat has reported. Each row separates announced work from pilots and operating claims, customer confirmation from vendor-only claims, and records the task, units, human supervision, known hours and the unknowns, with the date of the evidence."
+    _how = ("<h2>How this matrix works</h2><ul>"
+            "<li>Each row comes from a HumanoidBeat report, and each report links to its original sources at the bottom.</li>"
+            "<li><strong>Announced</strong> means a plan, order, exemption or target. <strong>Pilot</strong> means a trial or proof of concept. <strong>Operating</strong> means the cited source says the robots are working. Those labels follow the source; they are not our inspection of the site.</li>"
+            "<li><strong>Customer-confirmed</strong> means a named customer or the site operator is on the record in the reporting we cite. <strong>Vendor-only</strong> means the claim rests on the robot maker or a partner.</li>"
+            "<li>Units, supervision and hours are filled only when a source gives them. If the source is silent, the cell says Unknown.</li>"
+            "<li>Company targets stay targets. Robot counts appear only where a source gives them. Spot something missing or out of date? <a href=\"contact.html\">Tell us</a>.</li></ul>")
+    _tfaq = [("Where are humanoid robots being used today?", "In the reports we track, humanoid robots are being trialled or used mainly in car and parts factories, in logistics, in a Danish supermarket restocking pilot, in a supervised home-cleaning service in San Francisco, and in a handful of company-run factory trials. Most rows are announcements or pilots rather than large-scale deployments."),
+             ("What is the difference between announced, pilot and operating?", "Announced means a plan, order or target. Pilot means a trial or proof of concept. Operating means the cited source says the robots are working. A company can call a project a deployment while the published evidence still describes a pilot."),
+             ("Why do so many cells say Unknown?", "Most announcements do not publish robot counts, supervision ratios or hours worked. The matrix records that gap instead of filling it with an estimate."),
              ("Are these robots replacing workers?", "The companies in these reports describe the robots as taking on repetitive or physically demanding tasks. None of the sources we cite report specific job losses, and most projects are still at the pilot stage."),
-             ("How often is the tracker updated?", "We update it when we publish a new report on a humanoid pilot or deployment. The date at the top shows the newest report included.")]
+             ("How often is the tracker updated?", "We update it when we publish a new report on a humanoid pilot or deployment, or when we recode the evidence fields. The date at the top shows the latest matrix update.")]
     _faqh = "<h2>Common questions</h2>" + "".join(f"<h3>{esc(q)}</h3><p>{esc(x)}</p>" for q, x in _tfaq)
     _tld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Humanoid robot deployment tracker", "url": _tu, "description": _intro, "dateModified": _upd, "publisher": PUB,
              "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f'{t["robot"]}: {t["where"]}', "url": f"{SITE_URL}/news/{t['story']}.html"} for i, t in enumerate(TRK)]}},
-            {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in _tfaq]}]
+            {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in _tfaq]},
+            {"@context": "https://schema.org", "@type": "Dataset", "name": "HumanoidBeat deployment matrix", "description": _intro, "url": _tu, "dateModified": _upd, "creator": PUB,
+             "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{SITE_URL}/{TRK_CSV}"}]}]
     _hubl = " · ".join(f'<a href="topics/{h["slug"]}.html">{esc(h["name"])}</a>' for h in HUBS)
-    _trk_sorted = sorted((_bys[t["story"]] for t in TRK), key=lambda a: a.get("date", ""), reverse=True)
+    _trk_sorted = sorted({t["story"]: _bys[t["story"]] for t in TRK}.values(), key=lambda a: a.get("date", ""), reverse=True)
     _reads = next_reads(_trk_sorted[:4], "Read a deployment report", "img/", lambda b: "news/" + b["slug"] + ".html")
     _cmp = compare_box("Check another", [
         ("topics/deployments.html", "Pilots and deployments"),
         ("news/published-humanoid-runtimes-and-recharge-times.html", "Published runtimes and recharge times"),
-        ("news/humanoid-robot-prices-compared-2026.html", "Humanoid prices compared"),
+        ("news/humanoid-robot-prices-compared-2026.html#operating-cost", "Operating cost per productive hour"),
     ])
     _trk_crumbs = crumbs_html([("News", f"{SITE_URL}/"), ("Deployment tracker", None)])
     _trk_bld = crumbs_ld([("News", f"{SITE_URL}/"), ("Deployment tracker", _tu)])
+    _summary_text = f"HumanoidBeat deployment matrix, updated {fd(_upd)}: {len(TRK)} entries; {_stages['announced']} announced, {_stages['pilot']} pilot, {_stages['operating']} operating; {_confs['customer-confirmed']} customer-confirmed, {_confs['vendor-only']} vendor-only. {_tu}"
     page(TRK_PATH, "Humanoid Robot Deployment Tracker | HumanoidBeat",
-         "Where humanoid robots are working or being trialled: company, site, tasks and status for every pilot HumanoidBeat has reported, each linked to sources.",
+         "Evidence matrix of humanoid robot deployments: announced, pilot or operating, customer-confirmed or vendor-only, with tasks, units, supervision, hours and unknowns.",
          f'<div class="prose page hub tracker">{_trk_crumbs}<h1>Humanoid robot deployment tracker</h1><p class="byline">By <a rel="author" href="{SITE_URL}/about.html">{NAME} Staff</a></p><p>{esc(_intro)}</p><p class="meta">{len(TRK)} entries · last updated <time datetime="{_upd}">{fd(_upd)}</time></p>'
-         f'<div class="tbl"><table><thead><tr><th scope="col">Robot</th><th scope="col">Where</th><th scope="col">Tasks</th><th scope="col">Status (as reported)</th><th scope="col">Source</th></tr></thead><tbody>{_rows}</tbody></table></div>'
-         f'{_reads}{_how}{_faqh}{_cmp}<h2>Browse by topic</h2><p>{_hubl}</p></div>', 0, [_tld[0], _trk_bld], extra_head=f'<script type="application/ld+json">{json.dumps(_tld[1], ensure_ascii=False)}</script>')
+         f'{_cards}{_share}{_filters}'
+         f'<div class="tbl matrix"><table><thead><tr><th scope="col">Robot and site</th><th scope="col">Stage</th><th scope="col">Confirmation</th><th scope="col">Task</th><th scope="col">Units</th><th scope="col">Human supervision</th><th scope="col">Known hours</th><th scope="col">Unknowns</th><th scope="col">Dated evidence</th></tr></thead><tbody>{_rows}</tbody></table></div>'
+         f'<p class="meta" id="trk-summary" hidden>{esc(_summary_text)}</p>'
+         f'{_reads}{_how}{_faqh}{_cmp}<h2>Browse by topic</h2><p>{_hubl}</p></div>', 0, [_tld[0], _tld[2], _trk_bld], extra_head=f'<script type="application/ld+json">{json.dumps(_tld[1], ensure_ascii=False)}</script>',
+         image={"url": f"{SITE_URL}/{TRK_CARD}", "alt": "HumanoidBeat deployment matrix summary card"})
 else:
     TRK_PATH = None
 page("404.html", f"Page not found | {NAME}", "Page not found.", f'<div class="prose page"><h1>Page not found</h1><p>That page does not exist. <a href="{SITE_URL}/">Go to the latest news</a>.</p></div>', 0, base=SITE_URL + "/")
@@ -686,11 +839,11 @@ page("404.html", f"Page not found | {NAME}", "Page not found.", f'<div class="pr
 # sitemap (with image extension), robots, llms, feed, indexnow key
 
 # Image policy (Joshua 9 Nov 2026): /image-policy/ with Source captions
-_img_pol = """<h1>Image policy</h1><p class="byline">By <a rel="author" href="../about.html">Humanoid News Staff</a></p><p>Most images on HumanoidBeat are AI-generated illustrations. They do not show real events, real photographs or real people as they actually appeared, and they are not photos of the events we report. Under each one, the words "AI-generated image" are a link to this page.</p><p>Some articles use Creative Commons photographs. These are credited under the image with the photographer, the licence and a link to the original.</p>"""
-page("image-policy/index.html", f"Image policy | {NAME}", f"Image policy for {NAME}: how AI-generated and Creative Commons images are labelled.", f'<div class="prose page">{_img_pol}</div>', 1)
+_img_pol = """<h1>Image policy</h1><p class="byline">By <a rel="author" href="../about.html">Humanoid News Staff</a></p><p>Most images on HumanoidBeat are illustrations made for the story. They do not show real events, real photographs or real people as they actually appeared, and they are not photos of the events we report. Under each one, a small Source link opens this page.</p><p>Some articles use Creative Commons photographs. These are credited under the image with the photographer, the licence and a link to the original.</p>"""
+page("image-policy/index.html", f"Image policy | {NAME}", f"Image policy for {NAME}: how illustrations and Creative Commons images are credited.", f'<div class="prose page">{_img_pol}</div>', 1)
 
-LEGAL_LASTMOD = {"about.html": "2026-11-20", "standards.html": "2026-11-20"}
-urls = [("", max(a.get("updated", a["date"]) for a in A), None)] + [(f"news/{a['slug']}.html", a.get("updated", a["date"]), a["_og"]) for a in A] + ([("topics/", max(h["items"][0].get("updated", h["items"][0]["date"]) for h in HUBS), None)] if HUBS else []) + [(f"topics/{h['slug']}.html", h["items"][0].get("updated", h["items"][0]["date"]), None) for h in HUBS] + ([(TRK_PATH, _upd, None)] if TRK_PATH else []) + [(f, LEGAL_LASTMOD.get(f, BUILD_DATE), None) for f in legal] + [("image-policy/", "2026-11-20", None)]
+LEGAL_LASTMOD = {"about.html": "2026-12-23", "standards.html": "2026-12-23"}
+urls = [("", max(a.get("updated", a["date"]) for a in A), None)] + [(f"news/{a['slug']}.html", "2026-12-23" if a["slug"] == "humanoid-robot-prices-compared-2026" else a.get("updated", a["date"]), a["_og"]) for a in A] + ([("topics/", max(h["items"][0].get("updated", h["items"][0]["date"]) for h in HUBS), None)] if HUBS else []) + [(f"topics/{h['slug']}.html", h["items"][0].get("updated", h["items"][0]["date"]), None) for h in HUBS] + ([(TRK_PATH, _upd, None)] if TRK_PATH else []) + [(f, LEGAL_LASTMOD.get(f, BUILD_DATE), None) for f in legal] + [("image-policy/", "2026-12-23", None)]
 def sm(u, d, im):
     x = f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{d}</lastmod>"
     if im: x += f"<image:image><image:loc>{im['url']}</image:loc></image:image>"
@@ -702,7 +855,7 @@ bots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "Clau
 open(OUT + "/ads.txt", "w").write("")  # AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
 open(OUT + "/robots.txt", "w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\nSitemap: {SITE_URL}/news-sitemap.xml\n")
 open(OUT + f"/{INDEXNOW_KEY}.txt", "w").write(INDEXNOW_KEY)
-open(OUT + "/llms.txt", "w").write(f"# {NAME}\n\n> {DESC}\n\n## Articles\n" + "".join(f"- [{a['title']}]({SITE_URL}/news/{a['slug']}.html): {a['summary']}\n" for a in A) + "\n## Topics\n- [Topics](" + SITE_URL + "/topics/): Hubs by company and theme\n" + "".join(f"- [{h['h1']}]({SITE_URL}/topics/{h['slug']}.html)\n" for h in HUBS) + (f"\n## Resources\n- [Humanoid robot deployment tracker]({SITE_URL}/{TRK_PATH}): every humanoid pilot and deployment we have reported, with sources\n" if TRK_PATH else "") + f"\n## About\n- [About]({SITE_URL}/about.html)\n- [Editorial standards]({SITE_URL}/standards.html)\n- [Corrections]({SITE_URL}/corrections.html)\n- [Contact]({SITE_URL}/contact.html)\n- [Image policy]({SITE_URL}/image-policy/)\n- [RSS]({SITE_URL}/feed.xml)\n")
+open(OUT + "/llms.txt", "w").write(f"# {NAME}\n\n> {DESC}\n\n## Articles\n" + "".join(f"- [{a['title']}]({SITE_URL}/news/{a['slug']}.html): {a['summary']}\n" for a in A) + "\n## Topics\n- [Topics](" + SITE_URL + "/topics/): Hubs by company and theme\n" + "".join(f"- [{h['h1']}]({SITE_URL}/topics/{h['slug']}.html)\n" for h in HUBS) + (f"\n## Resources\n- [Humanoid robot deployment tracker]({SITE_URL}/{TRK_PATH}): evidence matrix of announced, pilot and operating humanoid deployments, with a CSV download\n- [Operating cost per productive hour]({SITE_URL}/news/humanoid-robot-prices-compared-2026.html#operating-cost): worksheet using your own supervision, maintenance, uptime and energy assumptions\n" if TRK_PATH else "") + f"\n## About\n- [About]({SITE_URL}/about.html)\n- [Editorial standards]({SITE_URL}/standards.html)\n- [Corrections]({SITE_URL}/corrections.html)\n- [Contact]({SITE_URL}/contact.html)\n- [Image policy]({SITE_URL}/image-policy/)\n- [RSS]({SITE_URL}/feed.xml)\n")
 def rfc(d): return datetime.datetime.fromisoformat(d + "T12:00:00+00:00").strftime("%a, %d %b %Y %H:%M:%S +0000")
 def rfc_article(a):
     raw = (a.get("publish_at") or "").strip()
