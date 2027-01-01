@@ -48,8 +48,9 @@ SUGGEST = {1: "Joshua to review the exact wording; do not soften to dodge review
            4: "Add a source URL that was actually accessed and supports every material claim.",
            5: "Reframe as attributed reporting, not advice; check no returns are promised.",
            6: "Confirm every election logistics detail with the relevant election authority, then Joshua approves.",
-           7: "Make the headline match the evidence (attribute: 'X says'); label synthetic media clearly.",
+           7: "Make the headline match the evidence (attribute: 'X says'); use Announced/Reported/Confirmed labels; label synthetic media clearly as AI-generated image.",
            8: "Send to the Personal assistant with priority; never republish automatically."}
+EVIDENCE_OK = {"announced", "reported", "confirmed"}
 
 def sha(article):
     a = {k: v for k, v in article.items() if not k.startswith("_")}
@@ -93,6 +94,17 @@ def check(a, prov=None):
     srcs = [s.get("url", "") for s in a.get("sources", [])]
     if not any(re.match(r"https?://[^\s/]+\.[^\s/]+", u) for u in srcs): flags.append((4, "no source URL"))
     if not a.get("title") or not a.get("body"): flags.append((4, "missing title/body"))
+    status = (a.get("evidence_status") or "").strip().lower()
+    if status and status not in EVIDENCE_OK:
+        flags.append((7, f"evidence_status '{status}' is not announced|reported|confirmed"))
+    if not status:
+        flags.append((7, "missing evidence_status (announced|reported|confirmed)"))
+    dated = 0
+    for s in a.get("sources", []):
+        if s.get("date") or s.get("published") or s.get("accessed") or re.search(r"20\d{2}", s.get("title") or ""):
+            dated += 1
+    if a.get("sources") and dated == 0:
+        flags.append((4, "no timestamped source dates (date/accessed/published or dated title)"))
     for kind, path, spec in images(a):
         rel = os.path.relpath(path, HERE) if path.startswith(HERE) else os.path.basename(path)
         if kind.startswith("inline"): rel = "src-img/inline/" + os.path.basename(path)
@@ -107,6 +119,12 @@ def check(a, prov=None):
             if not (rec.get("permission") and rec.get("permission_doc")): flags.append((3, f"{kind} image {rel}: third-party image without documented permission"))
         else: flags.append((3, f"{kind} image {rel}: unknown origin '{rec.get('origin')}'"))
         if not spec.get("alt"): flags.append((7, f"{kind} image {rel}: no alt text"))
+        blob = (spec.get("alt", "") + " " + spec.get("caption", "") + " " + spec.get("note", "")).lower()
+        # Positive third-party media claims only (ignore "no logos" / "not a photo" disclaimers on AI scenes).
+        if rec.get("origin") != "licensed" and re.search(
+            r"\b((company|brand|official)\s+logo|press\s+photo|drone\s+footage|stock\s+photo|screenshot of)\b", blob
+        ):
+            flags.append((3, f"{kind} image {rel}: appears to be logo/footage/press photo without licensed provenance"))
     fields = [("title", a.get("title", "")), ("summary", a.get("summary", "")), ("seo_title", a.get("seo_title", ""))] + \
              [("body", strip(p)) for p in a.get("body", [])] + [("analysis", strip(p)) for p in a.get("analysis", [])] + \
              [("why", strip(p)) for p in a.get("why", [])] + [("image", (sp.get("alt", "") + " " + sp.get("caption", ""))) for _, _, sp in images(a)]
@@ -117,7 +135,10 @@ def check(a, prov=None):
     for name in ("title", "seo_title"):
         txt = a.get(name, "")
         m = re.search(P[7], txt, re.I)
-        if m: flags.append((7, f"{name}: {txt}"))
+        if m:
+            attributed = re.search(r"\b(says?|said|according to|reports?|reported|called|described)\b", txt, re.I)
+            if not attributed or status == "confirmed":
+                flags.append((7, f"{name}: {txt}"))
     seen, out = set(), []
     for r, t in flags:
         if (r, t) not in seen: seen.add((r, t)); out.append((r, t))

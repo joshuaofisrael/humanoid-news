@@ -1,177 +1,177 @@
 [
  {
-  "slug": "agco-agility-digit-pilot-hesston-kansas",
-  "sha256": "30493f69a900c352f757ba052c46142f261ca475df3aa205a837a0bfbd7105c5",
-  "live_since": "2026-10-25"
- },
- {
-  "slug": "agibot-110-a3-humanoids-guinness-dance-record",
-  "sha256": "5a9742b4d33f73d7c864968e4adb4210e686c19b113c3e1521b6495e776bcceb",
-  "live_since": "2026-10-26"
- },
- {
-  "slug": "agility-digit-5-nvidia-igx-thor-pittsburgh-hub",
-  "sha256": "7d1f0285de3ccd8c6ab13984a21330b58fd69b164d170dfec32175d3fd821001",
-  "live_since": "2026-10-25"
- },
- {
-  "slug": "aimoga-mobo-family-companion-humanoid-preorders",
-  "sha256": "b2701af3edee0ea6470c06a3487f13a75055b1c7c449f11f0238039f77e4861d",
-  "live_since": "2026-10-24"
- },
- {
-  "slug": "alibaba-amap-lambda0-humanoid-model-human-video",
-  "sha256": "a5a58f79aa6f445623199543af7b81f6e733ee4f236c80a3852601e8474e3ef2",
-  "live_since": "2026-10-25"
- },
- {
-  "slug": "amazon-whole-body-dexterity-humanoid-torso-carrying",
-  "sha256": "93ff84ba93ad2c941d51c558d4622277fb5bb0d6c074288517d129a559a18ed7",
-  "live_since": "2026-10-26"
- },
- {
-  "slug": "casbot-a-plus-plus-round-shoemaking-mining-robots",
-  "sha256": "4c1464e6879123e1472b6d9ff4d08ee836105b34e9fdac674d2ef213bd7ccfe7",
-  "live_since": "2026-10-27"
- },
- {
-  "slug": "china-100000-humanoids-2026-first-national-standards",
-  "sha256": "dce40e6803f46d5c0da76e1307ec6ad37ad5b0aa37d75d8fad82a3b80d243f79",
-  "live_since": "2026-10-20"
- },
- {
-  "slug": "chinese-humanoid-makers-seek-trials-in-south-korea",
-  "sha256": "5f251c33507ca4215f009cf60531712581970438dd5075fb33225a6d88539f08",
-  "live_since": "2026-10-24"
- },
- {
-  "slug": "eka-robotics-150m-series-a-vision-force-action",
-  "sha256": "01baf6ca8a5046b75c448aa817c10b68c68eabe0ba1d6dbb879edf557e4b0e16",
-  "live_since": "2026-10-20"
- },
- {
-  "slug": "eth-zurich-acp-humanoid-climbing-contact-planning",
-  "sha256": "2927c4d369ed3de9736866ae221a4c75d93e7b21d4d13b33aa169d553dc0869a",
-  "live_since": "2026-10-26"
- },
- {
-  "slug": "faw-volkswagen-ubtech-humanoid-logistics-trials",
-  "sha256": "ae1c18872b21252e14eda1c729073050e2e8a95f176ac4a6c91e56f22f7bbac0",
-  "live_since": "2026-10-26"
- },
- {
-  "slug": "figure-04-design-lock-index-data-helix-3",
-  "sha256": "77cb1866e17bf07bae81d147ca50bfbab3d511c5ca9ea713160207715bf352b0",
-  "live_since": "2026-10-25"
- },
- {
-  "slug": "fotex-unitree-hive-grocery-restocking-pilot",
-  "sha256": "9c6722634127662c905c1c749a4a3fe811df8c674cdb707d5c809123c4d7fa6c",
-  "live_since": "2026-10-22"
+  "slug": "neura-4ne1-gen-4-tum-robogym-munich",
+  "sha256": "ccc9a9d593349e3411a7356eeb7733095ac86bf7602605563e191ab280fea837",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
  },
  {
   "slug": "generative-bionics-amd-physical-ai-data-factory-italy",
-  "sha256": "cca2c1617368bcd34803504530a20852c91b85277880cdb6bee3ecf43b9abc78",
-  "live_since": "2026-10-24"
+  "sha256": "1b1c23c0f127f919664048800012160af100958749865ae4fd4c80a3170b797f",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
  },
  {
-  "slug": "gxo-agility-digit-two-more-sites-three-manufacturing-customers",
-  "sha256": "1cea729965abd9723ef24110e74a6b253c80d65937936ff18148532d5a05d18f",
-  "live_since": "2026-10-27"
+  "slug": "aimoga-mobo-family-companion-humanoid-preorders",
+  "sha256": "08ecfde9cae32aa76d2ea9d47358a8907b3079d1d3a0649f0a64aecec14c8ac2",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
  },
  {
-  "slug": "korea-safety-rules-robros-humanoids-factories",
-  "sha256": "21461174728cf7343a3449e7f78930a43583b753bff6546898f12e70e67fe6b1",
-  "live_since": "2026-10-14"
- },
- {
-  "slug": "minerva-humanoids-10m-pre-seed-general-catalyst",
-  "sha256": "a11e395eab8173679d62b171aed99b1b954bd3682627daf47ccd17351d691c3d",
-  "live_since": "2026-10-06"
- },
- {
-  "slug": "mosense-rmb100m-angel-plus-robot-electronic-skin",
-  "sha256": "43938eb2732e1822cebfc275df298194f0501d324585adbea0ac8617a2ebe552",
-  "live_since": "2026-10-27"
- },
- {
-  "slug": "neura-4ne1-gen-4-tum-robogym-munich",
-  "sha256": "f469173e4ac0e5bd9c508db1730b21692c8603c433f74746555238545c2ebf84",
-  "live_since": "2026-10-24"
- },
- {
-  "slug": "noetix-robotics-hong-kong-ipo-filing-report",
-  "sha256": "f6c7fe8b7b28ee5ae586d24d2e327621b90182a2b772ba2884cf49ff4a8e69cc",
-  "live_since": "2026-10-27"
- },
- {
-  "slug": "nvidia-isaac-agile-one-sn-reference-humanoid",
-  "sha256": "bb6f608c1aaf92078cde3bb91c067c53c89babcf9baf2b7586cffa212ebce3b5",
-  "live_since": "2026-10-21"
- },
- {
-  "slug": "realbotix-echo-companion-humanoid-line-2027",
-  "sha256": "5849b2006eb842e02191b7afdfcd9024a7843fbf08c5a72533cf56dab1c0c63d",
-  "live_since": "2026-10-26"
- },
- {
-  "slug": "rokae-10000th-humanoid-force-controlled-arm",
-  "sha256": "cc52455a60e65fc4d4783da9a3bf006bdb389c518bffd8130932c69739ded88d",
-  "live_since": "2026-10-26"
- },
- {
-  "slug": "schaeffler-taicang-humanoids-build-humanoid-actuators",
-  "sha256": "b6ca0e5ff2c42aa22263b287a00c2ac90c05ebae989dd457432943416e6b9ae7",
-  "live_since": "2026-10-20"
- },
- {
-  "slug": "supermimic-berkeley-humanoid-control-one-gpu",
-  "sha256": "34f9cb9a46d50c229727abd0ab5177876680f234b69a1cced03fa1b3d34f1198",
-  "live_since": "2026-10-21"
- },
- {
-  "slug": "tesla-optimus-deliveries-late-2027",
-  "sha256": "9643ef0eb232cd7c4a22876d14aad38950965222c6f03aac27590a3e8c6e8bcb",
-  "live_since": "2026-10-22"
- },
- {
-  "slug": "toyota-honda-humanoid-factory-trials-japan",
-  "sha256": "beafd13897d9d25048c2f33251bbf0307fa3d79097af431cc7ce748b482e4627",
-  "live_since": "2026-10-26"
- },
- {
-  "slug": "unitree-h2-x-loses-leg-side-flip-hangzhou",
-  "sha256": "0b471bd21ae8f84d784596298d5a16043184d2648d8d177872dd53fe394cf787",
-  "live_since": "2026-10-27"
- },
- {
-  "slug": "unitree-rehearsal-self-evolving-robot-ai",
-  "sha256": "71a8edd9fee636e148d2346e91f745b5e45beb0b256ae4cde457b7f2163b197f",
-  "live_since": "2026-10-22"
- },
- {
-  "slug": "why-figure-03-treadmill-test-is-trending",
-  "sha256": "b71b5057abd1199dd39118e89fe42d68888794e89d014ef7a3eeef3a71b30a5b",
-  "live_since": "2026-10-22"
+  "slug": "chinese-humanoid-makers-seek-trials-in-south-korea",
+  "sha256": "0bead8a782f04a25d4fb7e37d62f213f423786e0153c9c4cde71f82a9f000ca8",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
  },
  {
   "slug": "why-ucla-phonebot-smartphone-humanoid-is-trending",
-  "sha256": "e7bcc6811d1b894a18c2a6fef0ccd729d563b1bfc184e97612a32fa71497bbd1",
-  "live_since": "2026-10-24"
+  "sha256": "7ac54a9eb9bb8b8e3b0e68a4271151d7325788afb8a9f8f7d7b33525c075917a",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "unitree-rehearsal-self-evolving-robot-ai",
+  "sha256": "579a42044fd9dc66284f1f97da2e9118ea3d10e2bcf09a8966fdce64fe927c39",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
  },
  {
   "slug": "why-unitree-h2-x-guardian-video-is-trending",
-  "sha256": "1d28de7e456c8e6e07aef2076370fe143c0874cc6786b4e199a247b1565646d3",
-  "live_since": "2026-10-22"
+  "sha256": "95210d42021440f8f0b4380f8757b9b4e470f47074c92f8fef7984bcf12d1efd",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "why-figure-03-treadmill-test-is-trending",
+  "sha256": "2a9c43904fcd5bd34cab8446e0ce198e5ead16751afad55d3389b6a36bc2aa89",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "tesla-optimus-deliveries-late-2027",
+  "sha256": "f04d5778c77387a439f88eb9093f1ed51dd1ea05f1b2f02a22c3657d398daf8b",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "fotex-unitree-hive-grocery-restocking-pilot",
+  "sha256": "1d873cf8a953e96a7cbd3cce9ef09de470e620c0b1f41eb15bb1d09d2c807262",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "supermimic-berkeley-humanoid-control-one-gpu",
+  "sha256": "ae70ebb1b98f127af9ad145586a32db53d37ae59ea43e8aa7cd3a737c5cc88aa",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "nvidia-isaac-agile-one-sn-reference-humanoid",
+  "sha256": "65fa80010c805a65925dc85b594c9d6a117726cf39504163f31c599d1b795823",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "schaeffler-taicang-humanoids-build-humanoid-actuators",
+  "sha256": "c383cf1eb111c5240506d337e7ab751ef794a3aab85828ce9fff27cff42f0970",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "eka-robotics-150m-series-a-vision-force-action",
+  "sha256": "d96931caea2abc2888afd066df3680a129d1054528bc2cec546780b3317d5995",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "china-100000-humanoids-2026-first-national-standards",
+  "sha256": "d6a6ee8457560253fa956ff12a2f11e3943c7cef3e5f8306e368869e13dacc9a",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "korea-safety-rules-robros-humanoids-factories",
+  "sha256": "0ea151872f2830b8b8e49636c908b2352b85956aaa83e95878568e00de6f4eee",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "minerva-humanoids-10m-pre-seed-general-catalyst",
+  "sha256": "b9892fe9ad563b9e763dc4e6577ca8b8f51dd1f35be7fa44acb7ade6ca076748",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "agility-digit-5-nvidia-igx-thor-pittsburgh-hub",
+  "sha256": "53a6e606206ee10956983f8c54065790d3ec986373f060c9bbc151fa74669d75",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "agco-agility-digit-pilot-hesston-kansas",
+  "sha256": "738bcf9aae4a9bd5dc32d7e66be2a9f93ffbd36c1d29914b59fa31e300df3db8",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "figure-04-design-lock-index-data-helix-3",
+  "sha256": "dacfb427fdf3e0e6c7b664f3c6ec61a27514e422b4a5cc435d8194b5926a4475",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "alibaba-amap-lambda0-humanoid-model-human-video",
+  "sha256": "fb98c41951fa7862394c81b16f735a3d3f02c7dc1c25001afe48849c5f6a79a9",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
  },
  {
   "slug": "xpeng-iron-vla-2-gesture-demo",
-  "sha256": "71ecb4de3d5ca5b74ad0b205568d13e8b7c91b7b8840c3c2a76f22a9e7c08463",
-  "live_since": "2026-10-25"
+  "sha256": "1e9ea4e96460afe5d100f26a03d16164a0e130b50134334fa1e386a1ac920320",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "eth-zurich-acp-humanoid-climbing-contact-planning",
+  "sha256": "0e1cd7c2d6ec8f0181e9fb766f64eb48a8ff67baa35bda9c4d2c3bbf69b9ff71",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "agibot-110-a3-humanoids-guinness-dance-record",
+  "sha256": "8650663a2ef090a23d25142fe42a260c2ac9f6f0d9892e6e856d5b295fbbb035",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "amazon-whole-body-dexterity-humanoid-torso-carrying",
+  "sha256": "bd714e449d211ada3ea6de094f816c721765c4cacd7c520653d1143521630591",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "rokae-10000th-humanoid-force-controlled-arm",
+  "sha256": "0acc4c5003f6b9d2d0b8cb831d69b996a53a4fe0c474dde7140154a0ab73e54c",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
  },
  {
   "slug": "yaskawa-humanoid-launch-within-two-years-tokyo-robotics",
-  "sha256": "2dc765f2ee6d50a19a0377db6086efc2ce270a83c8d31da4f5d28f17f0dc9e2d",
-  "live_since": "2026-10-26"
+  "sha256": "50df3794837a1c0bb711f1a3bb1c897b7ba3007373d72068c22cb1e5e1b1bbbf",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "realbotix-echo-companion-humanoid-line-2027",
+  "sha256": "6434699673af846ba8ba5ea0d0514a1a3407be5433b840849815ed7d8b302fa0",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "toyota-honda-humanoid-factory-trials-japan",
+  "sha256": "72e31b83b5d01fdb101fb334fdf83573130d2460350db6d5432899faacec5bfd",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "faw-volkswagen-ubtech-humanoid-logistics-trials",
+  "sha256": "251ee9781cb630a182ac488a13f9c6390f4b20fe37b0f918e98c9a7f110a6324",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "gxo-agility-digit-two-more-sites-three-manufacturing-customers",
+  "sha256": "a04b97dad7d31981ec96a7a123789b5cb9bb112b6a9efc536ec143a757ed757d",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "casbot-a-plus-plus-round-shoemaking-mining-robots",
+  "sha256": "ebfe0bc3d73ad869f901d0ab5fae328701b2e88e64b19675f0112d201de1818d",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "mosense-rmb100m-angel-plus-robot-electronic-skin",
+  "sha256": "b6dfb7d84f873a3534b3f7293fd5c7970cbfe1fb3934b2107ebcef578b133f6c",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "noetix-robotics-hong-kong-ipo-filing-report",
+  "sha256": "8c3a851ece7386ee626034b9aeb8494bc79d2aa0a0d08b13336fe7b53629b943",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
+ },
+ {
+  "slug": "unitree-h2-x-loses-leg-side-flip-hangzhou",
+  "sha256": "d5db3abf3507b644b1582b508dc3c6d7f414eae01bdda5f8cf3878861e4e5e36",
+  "note": "hash refreshed 2027-01-01 after evidence_status/source-date metadata; not a new rights clearance"
  }
 ]

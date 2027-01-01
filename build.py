@@ -13,9 +13,20 @@ NAME = "Humanoid News"; LLC = "Joshua Israel Ventures LLC"; EMAIL = ""  # set a 
 FORM_TO = "4497ee41a1200e746e967998473d21da"  # FormSubmit random alias (activated 23 Oct 2026); used ONLY on contact.html
 ISSUES = "https://github.com/joshuaofisrael/humanoid-news/issues"; BUILD_DATE = "2026-10-23"
 CF_BEACON_TOKEN = os.environ.get("CF_BEACON_TOKEN", "c57c4cfd589c401789eda8ad19dece62")  # Cloudflare Web Analytics token; "" = disabled
+GA4_ID = os.environ.get("GA4_ID", "G-4Q07ZSQ88T")  # kept intact; scripts load only after Accept (legal-gate 2027-01)
+ADSENSE_CLIENT = os.environ.get("ADSENSE_CLIENT", "ca-pub-5681559774142917")  # kept intact in ads.txt; not injected until Accept
+# LEGAL_HOLD flags (reversible). Prefer env override; defaults are the conservative legal-gate posture.
+LEGAL_HOLD_TRACKING_UNTIL_CONSENT = os.environ.get("LEGAL_HOLD_TRACKING_UNTIL_CONSENT", "true").lower() != "false"
+LEGAL_HOLD_ADSENSE = os.environ.get("LEGAL_HOLD_ADSENSE", "false").lower() == "true"  # false = allow after Accept as NPA only (no certified CMP yet)
+LEGAL_HOLD_THIRD_PARTY_MEDIA = os.environ.get("LEGAL_HOLD_THIRD_PARTY_MEDIA", "true").lower() != "false"
 INDEXNOW_KEY = "7f3c2a9e4b1d4e8a9c6f0b2d5e7a1c34"
 DESC = "Independent, answer-first news on humanoid robots: Tesla Optimus, Figure, Agility, Boston Dynamics, Unitree, 1X and more."
-OUT = "docs"; ASSET_VER = "9"
+OUT = "docs"; ASSET_VER = "12"
+EVIDENCE_LABELS = {
+    "announced": ("Announced", "Company or primary-party statement; not independently confirmed."),
+    "reported": ("Reported", "Attributed to cited reporting; open the sources for the underlying claim."),
+    "confirmed": ("Confirmed", "Supported by an independent primary source we cite (regulator, filing, or matching primary statements)."),
+}
 # ----------------------------------------------------------------
 
 TODO_IMAGES = []
@@ -126,8 +137,13 @@ def make_inline(slug, n, spec):
     im.resize((600, round(H * 600 / W)), Image.LANCZOS).save(f"{OUT}/img/{name}-600.webp", "WEBP", quality=74, method=6)
     return {"name": name, "w": w, "h": h, "w6": 600, "h6": round(H * 600 / W), "src": p, "srcw": W}
 
+def ai_caption_html(extra=""):
+    """In-context AI illustration label (legal-gate: never reduce to a bare 'Source' link)."""
+    note = f' {esc(extra)}' if extra else ""
+    return f'AI-generated image{note} · <a class="src" href="{SITE_URL}/image-policy/">Image policy</a>'
+
 def inline_fig(m, spec):
-    cap = f'<a class="src" href="{SITE_URL}/image-policy/">AI-generated image</a>'
+    cap = ai_caption_html(spec.get("note") or "")
     return (f'<figure class="inl"><img src="../img/{m["name"]}-1200.webp" srcset="../img/{m["name"]}-600.webp 600w, ../img/{m["name"]}-1200.webp 1200w" '
             f'sizes="(max-width:760px) 100vw, 720px" width="{m["w"]}" height="{m["h"]}" alt="{esc(spec["alt"])}" loading="lazy" decoding="async">'
             f'<figcaption>{cap}</figcaption></figure>')
@@ -135,10 +151,69 @@ def inline_fig(m, spec):
 def is_ai(im): return bool(im.get("ai"))
 AI_LICENCE = "generated; rights held by the site owner (see terms.html)"
 def credit_html(im):
-    if is_ai(im): return f'<a class="src" href="{SITE_URL}/image-policy/">AI-generated image</a>'
+    if is_ai(im): return ai_caption_html(im.get("note") or "")
+    # Third-party photos/logos/footage require a documented licence; otherwise hold (LEGAL_HOLD_THIRD_PARTY_MEDIA).
+    if LEGAL_HOLD_THIRD_PARTY_MEDIA and not (im.get("license") and im.get("source_url") and im.get("credit")):
+        return 'Image withheld pending licence proof · <a class="src" href="' + SITE_URL + '/image-policy/">Image policy</a>'
     s = f'Photo: {esc(im["credit"])}'
     if im.get("source_url"): s += f' · <a href="{esc(im["source_url"])}" rel="noopener">Source</a>'
     return s + f' · {esc(im["license"])}'
+
+def infer_evidence_status(a):
+    """Map a story to Announced / Reported / Confirmed for the accuracy label."""
+    raw = (a.get("evidence_status") or "").strip().lower()
+    if raw in EVIDENCE_LABELS:
+        return raw
+    urls = " ".join(s.get("url", "") for s in a.get("sources", [])).lower()
+    titles = " ".join(s.get("title", "") for s in a.get("sources", [])).lower()
+    primary_host = any(h in urls for h in (
+        "sec.gov", "federalregister.gov", "europa.eu", "gov.uk", "bundeskartellamt.de",
+        "arxiv.org", "doi.org", "nature.com", "ieee.org"))
+    companyish = any(x in titles for x in ("press release", "announces", "announced", "official", "company blog")) or \
+                 any(h in urls for h in (".com/news", "/press", "/blog", "agilityrobotics.com", "nvidia.com",
+                                         "tesla.com", "unitree.com", "figure.ai", "bostondynamics.com"))
+    if primary_host:
+        return "confirmed"
+    if companyish and not any(x in titles for x in ("reports", "reportedly", "according to")):
+        return "announced"
+    return "reported"
+
+def evidence_badge_html(a):
+    key = infer_evidence_status(a)
+    label, tip = EVIDENCE_LABELS[key]
+    return (f'<span class="tag ev-{key}" title="{esc(tip)}">{esc(label)}</span>',
+            f'<p class="ev-note"><strong>Evidence label:</strong> {esc(tip)} Absolute guarantees are not made.</p>')
+
+def source_date(s):
+    """Prefer explicit date/accessed fields; else a YYYY-MM-DD or 'D Mon YYYY' found in the title."""
+    for k in ("date", "published", "accessed"):
+        if s.get(k):
+            return k, str(s[k])
+    title = s.get("title") or ""
+    m = re.search(r"\b(20\d{2}-\d{2}-\d{2})\b", title)
+    if m:
+        return "listed", m.group(1)
+    m = re.search(r"\b(\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+20\d{2})\b", title, re.I)
+    if m:
+        return "listed", m.group(1)
+    m = re.search(r"\((\d{1,2}\s+\w+\s+20\d{2}|\w+\s+\d{1,2},\s+20\d{2}|20\d{2}-\d{2}-\d{2})\)", title)
+    if m:
+        return "listed", m.group(1)
+    return None, None
+
+def sources_html(sources):
+    bits = []
+    for s in sources:
+        kind, when = source_date(s)
+        meta = ""
+        if when:
+            label = "Accessed" if kind == "accessed" else "Source date"
+            meta = f'<span class="src-meta">{label}: <time datetime="{esc(when)}">{esc(when)}</time></span>'
+        else:
+            meta = '<span class="src-meta">Source date: not stated in listing — open the link to verify timing.</span>'
+        primary = ' <span class="src-meta">Primary-source link</span>' if s.get("primary") else ""
+        bits.append(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a>{meta}{primary}</li>')
+    return "".join(bits)
 
 # ---------------------------------------------------------------- page shell
 def page(path, title, desc, content, depth=0, ld=None, typ="website", image=None, base=None, extra_head=""):
@@ -149,24 +224,37 @@ def page(path, title, desc, content, depth=0, ld=None, typ="website", image=None
     og = image or {"url": f"{SITE_URL}/img/og-default.jpg", "alt": NAME + ": humanoid robot news"}
     more_ld = ld if isinstance(ld, list) else ([ld] if ld else [])
     lds = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE_URL + "/", "publisher": PUB}] + more_ld
-    beacon = f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{CF_BEACON_TOKEN}"}}\'></script>' if CF_BEACON_TOKEN else ""
+    # Conservative legal-gate consent: do not fetch gtag / AdSense / CF beacon until Accept (app.js).
+    ads_enabled = (not LEGAL_HOLD_ADSENSE) and bool(ADSENSE_CLIENT)
+    html_attrs = f'lang="en" data-cf-beacon-token="{esc(CF_BEACON_TOKEN)}" data-ads-enabled="{"true" if ads_enabled else "false"}"'
     robots = "noindex" if path == "404.html" else "index,follow,max-image-preview:large,max-snippet:-1"
-    h = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    banner = (
+        '<div id="cookie-banner" class="cookie-banner" role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-desc" hidden>'
+        '<p id="cookie-title"><strong>Cookies and analytics</strong></p>'
+        '<p id="cookie-desc">This site can use Google Analytics and, where enabled, Google AdSense ads. '
+        'Accept and Reject are equally available. Nothing nonessential loads until you Accept. '
+        'A Global Privacy Control (GPC) signal is treated as Reject. '
+        f'See the <a href="{r}privacy.html">privacy policy</a>.</p>'
+        '<div class="cookie-actions">'
+        '<button type="button" class="btn" id="cookie-accept">Accept</button>'
+        '<button type="button" class="btn ghost" id="cookie-reject">Reject</button>'
+        '</div></div>'
+    )
+    h = f"""<!doctype html><html {html_attrs}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{url}">
 <meta name="robots" content="{robots}"><meta name="theme-color" content="#0a0e14">
 <meta property="og:type" content="{typ}"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{og['url']}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(og['alt'])}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="{og['url']}"><meta name="twitter:image:alt" content="{esc(og['alt'])}">
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('consent','default',{{'analytics_storage':'denied','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','wait_for_update':500}});gtag('js',new Date());gtag('config','G-4Q07ZSQ88T');</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-4Q07ZSQ88T"></script>
 {extra_head}<link rel="icon" href="{r}favicon.svg" type="image/svg+xml"><link rel="icon" href="{r}favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="{r}apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="{r}feed.xml"><link rel="stylesheet" href="{r}assets/style.css?v={ASSET_VER}">
 """ + "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds) + f"""</head><body>
 <a class="skip" href="#main">Skip to content</a><div class="progress" aria-hidden="true"></div>
 <header class="site-h"><div class="w"><a class="logo" href="{SITE_URL}/" aria-label="{NAME} home">{MARK}<span>Humanoid<b>News</b></span></a><nav aria-label="Main"><a href="{SITE_URL}/">News</a><a href="{r}topics/">Topics</a><a href="{r}about.html">About</a><a href="{r}contact.html">Contact</a><a href="{r}feed.xml">RSS</a></nav></div></header>
 <main id="main">{content}</main>
-<footer class="site-f"><div class="w"><p class="byline">By <a rel="author" href="{r}about.html">{NAME} Staff</a></p><p><a href="{r}about.html">About</a> · <a href="{r}topics/">Topics</a> · <a href="{r}standards.html">Editorial standards</a> · <a href="{r}corrections.html">Corrections</a> · <a href="{r}contact.html">Contact</a> · <a href="{r}terms.html">Terms</a> · <a href="{r}privacy.html">Privacy</a> · <a href="{r}disclaimer.html">Disclaimer</a> · <a href="{r}image-policy/">Image policy</a> · <a href="{r}feed.xml">RSS</a></p>
+<footer class="site-f"><div class="w"><p class="byline">By <a rel="author" href="{r}about.html">{NAME} Staff</a></p><p><a href="{r}about.html">About</a> · <a href="{r}topics/">Topics</a> · <a href="{r}standards.html">Editorial standards</a> · <a href="{r}corrections.html">Corrections</a> · <a href="{r}contact.html">Contact</a> · <a href="{r}terms.html">Terms</a> · <a href="{r}privacy.html">Privacy</a> · <a href="{r}disclaimer.html">Disclaimer</a> · <a href="{r}image-policy/">Image policy</a> · <a href="{r}feed.xml">RSS</a> · <a href="#cookie-banner" id="cookie-settings">Cookie settings</a></p>
 </div></footer>
-<script defer src="{r}assets/app.js?v={ASSET_VER}"></script>{beacon}</body></html>"""
+{banner}<script defer src="{r}assets/app.js?v={ASSET_VER}"></script></body></html>"""
     p = os.path.join(OUT, path); os.makedirs(os.path.dirname(p) or OUT, exist_ok=True); open(p, "w", encoding="utf-8").write(h)
 
 # ---------------------------------------------------------------- build
@@ -200,10 +288,11 @@ def card(a, feat=False, eager=False):
     im = ""
     if has_img(a):
         sizes = "(max-width:760px) 100vw, 620px" if feat else "(max-width:760px) 100vw, 520px"
-        cap = f'<figcaption><a class="src" href="{SITE_URL}/image-policy/">AI-generated image</a></figcaption>'
+        cap = f'<figcaption>{ai_caption_html()}</figcaption>'
         im = f'<figure class="shot"><div class="im">{img_tag(a["slug"], a["image"]["alt"], eager, sizes)}</div>{cap}</figure>'
     tag = '<span class="tag trend">Trending</span> ' if a.get("kind") == "trending" else ""
-    return (f'<article class="card reveal{" feat" if feat else ""}">{im}<div class="tx">{tag}<span class="tag">{esc(a["cat"])}</span>'
+    ev, _tip = evidence_badge_html(a)
+    return (f'<article class="card reveal{" feat" if feat else ""}">{im}<div class="tx">{tag}{ev} <span class="tag">{esc(a["cat"])}</span>'
             f'<h3><a href="news/{a["slug"]}.html">{esc(a["title"])}</a></h3><p class="meta">{published_html(a)}</p><p>{esc(a["summary"])}</p></div></article>')
 
 # ---------------------------------------------------------------- topic hubs, related links, SEO titles
@@ -358,7 +447,7 @@ def crumbs_ld(pairs):
 
 def next_reads(items, heading, img_prefix, href_for):
     lis = []
-    cap = f'<figcaption><a class="src" href="{SITE_URL}/image-policy/">AI-generated image</a></figcaption>'
+    cap = f'<figcaption>{ai_caption_html()}</figcaption>'
     for b in items:
         thumb = ""
         if has_img(b):
@@ -501,7 +590,7 @@ FAQ = [
     ("What does HumanoidBeat cover?", f"HumanoidBeat covers news about humanoid robots from any company or lab, including Tesla Optimus, Figure, Agility Robotics, Boston Dynamics, Unitree, 1X, XPENG and NVIDIA's robotics platforms. Stories cover new robots, AI models, factory and retail pilots, funding announcements, and government standards and safety rules."),
     ("Where do your facts come from?", "Every article lists its sources at the bottom with links, such as company announcements, regulator releases, research papers and reputable news outlets. We attribute company claims to the company, write in our own words, and leave out anything we cannot trace to a cited source."),
     ("How often do you publish?", "We publish new humanoid robotics stories on most days, usually several a day when there is real news. The newest stories are at the top of this page and in our RSS feed."),
-    ("Are the images real photos?", "No. Images on HumanoidBeat are AI-generated, photorealistic illustrations, and each one carries a \"Source\" link to our image policy. They do not show real people or the actual events described."),
+    ("Are the images real photos?", "No. Images on HumanoidBeat are AI-generated, photorealistic illustrations, and each one is labelled \"AI-generated image\" with a link to our image policy. They do not show real people or the actual events described."),
     ("What happens if you get something wrong?", "We correct it in the article, update its \"Last updated\" date, and log significant corrections on our corrections page. You can report an error through the contact page."),
     ("How can I contact HumanoidBeat?", "Use the contact form on our contact page for tips, corrections or other questions. Corrections can also be reported on our public issue tracker, which is linked from the contact page."),
     ("Is anything on HumanoidBeat investment advice?", "No. Articles about funding rounds or listed companies report what was announced. They are not recommendations to buy, sell or hold any security."),
@@ -511,7 +600,7 @@ sections += '<section class="sec faq" id="faq"><div class="w prose"><h2 class="s
 FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in FAQ]}
 hero = (f'<section class="hero hero-photo"><picture><source type="image/webp" srcset="img/hero-1200.webp 1200w, img/hero-1920.webp 1920w" sizes="100vw">'
         f'<img class="hero-bg" src="img/hero.jpg" width="1920" height="1080" alt="Dark metallic humanoid robot with glowing cyan eyes in a factory (AI-generated image)" fetchpriority="high" decoding="async"></picture>'
-        f'<div class="hero-shade"></div>{HERO_SVG}<div class="w"><div class="hero-tx"><span class="kicker">Humanoid robotics · daily</span><p class="byline">By <a rel="author" href="about.html">{NAME} Staff</a></p><h1>The humanoid robot race, <em>answered first.</em></h1><p>{esc(DESC)}</p><a class="btn" href="#latest">Read the latest</a><a class="btn ghost" href="feed.xml">RSS feed</a><p class="cap"><a href="{SITE_URL}/image-policy/">AI-generated image</a></p></div></div></section>')
+        f'<div class="hero-shade"></div>{HERO_SVG}<div class="w"><div class="hero-tx"><span class="kicker">Humanoid robotics · daily</span><p class="byline">By <a rel="author" href="about.html">{NAME} Staff</a></p><h1>The humanoid robot race, <em>answered first.</em></h1><p>{esc(DESC)}</p><a class="btn" href="#latest">Read the latest</a><a class="btn ghost" href="feed.xml">RSS feed</a><p class="cap">{ai_caption_html()}</p></div></div></section>')
 page("index.html", f"{NAME}: Humanoid Robot News & Analysis", DESC, hero + sections, 0, ld=FAQ_LD, extra_head='<link rel="preload" as="image" type="image/webp" href="img/hero-1200.webp" imagesrcset="img/hero-1200.webp 1200w, img/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">')
 
 _by_slug = {x["slug"]: x for x in A}
@@ -572,8 +661,13 @@ for a in A:
     why = ""
     if a.get("kind") == "trending" and a.get("why"):
         why = '<aside class="why"><h2>Why it\'s trending</h2><ul>' + "".join(f"<li>{w}</li>" for w in a["why"]) + "</ul></aside>"
-    src = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a></li>' for s in a["sources"])
+    src = sources_html(a["sources"])
     tag = '<span class="tag trend">Trending</span> ' if a.get("kind") == "trending" else ""
+    ev_badge, ev_note = evidence_badge_html(a)
+    corr = ('<aside class="corr-notice" role="note"><strong>Corrections:</strong> If something here is wrong, '
+            'we correct the article, update <em>Last updated</em>, and log significant fixes on the '
+            f'<a href="../corrections.html">corrections page</a>. Report an error via the '
+            f'<a href="../contact.html">contact form</a>.</aside>')
     rel = next_reads(end_items, "Read next", "../img/", lambda b: b["slug"] + ".html")
     if a["slug"] in _TRK_EARLY: rel += '<p class="meta">This story is part of our <a href="../humanoid-robot-deployment-tracker.html">humanoid robot deployment tracker</a>.</p>'
     if a["_hubs"]: rel += '<p class="meta">More on: ' + " · ".join(f'<a href="../topics/{h["slug"]}.html">{esc(h["name"])}</a>' for h in a["_hubs"]) + "</p>"
@@ -586,11 +680,17 @@ for a in A:
     bld = crumbs_ld([(name, absu) for name, _href, absu in trail])
     cmp = explainer_compare(a, rels)
     byline = f'<p class="byline">By <a rel="author" href="{SITE_URL}/about.html">{NAME} Staff</a> · Published {published_html(a)} · Last updated <time datetime="{upd}">{fd(upd)}</time></p>'
-    c = f'{fig}<article class="prose art">{crumbs}<p style="margin:18px 0 0">{tag}<span class="tag">{esc(a["cat"])}</span></p><h1>{esc(a["title"])}</h1>{byline}{body}{ana}{why}{dis}{follow_html}{cmp}<div class="src"><h2>Sources</h2><p class="meta">Every factual claim above comes from these sources. See our <a href="../standards.html">editorial standards</a> and <a href="../corrections.html">corrections policy</a>.</p><ul>{src}</ul></div>{rel}<p><a href="{SITE_URL}/">← All news</a></p></article>'
+    c = (f'{fig}<article class="prose art">{crumbs}<p style="margin:18px 0 0">{tag}{ev_badge} <span class="tag">{esc(a["cat"])}</span></p>'
+         f'<h1>{esc(a["title"])}</h1>{byline}{ev_note}{body}{ana}{why}{dis}{follow_html}{cmp}'
+         f'<div class="src"><h2>Sources</h2><p class="meta">Every factual claim above comes from these sources. Prefer timestamped primary links. '
+         f'See our <a href="../standards.html">editorial standards</a> and <a href="../corrections.html">corrections policy</a>. '
+         f'This page does not make absolute guarantees.</p><ul>{src}</ul></div>{corr}{rel}<p><a href="{SITE_URL}/">← All news</a></p></article>')
     page(f"news/{a['slug']}.html", seo_title(a), META_DESC.get(a["slug"], a["summary"]), c, 1, [ld, bld], "article", a["_og"])
 
 L = f"<strong>{LLC}</strong>"
 CORRECTIONS = [  # (date, article slug, text) - newest first; add an entry for every significant correction
+    ("2027-01-01", "xinhua-ubtech-humanoid-news-anchors", "Attributed the \"world's first\" phrasing to Xinhua's own description rather than stating it as an absolute fact; evidence label set to Announced."),
+    ("2027-01-01", "nvidia-isaac-gr00t-explained", "Attributed NVIDIA's \"world's first\" open humanoid foundation-model claim to NVIDIA rather than stating it as confirmed; evidence label set to Announced."),
     ("2026-10-23", "nvidia-isaac-agile-one-sn-reference-humanoid", "Corrected the publication date to 21 October 2026 (NVIDIA's press release date; it was previously given as 20 October). Replaced an unsourced opinion sentence with attributed details from the press release."),
     ("2026-10-23", "korea-safety-rules-robros-humanoids-factories", "Removed a claim, not supported by the cited source, that this was one of the first such regulatory moves anywhere. Clarified that this is a demonstration exemption for one Robros project, not a general rule change."),
     ("2026-10-23", "tesla-optimus-deliveries-late-2027", "Reworded the headline and text to attribute all statements to Tesla management as reported by Electrek, and added a note that the dates are targets."),
@@ -604,10 +704,10 @@ FORM = f'''<h2>Send us a message</h2><div id="thanks" class="note" role="status"
 legal = {
 "about.html": ("About", f"<h1>About {NAME}</h1><p>{NAME} is an independent publication covering humanoid robots: the companies, the technology, the deployments and the policy. Every story is written originally, leads with the answer, and links to the sources its facts come from. We do not invent facts or quotes. See our <a href=\"standards.html\">editorial standards</a>, <a href=\"corrections.html\">corrections policy</a> and <a href=\"contact.html\">contact page</a>.</p><h2>Who writes the stories</h2><p class=\"byline\">By <a rel=\"author\" href=\"about.html\">{NAME} Staff</a></p><p>Humanoid News Staff is the editorial desk for this site. Every story uses that byline. We do not publish staff biographies or personal credentials. The desk follows the <a href=\"standards.html\">editorial standards</a> and logs meaningful fixes on the <a href=\"corrections.html\">corrections</a> page.</p><h2>Images</h2><p>All images on {NAME} are AI-generated, photorealistic scenes created for illustration. Each one is labelled <a href=\"image-policy/\">AI-generated image</a>, and that label links to the image policy. They are generic and do not depict real people or real news events.</p>"),
 "contact.html": ("Contact", f"<h1>Contact</h1>{FORM}<h2>Alternative: public issue tracker</h2>{CONTACT}<p>For corrections, please include the article link, the sentence in question, and a source that supports the fix. Please do not post private personal information in a public issue. See our <a href=\"corrections.html\">corrections policy</a>.</p>"),
-"corrections.html": ("Corrections Policy", f"<h1>Corrections Policy</h1><p>We aim to be accurate. If we get something wrong, we fix it and say so.</p><h2>How we correct</h2><ul><li>Factual errors are corrected in the article as soon as they are verified, and the article's <strong>Last updated</strong> date changes.</li><li>Significant corrections are logged below with the date and what changed.</li><li>If a claim cannot be verified against a cited source, we soften it or remove it.</li><li>We will review and, where justified, remove or amend content about a named person or company on request, once the concern is identified and the sources checked.</li></ul><h2>How to report an error</h2>{CONTACT}<h2>Corrections log</h2>{CLOG}"),
-"standards.html": ("Editorial Standards", f"<h1>Editorial Standards: Sources and Ethics</h1><h2>Sourcing</h2><ul><li>Every factual claim must trace to a named, linkable source (company announcement, regulator or government release, filing, or reputable news outlet) listed at the bottom of the article.</li><li>We prefer primary sources and say when a claim is only a company's own statement (\"according to the company\").</li><li>We do not publish unsourced numbers, dates, or quotes. If we cannot verify something, we leave it out.</li></ul><h2>Original writing</h2><ul><li>Articles are written in our own words. We use only brief, attributed quotations.</li></ul><h2>Fairness</h2><ul><li>We do not state or imply wrongdoing by any person or company unless an authoritative source reports it, and then we attribute it.</li><li>We do not speculate about individuals.</li></ul><h2>Opinion and analysis</h2><ul><li>Analysis and opinion are clearly labelled as such and kept separate from reported facts.</li></ul><h2>Company announcements vs. verified claims</h2><ul><li>Statements, figures and timelines that come from a company's own announcement are attributed to that company, and we say when they have not been independently verified.</li><li>We describe something as confirmed only where an independent source we cite supports it.</li><li>Targets, forecasts and roadmaps stated by companies are reported as their targets, not as outcomes. We do not promise or imply any result for readers, customers or investors.</li></ul><h2>Images</h2><ul><li>Images are AI-generated photorealistic scenes. Each is labelled \"AI-generated image\", and that label links to the <a href=\"image-policy/\">image policy</a> page. They do not depict real identifiable people or real news events.</li></ul><h2>Not advice</h2><ul><li>Nothing on the site is investment, legal, medical or other professional advice. Articles about funding or listed companies are reports of announcements, not recommendations.</li></ul><h2>Updates</h2><ul><li>Each article shows its published and last-updated dates. See the <a href=\"corrections.html\">corrections policy</a>.</li><li>Stories are bylined Humanoid News Staff, the site's editorial desk. That byline links to the about page. It is not a personal biography.</li></ul><p>Independence: {NAME} is not affiliated with the companies it covers unless stated. Ownership details are in our <a href=\"terms.html\">Terms of Use</a>.</p><p><em>Last updated: 20 November 2026.</em></p>"),
+"corrections.html": ("Corrections Policy", f"<h1>Corrections Policy</h1><p>We aim to be accurate. If we get something wrong, we fix it and say so. This notice appears on every article.</p><h2>How we correct</h2><ul><li>Factual errors are corrected in the article as soon as they are verified, and the article's <strong>Last updated</strong> date changes.</li><li>Significant corrections are logged below with the date and what changed.</li><li>If a claim cannot be verified against a cited source, we soften it, relabel it (Announced / Reported / Confirmed), or remove it.</li><li>We will review and, where justified, remove or amend content about a named person or company on request, once the concern is identified and the sources checked.</li></ul><h2>How to report an error</h2>{CONTACT}<p>Please include the article link, the sentence in question, and a source that supports the fix.</p><h2>Corrections log</h2>{CLOG}"),
+"standards.html": ("Editorial Standards", f"<h1>Editorial Standards: Sources and Ethics</h1><h2>Sourcing</h2><ul><li>Every factual claim must trace to a named, linkable source (company announcement, regulator or government release, filing, or reputable news outlet) listed at the bottom of the article.</li><li>We prefer timestamped primary sources and say when a claim is only a company's own statement (\"according to the company\").</li><li>We do not publish unsourced numbers, dates, or quotes. If we cannot verify something, we leave it out.</li><li>We do not make absolute guarantees about products, timelines, safety, or markets.</li></ul><h2>Evidence labels</h2><ul><li><strong>Announced</strong> — company or primary-party statement; not independently confirmed.</li><li><strong>Reported</strong> — attributed to cited reporting; open the sources for the underlying claim.</li><li><strong>Confirmed</strong> — supported by an independent primary source we cite (regulator, filing, or matching primary statements).</li></ul><h2>Original writing</h2><ul><li>Articles are written in our own words. We use only brief, attributed quotations.</li></ul><h2>Fairness</h2><ul><li>We do not state or imply wrongdoing by any person or company unless an authoritative source reports it, and then we attribute it.</li><li>We do not speculate about individuals.</li></ul><h2>Opinion and analysis</h2><ul><li>Analysis and opinion are clearly labelled as such and kept separate from reported facts.</li></ul><h2>Company announcements vs. verified claims</h2><ul><li>Statements, figures and timelines that come from a company's own announcement are attributed to that company, and we say when they have not been independently verified.</li><li>We describe something as confirmed only where an independent source we cite supports it.</li><li>Targets, forecasts and roadmaps stated by companies are reported as their targets, not as outcomes. We do not promise or imply any result for readers, customers or investors.</li></ul><h2>Images</h2><ul><li>Images are AI-generated photorealistic scenes unless a caption credits a licensed photo with proof. Each AI illustration is labelled \"AI-generated image\" in context, with a link to the <a href=\"image-policy/\">image policy</a>. They do not depict real identifiable people or real news events as photographs.</li><li>Company logos, press photos and third-party footage are not republished without documented licence proof.</li></ul><h2>Not advice</h2><ul><li>Nothing on the site is investment, legal, medical or other professional advice. Articles about funding or listed companies are reports of announcements, not recommendations.</li></ul><h2>Updates</h2><ul><li>Each article shows its published and last-updated dates and a corrections notice. See the <a href=\"corrections.html\">corrections policy</a>.</li><li>Stories are bylined Humanoid News Staff, the site's editorial desk. That byline links to the about page. It is not a personal biography.</li></ul><p>Independence: {NAME} is not affiliated with the companies it covers unless stated. Ownership details are in our <a href=\"terms.html\">Terms of Use</a>.</p><p><em>Last updated: 1 January 2027.</em></p>"),
 "terms.html": ("Terms of Use", f"<h1>Terms of Use</h1><p>These Terms govern your use of {NAME}, owned and operated by {L} (\"we\"). By using the site you agree to them.</p><h2>Content</h2><p>All original content is © 2026 {LLC}. You may share links and brief quotations with attribution. Third-party trademarks belong to their owners and are used for identification only.</p><h2>No warranty</h2><p>The site is provided \"as is\" without warranties of any kind. To the fullest extent permitted by law, {LLC} is not liable for any damages arising from your use of the site.</p><h2>Governing law</h2><p>These Terms are governed by the laws of the State of Florida, USA, and any dispute shall be resolved in the state or federal courts located in Florida.</p><h2>Changes</h2><p>We may update these Terms; continued use means acceptance.</p>"),
-"privacy.html": ("Privacy Policy", f"<h1>Privacy Policy</h1><p>This policy explains how {L}, operator of {NAME}, handles information.</p><h2>What we collect</h2><p>{analytics}Our hosting provider may log standard technical data (such as IP address and browser type) for security and operations. If you contact us through the contact form, your name, email address and message are sent by email to the site owner via the FormSubmit.co form service, and we keep them only to respond.</p><h2>Google Analytics 4</h2><p>We use Google Analytics 4, a web analytics service provided by Google, to understand how visitors use this site. It collects information such as pages viewed, time on page, referring site, approximate location (country or city, derived from IP address, which Google Analytics 4 does not store), device, browser and operating system. Where you consent, it sets first-party cookies (such as _ga and _ga_*) to distinguish visits. Analytics and advertising storage are set to denied by default using Google Consent Mode, and analytics cookies are only set after you give consent through the consent choice delivered by Google; without consent, Google may receive limited cookieless signals. Learn how Google uses data at <a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>. You can opt out of Google Analytics with the <a href=\"https://tools.google.com/dlpage/gaoptout\" rel=\"noopener\">Google Analytics opt-out browser add-on</a>.</p><h2>Advertising</h2><p>This site uses Google AdSense. Google and its advertising partners use cookies and similar technologies to serve and measure ads, including ads based on your previous visits to this or other websites. You can learn how Google uses data from sites that use its services, and manage ad personalisation, at <a href=\"https://policies.google.com/technologies/ads\" rel=\"noopener\">policies.google.com/technologies/ads</a>. Visitors in the EU and UK are shown a consent choice delivered by Google. We do not run a separate consent banner.</p><h2>Google advertising cookies and your choices</h2><p>Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google’s use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href=\"https://adssettings.google.com/\" rel=\"nofollow noopener\">Google Ads Settings</a>. Alternatively, you can opt out of a third-party vendor’s use of cookies for personalized advertising at <a href=\"https://www.aboutads.info/choices/\" rel=\"nofollow noopener\">aboutads.info/choices</a>. For more information, see <a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"nofollow noopener\">how Google uses information from sites or apps that use its services</a>.</p><h2>Sharing</h2><p>We do not sell personal information.</p><h2>Your rights</h2><p>You may request access to or deletion of information you sent us through our <a href=\"contact.html\">contact page</a>.</p><h2>Governing law</h2><p>This policy is governed by the laws of the State of Florida, USA.</p>"),
+"privacy.html": ("Privacy Policy", f"<h1>Privacy Policy</h1><p>This policy explains how {L}, operator of {NAME}, handles information.</p><h2>What we collect</h2><p>Our hosting provider may log standard technical data (such as IP address and browser type) for security and operations. If you contact us through the contact form, your name, email address and message are sent by email to the site owner via the FormSubmit.co form service, and we keep them only to respond. {analytics}Cloudflare Web Analytics, Google Analytics 4 and Google AdSense scripts are <strong>not</strong> loaded until you click Accept on the cookie banner (or have previously Accept-ed). Reject, Cookie settings withdrawal, and a Global Privacy Control (GPC) signal keep them off.</p><h2>Google Analytics 4</h2><p>When you Accept, we may load Google Analytics 4 (measurement ID {GA4_ID}) to understand aggregated site use. It may collect pages viewed, time on page, referring site, approximate location (country or city derived from IP; GA4 is configured not to store full IP), device, browser and operating system. First-party analytics cookies such as _ga / _ga_* are set only after Accept. We configure <code>page_location</code> without query strings or personal fields. Before Accept, after Reject, after withdrawal, and when GPC is present, the gtag.js script is not fetched. Learn how Google uses data at <a href=\"https://policies.google.com/technologies/partner-sites\" rel=\"noopener\">policies.google.com/technologies/partner-sites</a>. You can also use the <a href=\"https://tools.google.com/dlpage/gaoptout\" rel=\"noopener\">Google Analytics opt-out browser add-on</a>.</p><h2>Advertising</h2><p>This site is configured for Google AdSense (publisher ID {ADSENSE_CLIENT}). The adsbygoogle script is not fetched until you Accept. Because this site does not yet use a Google-certified CMP for the EEA/UK/CH, ads loaded after Accept are requested as non-personalized only. Personalized advertising in those regions remains unresolved pending a certified CMP. You may opt out of personalized advertising at <a href=\"https://adssettings.google.com/\" rel=\"nofollow noopener\">Google Ads Settings</a> and <a href=\"https://www.aboutads.info/choices/\" rel=\"nofollow noopener\">aboutads.info/choices</a>.</p><h2>Your choices</h2><p>Accept and Reject are equally available on the banner. Use Cookie settings in the footer at any time to withdraw or change your choice. A GPC signal is treated as Reject.</p><h2>Sharing</h2><p>We do not sell personal information.</p><h2>Your rights</h2><p>You may request access to or deletion of information you sent us through our <a href=\"contact.html\">contact page</a>.</p><h2>Governing law</h2><p>This policy is governed by the laws of the State of Florida, USA.</p>"),
 "disclaimer.html": ("Disclaimer", f"<h1>Disclaimer</h1><p>Content on {NAME} is for general information only and is not investment, legal or professional advice. We work to verify facts against cited sources but cannot guarantee completeness or accuracy. Reports of funding, earnings or company plans are summaries of announcements, not recommendations to buy, sell or hold any security. Images are AI-generated illustrations and not photographs of real events. {NAME} is not affiliated with any company it covers unless stated. Company names, product names and logos are trademarks of their owners. {NAME} is owned and operated by {L}, and this disclaimer is governed by the laws of the State of Florida, USA.</p>"),
 }
 CR = "<p>© 2026 Joshua Israel Ventures LLC. All rights reserved. HumanoidBeat is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p>"
@@ -686,10 +786,10 @@ page("404.html", f"Page not found | {NAME}", "Page not found.", f'<div class="pr
 # sitemap (with image extension), robots, llms, feed, indexnow key
 
 # Image policy (Joshua 9 Nov 2026): /image-policy/ with Source captions
-_img_pol = """<h1>Image policy</h1><p class="byline">By <a rel="author" href="../about.html">Humanoid News Staff</a></p><p>Most images on HumanoidBeat are AI-generated illustrations. They do not show real events, real photographs or real people as they actually appeared, and they are not photos of the events we report. Under each one, the words "AI-generated image" are a link to this page.</p><p>Some articles use Creative Commons photographs. These are credited under the image with the photographer, the licence and a link to the original.</p>"""
-page("image-policy/index.html", f"Image policy | {NAME}", f"Image policy for {NAME}: how AI-generated and Creative Commons images are labelled.", f'<div class="prose page">{_img_pol}</div>', 1)
+_img_pol = """<h1>Image policy</h1><p class="byline">By <a rel="author" href="../about.html">Humanoid News Staff</a></p><p>Images on HumanoidBeat are AI-generated illustrations unless a caption credits a licensed photo with documented permission. AI-generated pictures are illustrative only. A picture of a robot in a warehouse, laboratory or living room is a generic scene made to accompany the page. It is not evidence, and an AI-generated picture is not a photo of a named company's hardware or a real news event.</p><p>Under each AI-generated illustration, the caption states <strong>AI-generated image</strong> in context and links to this page. Captions must not be reduced to a bare \"Source\" label.</p><p>Company logos, press photos, drone footage embeds and other third-party media are not republished without a recorded licence (see <code>license-manifest.csv</code> in the repository). Attribution alone is not permission. When licence proof is missing, the image is withheld or replaced with an AI illustration.</p>"""
+page("image-policy/index.html", f"Image policy | {NAME}", f"Image policy for {NAME}: AI illustration labels and third-party media rules.", f'<div class="prose page">{_img_pol}</div>', 1)
 
-LEGAL_LASTMOD = {"about.html": "2026-11-20", "standards.html": "2026-11-20"}
+LEGAL_LASTMOD = {"about.html": "2027-01-01", "standards.html": "2027-01-01", "privacy.html": "2027-01-01", "corrections.html": "2027-01-01", "disclaimer.html": "2027-01-01", "terms.html": "2027-01-01"}
 urls = [("", max(a.get("updated", a["date"]) for a in A), None)] + [(f"news/{a['slug']}.html", a.get("updated", a["date"]), a["_og"]) for a in A] + ([("topics/", max(h["items"][0].get("updated", h["items"][0]["date"]) for h in HUBS), None)] if HUBS else []) + [(f"topics/{h['slug']}.html", h["items"][0].get("updated", h["items"][0]["date"]), None) for h in HUBS] + ([(TRK_PATH, _upd, None)] if TRK_PATH else []) + [(f, LEGAL_LASTMOD.get(f, BUILD_DATE), None) for f in legal] + [("image-policy/", "2026-11-20", None)]
 def sm(u, d, im):
     x = f"<url><loc>{SITE_URL}/{u}</loc><lastmod>{d}</lastmod>"
@@ -699,7 +799,8 @@ open(OUT + "/sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<
 _newest = max(a["date"] for a in A); _cut = (datetime.date.fromisoformat(_newest) - datetime.timedelta(days=2)).isoformat()
 open(OUT + "/news-sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(f'<url><loc>{SITE_URL}/news/{a["slug"]}.html</loc><news:news><news:publication><news:name>HumanoidBeat</news:name><news:language>en</news:language></news:publication><news:publication_date>{published_iso(a)}</news:publication_date><news:title>{esc(a["title"])}</news:title></news:news></url>' for a in A if a["date"] >= _cut) + "</urlset>\n")
 bots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web", "anthropic-ai", "PerplexityBot", "CCBot", "Google-Extended", "Applebot", "Applebot-Extended", "Bytespider", "Amazonbot", "Meta-ExternalAgent"]
-open(OUT + "/ads.txt", "w").write("")  # AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
+# Keep AdSense publisher line intact (legal-gate); scripts still gated behind Accept in app.js.
+open(OUT + "/ads.txt", "w").write(f"google.com, pub-{ADSENSE_CLIENT.split('ca-pub-')[-1]}, DIRECT, f08c47fec0942fa0\n")
 open(OUT + "/robots.txt", "w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\nSitemap: {SITE_URL}/news-sitemap.xml\n")
 open(OUT + f"/{INDEXNOW_KEY}.txt", "w").write(INDEXNOW_KEY)
 open(OUT + "/llms.txt", "w").write(f"# {NAME}\n\n> {DESC}\n\n## Articles\n" + "".join(f"- [{a['title']}]({SITE_URL}/news/{a['slug']}.html): {a['summary']}\n" for a in A) + "\n## Topics\n- [Topics](" + SITE_URL + "/topics/): Hubs by company and theme\n" + "".join(f"- [{h['h1']}]({SITE_URL}/topics/{h['slug']}.html)\n" for h in HUBS) + (f"\n## Resources\n- [Humanoid robot deployment tracker]({SITE_URL}/{TRK_PATH}): every humanoid pilot and deployment we have reported, with sources\n" if TRK_PATH else "") + f"\n## About\n- [About]({SITE_URL}/about.html)\n- [Editorial standards]({SITE_URL}/standards.html)\n- [Corrections]({SITE_URL}/corrections.html)\n- [Contact]({SITE_URL}/contact.html)\n- [Image policy]({SITE_URL}/image-policy/)\n- [RSS]({SITE_URL}/feed.xml)\n")

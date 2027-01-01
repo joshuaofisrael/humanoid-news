@@ -21,15 +21,18 @@
   "sources": [
    {
     "title": "XRoboHub on X: Elon Musk says Tesla might give an unscripted Optimus demo in a month or two (19 Nov 2026)",
-    "url": "https://x.com/XRoboHub/status/2123429477292376457"
+    "url": "https://x.com/XRoboHub/status/2123429477292376457",
+    "date": "19 Nov 2026"
    },
    {
     "title": "CyberRobooo on X: Tesla Optimus will start out as a miner (19 Nov 2026)",
-    "url": "https://x.com/CyberRobooo/status/2123254415733956764"
+    "url": "https://x.com/CyberRobooo/status/2123254415733956764",
+    "date": "19 Nov 2026"
    },
    {
     "title": "The Singju Post: Transcript of Elon Musk at the TomorrowX Summit",
-    "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/"
+    "url": "https://singjupost.com/transcript-elon-musk-on-why-the-future-should-make-you-glad-to-be-alive-tomorrowx-summit/",
+    "accessed": "2026-11-20"
    }
   ],
   "image": {
@@ -51,7 +54,8 @@
     "approved_by": "Daily news brief 2026-11-20: image bank first"
    }
   },
-  "seo_title": "Musk says every humanoid demo you have seen is staged, and promises Optimus will do an unscripted one within two months"
+  "seo_title": "Musk says every humanoid demo you have seen is staged, and promises Optimus will do an unscripted one within two months",
+  "evidence_status": "reported"
  },
  {
   "slug": "movens-5m-dataset-zhejiang-unitree-g1-5-million-motions-10000-hours-movens-zero",
@@ -74,15 +78,18 @@
   "sources": [
    {
     "title": "XRoboHub on X: Zhejiang University and Unitree Robotics have released Movens-5M (20 Nov 2026)",
-    "url": "https://x.com/XRoboHub/status/2123706354183385243"
+    "url": "https://x.com/XRoboHub/status/2123706354183385243",
+    "date": "20 Nov 2026"
    },
    {
     "title": "Movens-Zero project page",
-    "url": "https://movens-zero.github.io/"
+    "url": "https://movens-zero.github.io/",
+    "accessed": "2026-11-20"
    },
    {
     "title": "Microsoft Research: Movens-Zero: Scaling Humanoid Motion Foundation Models with Large-Scale Human Videos",
-    "url": "https://www.microsoft.com/en-us/research/publication/movens-zero-scaling-humanoid-motion-foundation-models-with-large-scale-human-videos/"
+    "url": "https://www.microsoft.com/en-us/research/publication/movens-zero-scaling-humanoid-motion-foundation-models-with-large-scale-human-videos/",
+    "accessed": "2026-11-20"
    }
   ],
   "image": {
@@ -104,7 +111,8 @@
     "approved_by": "Daily news brief 2026-11-20: image bank first"
    }
   },
-  "seo_title": "Researchers turned internet videos into 5 million moves a Unitree G1 can actually perform, and released the model"
+  "seo_title": "Researchers turned internet videos into 5 million moves a Unitree G1 can actually perform, and released the model",
+  "evidence_status": "reported"
  },
  {
   "slug": "agility-digit-unique-cryptographic-identity-every-robot-fleet-security",
@@ -127,15 +135,18 @@
   "sources": [
    {
     "title": "Agility Robotics on X: Every Digit robot is its own secured system, with a unique cryptographic identity (19 Nov 2026)",
-    "url": "https://x.com/agilityrobotics/status/2123504116408172671"
+    "url": "https://x.com/agilityrobotics/status/2123504116408172671",
+    "date": "19 Nov 2026"
    },
    {
     "title": "Agility Robotics on X: Peggy Johnson told the FT manufacturers face an existential problem with labor (19 Nov 2026)",
-    "url": "https://x.com/agilityrobotics/status/2123550395133759721"
+    "url": "https://x.com/agilityrobotics/status/2123550395133759721",
+    "date": "19 Nov 2026"
    },
    {
     "title": "RoboBoom: Agility Foundations: Data Security video brief (Pras Velagapudi)",
-    "url": "https://roboboom.com/briefs/agility-foundations-data-security-27"
+    "url": "https://roboboom.com/briefs/agility-foundations-data-security-27",
+    "accessed": "2026-11-20"
    }
   ],
   "image": {
@@ -157,7 +168,8 @@
     "approved_by": "Daily news brief 2026-11-20: image bank first"
    }
   },
-  "seo_title": "Agility says no two Digit robots share an identity, so one hacked robot can’t take down a fleet"
+  "seo_title": "Agility says no two Digit robots share an identity, so one hacked robot can’t take down a fleet",
+  "evidence_status": "reported"
  },
  {
   "slug": "chinese-humanoid-engineers-denied-us-visas-ces-2027-xpeng-engineai",
@@ -176,15 +188,18 @@
   "sources": [
    {
     "title": "Techmeme on X: technical staff at several Chinese humanoid robot makers denied US visas ahead of CES (Nikkei Asia) (19 Nov 2026)",
-    "url": "https://x.com/Techmeme/status/2123292984716456052"
+    "url": "https://x.com/Techmeme/status/2123292984716456052",
+    "date": "19 Nov 2026"
    },
    {
     "title": "Nikkei Asia: US visa denials hit Xpeng, other Chinese robot makers ahead of CES (19 Nov 2026)",
-    "url": "https://asia.nikkei.com/business/technology/us-visa-denials-hit-xpeng-other-chinese-robot-makers-ahead-of-ces"
+    "url": "https://asia.nikkei.com/business/technology/us-visa-denials-hit-xpeng-other-chinese-robot-makers-ahead-of-ces",
+    "date": "19 Nov 2026"
    },
    {
     "title": "EastFrontier: Chinese robot engineers from Xpeng and EngineAI denied US visas before CES (19 Nov 2026)",
-    "url": "https://eastfrontier.com/2026/11/19/chinese-robot-engineers-from-xpeng-and-engineai-denied-us-visas-before-ces/"
+    "url": "https://eastfrontier.com/2026/11/19/chinese-robot-engineers-from-xpeng-and-engineai-denied-us-visas-before-ces/",
+    "date": "19 Nov 2026"
    }
   ],
   "image": {
@@ -207,7 +222,8 @@
    }
   },
   "seo_title": "One Chinese robot maker pulled out of CES after all 15 of its engineers were refused US visas",
-  "analysis": "Humanoid demos depend on the people who tune and run them, so refusing engineers while admitting marketers hits exactly the part of CES that matters. The test comes in January: whether Chinese booths show live robots, video loops or empty space."
+  "analysis": "Humanoid demos depend on the people who tune and run them, so refusing engineers while admitting marketers hits exactly the part of CES that matters. The test comes in January: whether Chinese booths show live robots, video loops or empty space.",
+  "evidence_status": "reported"
  },
  {
   "slug": "tesla-optimus-factory-giga-texas-7-million-sq-ft-drone-steel-march-2027",
@@ -226,15 +242,18 @@
   "sources": [
    {
     "title": "Joe Tegtmeyer on X: 360 degree flight over the Giga Texas Optimus factory (18 Nov 2026)",
-    "url": "https://x.com/JoeTegtmeyer/status/2123099240855461969"
+    "url": "https://x.com/JoeTegtmeyer/status/2123099240855461969",
+    "date": "18 Nov 2026"
    },
    {
     "title": "The Humanoid Hub on X: a 7m sq ft Optimus factory is under rapid construction in Austin (18 Nov 2026)",
-    "url": "https://x.com/TheHumanoidHub/status/2123104004108648477"
+    "url": "https://x.com/TheHumanoidHub/status/2123104004108648477",
+    "date": "18 Nov 2026"
    },
    {
     "title": "Texas Construction Hub: Tesla site observations show Cortex and Optimus work advancing at Giga Texas (3 Nov 2026)",
-    "url": "https://www.texasconstructionhub.com/stories/tesla-site-observations-show-cortex-and-optimus-work-advancing-at-giga-texas"
+    "url": "https://www.texasconstructionhub.com/stories/tesla-site-observations-show-cortex-and-optimus-work-advancing-at-giga-texas",
+    "date": "3 Nov 2026"
    }
   ],
   "image": {
@@ -257,7 +276,8 @@
    }
   },
   "seo_title": "91 football pitches of floor space: drone footage shows how big Tesla's Optimus factory in Austin is getting",
-  "analysis": "Factory size is a statement of intent, and this one is huge. The question that matters for buyers is output, and Tesla has not given a production number for the Austin plant. Watch for the steel to be finished in spring and for any Tesla comment on when lines start."
+  "analysis": "Factory size is a statement of intent, and this one is huge. The question that matters for buyers is output, and Tesla has not given a production number for the Austin plant. Watch for the steel to be finished in spring and for any Tesla comment on when lines start.",
+  "evidence_status": "reported"
  },
  {
   "slug": "brett-adcock-more-humanoids-than-humans-figure-hq-tesla-china-podcast",
@@ -276,15 +296,18 @@
   "sources": [
    {
     "title": "Brett Adcock on X: My podcast with Peter and David is now live (18 Nov 2026)",
-    "url": "https://x.com/adcock_brett/status/2123080663909978394"
+    "url": "https://x.com/adcock_brett/status/2123080663909978394",
+    "date": "18 Nov 2026"
    },
    {
     "title": "The Humanoid Hub on X: Brett Adcock on Tesla and China (18 Nov 2026)",
-    "url": "https://x.com/TheHumanoidHub/status/2123144410976387104"
+    "url": "https://x.com/TheHumanoidHub/status/2123144410976387104",
+    "date": "18 Nov 2026"
    },
    {
     "title": "YouTube: Robotic Deep-Dive: Beating China, the Race Against Tesla, and New Robotics Timeline With Brett Adcock",
-    "url": "https://www.youtube.com/watch?v=E864U582FVY"
+    "url": "https://www.youtube.com/watch?v=E864U582FVY",
+    "accessed": "2026-11-19"
    }
   ],
   "image": {
@@ -307,7 +330,8 @@
    }
   },
   "seo_title": "\"More humanoids on campus than humans\": Brett Adcock takes aim at Tesla and China's dancing robots",
-  "analysis": "Founders talking down rivals is nothing new, but the dance jab lands on a real debate: choreographed demos look impressive, while paid work in factories and warehouses is harder to film. Adcock's headcount claim is the easier one to check, if Figure ever shows the numbers."
+  "analysis": "Founders talking down rivals is nothing new, but the dance jab lands on a real debate: choreographed demos look impressive, while paid work in factories and warehouses is harder to film. Adcock's headcount claim is the easier one to check, if Figure ever shows the numbers.",
+  "evidence_status": "reported"
  },
  {
   "slug": "agility-names-daniel-diez-president-sullivan-cpo-lang-cao",
@@ -326,15 +350,19 @@
   "sources": [
    {
     "title": "Agility Robotics on X: three leadership appointments",
-    "url": "https://x.com/agilityrobotics/status/2123069661487190053"
+    "url": "https://x.com/agilityrobotics/status/2123069661487190053",
+    "accessed": "2026-11-19"
    },
    {
     "title": "Agility: Agility Robotics evolves executive leadership team to support next phase of growth as a public company (18 Nov 2026)",
-    "url": "https://www.agilityrobotics.com/content/agility-robotics-evolves-executive-leadership-team-to-support-next-phase-of-growth-as-a-public-company"
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-evolves-executive-leadership-team-to-support-next-phase-of-growth-as-a-public-company",
+    "date": "18 Nov 2026",
+    "primary": true
    },
    {
     "title": "RobotToday: Agility Robotics names Daniel Diez President, Christopher Sullivan Chief Product Officer",
-    "url": "https://robottoday.com/industry-briefing/agility-robotics-names-daniel-diez-president-christopher-sullivan-chief-product-officer/18456"
+    "url": "https://robottoday.com/industry-briefing/agility-robotics-names-daniel-diez-president-christopher-sullivan-chief-product-officer/18456",
+    "accessed": "2026-11-19"
    }
   ],
   "image": {
@@ -357,7 +385,8 @@
    }
   },
   "seo_title": "Two weeks after its Nasdaq debut, Agility reshuffles the top team: Daniel Diez becomes President",
-  "analysis": "Putting the head of sales in the President job and a deployment veteran in charge of product says where Agility thinks the pressure is now: turning the $300 million order figure, with its milestones and conditions, into robots working on customer sites."
+  "analysis": "Putting the head of sales in the President job and a deployment veteran in charge of product says where Agility thinks the pressure is now: turning the $300 million order figure, with its milestones and conditions, into robots working on customer sites.",
+  "evidence_status": "announced"
  },
  {
   "slug": "robotera-humanoids-11-china-post-hubs-guangdong-1500-parcels-hour",
@@ -376,11 +405,13 @@
   "sources": [
    {
     "title": "PR Newswire: ROBOTERA expands humanoid robot deployment across China Post's Guangdong network (17 Nov 2026)",
-    "url": "https://www.prnewswire.com/news-releases/robotera-expands-humanoid-robot-deployment-across-china-posts-guangdong-network-reaching-eight-cities-province-wide-302941865.html"
+    "url": "https://www.prnewswire.com/news-releases/robotera-expands-humanoid-robot-deployment-across-china-posts-guangdong-network-reaching-eight-cities-province-wide-302941865.html",
+    "date": "17 Nov 2026"
    },
    {
     "title": "PR Newswire: ROBOTERA invited to APEC CEO Summit for second consecutive year (19 Nov 2026)",
-    "url": "https://www.prnewswire.com/news-releases/robotera-invited-to-apec-ceo-summit-for-second-consecutive-year-showcases-real-world-humanoid-robot-applications-302945294.html"
+    "url": "https://www.prnewswire.com/news-releases/robotera-invited-to-apec-ceo-summit-for-second-consecutive-year-showcases-real-world-humanoid-robot-applications-302945294.html",
+    "date": "19 Nov 2026"
    }
   ],
   "image": {
@@ -403,7 +434,8 @@
    }
   },
   "seo_title": "ROBOTERA humanoids now sort parcels at 11 China Post hubs, at more than 1,500 an hour",
-  "analysis": "Parcel induction is one of the clearest early jobs for humanoids: repetitive, measurable and easy to compare with a human rate. The 1,500-an-hour figure is the company's own, so the useful next disclosure would be uptime and robot count across the 11 hubs."
+  "analysis": "Parcel induction is one of the clearest early jobs for humanoids: repetitive, measurable and easy to compare with a human rate. The 1,500-an-hour figure is the company's own, so the useful next disclosure would be uptime and robot count across the 11 hubs.",
+  "evidence_status": "announced"
  },
  {
   "slug": "globalfoundries-atlas-early-adopter-first-chipmaker-spot-fabs",
@@ -422,15 +454,19 @@
   "sources": [
    {
     "title": "Boston Dynamics on X: expanded collaboration with GlobalFoundries",
-    "url": "https://x.com/BostonDynamics/status/2122695488973467779"
+    "url": "https://x.com/BostonDynamics/status/2122695488973467779",
+    "accessed": "2026-11-18"
    },
    {
     "title": "Boston Dynamics: Boston Dynamics & GlobalFoundries expand robotics collaboration (17 Nov 2026)",
-    "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/"
+    "url": "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/",
+    "date": "17 Nov 2026",
+    "primary": true
    },
    {
     "title": "Yonhap: Boston Dynamics to deploy robots at GlobalFoundries' chip plants",
-    "url": "https://en.yna.co.kr/view/AEN20261118002700320"
+    "url": "https://en.yna.co.kr/view/AEN20261118002700320",
+    "accessed": "2026-11-18"
    }
   ],
   "image": {
@@ -455,7 +491,8 @@
   "seo_title": "GlobalFoundries will be the first chipmaker to test Boston Dynamics' Atlas humanoid, starting in early 2027",
   "analysis": [
    "Fabs are a hard test for a humanoid: tight cleanroom rules, expensive tools and little room for mistakes. The announcement describes evaluation and training, not production work, and gives no number of robots or tasks, so the first public results from GF will be the real signal."
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "hyundai-full-ownership-boston-dynamics-softbank-stake-atlas",
@@ -474,7 +511,8 @@
   "sources": [
    {
     "title": "The Korea Herald: Hyundai Motor takes full ownership of Boston Dynamics (17 Nov 2026)",
-    "url": "https://www.koreaherald.com/article/10940043"
+    "url": "https://www.koreaherald.com/article/10940043",
+    "date": "17 Nov 2026"
    }
   ],
   "image": {
@@ -500,7 +538,8 @@
   "analysis": [
    "With no outside shareholders left, Hyundai can fund Atlas on its own schedule. The figures above show why that matters: Boston Dynamics is spending far more than it earns, and the 30,000-unit target depends on the parent continuing to pay for the ramp-up."
   ],
-  "disclaimer": "Ownership and financial figures are as reported by The Korea Herald from a Hyundai Glovis filing; we have not seen a separate statement from Hyundai or Boston Dynamics."
+  "disclaimer": "Ownership and financial figures are as reported by The Korea Herald from a Hyundai Glovis filing; we have not seen a separate statement from Hyundai or Boston Dynamics.",
+  "evidence_status": "reported"
  },
  {
   "slug": "lunate-boreas-humanoid-robots-etf-abu-dhabi-securities-exchange",
@@ -518,11 +557,13 @@
   "sources": [
    {
     "title": "The National on X: Abu Dhabi's Lunate to launch humanoid robot-focused ETF on ADX",
-    "url": "https://x.com/TheNationalNews/status/2122627719414349826"
+    "url": "https://x.com/TheNationalNews/status/2122627719414349826",
+    "accessed": "2026-11-17"
    },
    {
     "title": "The National: Abu Dhabi to capitalise on humanoid robot boom with new index fund",
-    "url": "https://www.thenationalnews.com/business/markets/2026/11/17/abu-dhabis-lunate-to-launch-humanoid-robot-focused-etf-on-adx/"
+    "url": "https://www.thenationalnews.com/business/markets/2026/11/17/abu-dhabis-lunate-to-launch-humanoid-robot-focused-etf-on-adx/",
+    "accessed": "2026-11-17"
    }
   ],
   "image": {
@@ -548,7 +589,8 @@
   "analysis": [
    "Most of the best-known humanoid makers are still private, so a listed fund like this mostly buys suppliers and large technology groups rather than pure humanoid companies. The holdings list, once published, will show how much of the fund is really about humanoids."
   ],
-  "disclaimer": "This is news reporting, not investment advice. Details come from Lunate's statement as reported by The National; the fund's prospectus and holdings had not been published when we checked."
+  "disclaimer": "This is news reporting, not investment advice. Details come from Lunate's statement as reported by The National; the fund's prospectus and holdings had not been published when we checked.",
+  "evidence_status": "reported"
  },
  {
   "slug": "robotera-xhand-1-pro-u-orders-nvidia-dexumi-gr00t-2",
@@ -566,7 +608,8 @@
   "sources": [
    {
     "title": "Humanoids Daily: Robotera opens orders for XHAND 1 Pro-U, the hand in NVIDIA's GR00T 2 DexUMI demos",
-    "url": "https://www.humanoidsdaily.com/news/robotera-xhand-1-pro-u-dexumi-gr00t-2"
+    "url": "https://www.humanoidsdaily.com/news/robotera-xhand-1-pro-u-dexumi-gr00t-2",
+    "accessed": "2026-11-17"
    }
   ],
   "image": {
@@ -591,7 +634,8 @@
   "seo_title": "Robotera opens orders for the XHAND 1 Pro-U, the robot hand used in NVIDIA's GR00T 2 DexUMI demos",
   "analysis": [
    "Hands are one of the hardest parts of a humanoid, and data collection is the bottleneck for training them. A commercial hand that matches an open exoskeleton design gives labs a ready-made pairing for gathering human demonstrations, which could matter more than the hand itself."
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "lg-korea-robot-industry-association-humanoid-safety-standards",
@@ -610,7 +654,8 @@
   "sources": [
    {
     "title": "The AI Insider: LG Electronics partners with Korean robotics group to develop humanoid safety standards",
-    "url": "https://theaiinsider.tech/2026/11/16/lg-electronics-partners-with-korean-robotics-group-to-develop-humanoid-safety-standards/"
+    "url": "https://theaiinsider.tech/2026/11/16/lg-electronics-partners-with-korean-robotics-group-to-develop-humanoid-safety-standards/",
+    "accessed": "2026-11-16"
    }
   ],
   "image": {
@@ -635,7 +680,8 @@
   "seo_title": "LG Electronics signs up to help write Korea's humanoid robot safety and quality tests",
   "analysis": [
    "Shared test methods matter more than any single robot launch if humanoids are to work near people. Being in the room when the rules are written also gives LG an early read on what its own 2027 robot will need to pass."
-  ]
+  ],
+  "evidence_status": "reported"
  },
  {
   "slug": "gitex-world-robotix-dubai-humanoid-exhibition-december",
@@ -654,7 +700,8 @@
   "sources": [
    {
     "title": "Robotics and Automation News: GITEX Global to showcase latest humanoid robots and physical AI technologies in Dubai",
-    "url": "https://roboticsandautomationnews.com/2026/11/15/gitex-global-to-showcase-latest-humanoid-robots-and-physical-ai-technologies-in-dubai/107161/"
+    "url": "https://roboticsandautomationnews.com/2026/11/15/gitex-global-to-showcase-latest-humanoid-robots-and-physical-ai-technologies-in-dubai/107161/",
+    "accessed": "2026-11-16"
    }
   ],
   "image": {
@@ -679,7 +726,8 @@
   "seo_title": "GITEX Global adds a dedicated robotics show in Dubai, with Unitree, UBTECH and Lumos humanoids on the list",
   "analysis": [
    "Trade shows mostly feature demonstrations rather than deployments. The Gulf is worth watching, though, as governments there fund pilots in hospitality and public services."
-  ]
+  ],
+  "evidence_status": "reported"
  },
  {
   "slug": "openai-disbands-standalone-robotics-team-humanoid-demo-2027",
@@ -697,15 +745,18 @@
   "sources": [
    {
     "title": "The Humanoid Hub on X: OpenAI has disbanded its stand-alone robotics team",
-    "url": "https://x.com/TheHumanoidHub/status/2121845231733846454"
+    "url": "https://x.com/TheHumanoidHub/status/2121845231733846454",
+    "accessed": "2026-11-15"
    },
    {
     "title": "Fortune: OpenAI disbands stand-alone robotics team as its general models start running robots",
-    "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/"
+    "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+    "accessed": "2026-11-15"
    },
    {
     "title": "The Decoder: OpenAI reassigns robotics researchers to other teams",
-    "url": "https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/"
+    "url": "https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/",
+    "accessed": "2026-11-15"
    }
   ],
   "image": {
@@ -730,7 +781,8 @@
   "seo_title": "OpenAI folds its robotics team into core research but keeps a 2027 humanoid demo target",
   "analysis": [
    "If general models really can drive robot control, the advantage shifts toward companies with robots already deployed and collecting site-specific data, a point MIT professor Russ Tedrake made to Fortune. OpenAI's 2027 humanoid demo is now the checkable milestone for its own version of that bet."
-  ]
+  ],
+  "evidence_status": "reported"
  },
  {
   "slug": "apple-halo-unitree-g1-simulation-trained-humanoid",
@@ -749,15 +801,19 @@
   "sources": [
    {
     "title": "Humanoids Daily: Apple's HALO teaches a Unitree G1 to navigate unseen rooms with simulation-generated data",
-    "url": "https://www.humanoidsdaily.com/news/apple-halo-humanoid-synthetic-data-unitree-g1"
+    "url": "https://www.humanoidsdaily.com/news/apple-halo-humanoid-synthetic-data-unitree-g1",
+    "accessed": "2026-11-15"
    },
    {
     "title": "arXiv: Perceptive Humanoid Motion from Simulation",
-    "url": "https://arxiv.org/abs/2611.06908"
+    "url": "https://arxiv.org/abs/2611.06908",
+    "primary": true,
+    "accessed": "2026-11-15"
    },
    {
     "title": "GitHub: apple-aiml-research/ml-halo",
-    "url": "https://github.com/apple-aiml-research/ml-halo"
+    "url": "https://github.com/apple-aiml-research/ml-halo",
+    "accessed": "2026-11-15"
    }
   ],
   "image": {
@@ -782,7 +838,8 @@
   "seo_title": "Apple researchers train a Unitree G1 to move through unseen rooms using mostly simulated data",
   "analysis": [
    "Replacing hours of teleoperation with generated data is the economic point here. The weak spots, chained tasks and no manipulation, are exactly where real deployments would demand more."
-  ]
+  ],
+  "evidence_status": "confirmed"
  },
  {
   "slug": "supermimic-humanoid-motion-tracker-training-minutes-one-gpu",
@@ -801,19 +858,25 @@
   "sources": [
    {
     "title": "Humanoids Daily: After SuperMimic, open-source humanoid motion trackers now train in minutes on one GPU",
-    "url": "https://www.humanoidsdaily.com/news/supermimic-blinkmimic-xmimic-humanoid-motion-tracking-minutes"
+    "url": "https://www.humanoidsdaily.com/news/supermimic-blinkmimic-xmimic-humanoid-motion-tracking-minutes",
+    "accessed": "2026-11-15"
    },
    {
     "title": "arXiv: SuperMimic, Scaling Humanoid Whole-Body Control with One Differentiable World Model",
-    "url": "https://arxiv.org/abs/2610.28480"
+    "url": "https://arxiv.org/abs/2610.28480",
+    "primary": true,
+    "accessed": "2026-11-15"
    },
    {
     "title": "arXiv: BlinkMimic",
-    "url": "https://arxiv.org/abs/2611.16422"
+    "url": "https://arxiv.org/abs/2611.16422",
+    "primary": true,
+    "accessed": "2026-11-15"
    },
    {
     "title": "GitHub: awesome-supermimic",
-    "url": "https://github.com/miao-org/awesome-supermimic"
+    "url": "https://github.com/miao-org/awesome-supermimic",
+    "accessed": "2026-11-15"
    }
   ],
   "image": {
@@ -838,7 +901,8 @@
   "seo_title": "Open source humanoid motion trackers now train in minutes on one GPU after Berkeley's SuperMimic",
   "analysis": [
    "Fast, cheap training puts whole-body control experiments within reach of small labs and hobbyists. The next proof point is whether the minute-scale policies hold up on hardware, where the original paper's three-hour result was tested."
-  ]
+  ],
+  "evidence_status": "confirmed"
  },
  {
   "slug": "genki-robotics-humanoid-debut-takaichi",
@@ -857,15 +921,18 @@
   "sources": [
    {
     "title": "Humanoids Daily: Genki Robotics debuts its humanoid at the Prime Minister's Office",
-    "url": "https://www.humanoidsdaily.com/news/genki-robotics-humanoid-debut-takaichi-kantei"
+    "url": "https://www.humanoidsdaily.com/news/genki-robotics-humanoid-debut-takaichi-kantei",
+    "accessed": "2026-11-14"
    },
    {
     "title": "Prime Minister's Office of Japan: Exchange of Views with Companies Involved in Physical AI",
-    "url": "https://japan.kantei.go.jp/105/actions/202611/12ikenkoukan.html"
+    "url": "https://japan.kantei.go.jp/105/actions/202611/12ikenkoukan.html",
+    "accessed": "2026-11-14"
    },
    {
     "title": "RobotToday: Genki Robotics shows humanoid prototype to Japan's Prime Minister Sanae Takaichi",
-    "url": "https://robottoday.com/industry-briefing/genki-robotics-shows-humanoid-prototype-to-japan-s-prime-minister-sanae-takaichi/18128"
+    "url": "https://robottoday.com/industry-briefing/genki-robotics-shows-humanoid-prototype-to-japan-s-prime-minister-sanae-takaichi/18128",
+    "accessed": "2026-11-14"
    }
   ],
   "image": {
@@ -890,7 +957,8 @@
   "seo_title": "Andy Rubin's Genki Robotics shows its humanoid in public for the first time, to Japan's prime minister",
   "analysis": [
    "Genki is pitching an Android-style open platform for humanoids while leaning on Japanese suppliers for hardware. A robot that first walked days before its debut is a prototype, not a product, so the year-end product model is the next checkable milestone."
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "nvidia-soma-retargeter-v0-2-five-humanoids",
@@ -908,11 +976,14 @@
   "sources": [
    {
     "title": "NVIDIA Technical Blog: Adapt Human Motion for Robots with NVIDIA SOMA Retargeter",
-    "url": "https://developer.nvidia.com/blog/adapt-human-motion-for-robots-with-nvidia-soma-retargeter/"
+    "url": "https://developer.nvidia.com/blog/adapt-human-motion-for-robots-with-nvidia-soma-retargeter/",
+    "primary": true,
+    "accessed": "2026-11-14"
    },
    {
     "title": "GitHub: NVIDIA/soma-retargeter",
-    "url": "https://github.com/NVIDIA/soma-retargeter"
+    "url": "https://github.com/NVIDIA/soma-retargeter",
+    "accessed": "2026-11-14"
    }
   ],
   "image": {
@@ -937,7 +1008,8 @@
   "seo_title": "NVIDIA's open source SOMA Retargeter v0.2 maps human motion onto five humanoid robots",
   "analysis": [
    "Retargeting is unglamorous plumbing, but it sits between the large pool of human motion data and the policies that make humanoids walk. Shipping ready-made configurations for popular research robots lowers the setup cost for labs that train on those platforms."
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "asus-gallop-humanoid-motherboard-packing-pilots-2027",
@@ -955,11 +1027,13 @@
   "sources": [
    {
     "title": "ASUS Pressroom: Factory-Proven Physical AI: Why ASUS Is Building a Humanoid Robot",
-    "url": "https://press.asus.com/blog/factory-proven-physical-ai-asus-gallop-humanoid-robot/"
+    "url": "https://press.asus.com/blog/factory-proven-physical-ai-asus-gallop-humanoid-robot/",
+    "accessed": "2026-11-13"
    },
    {
     "title": "Interesting Engineering: ASUS builds humanoid robot to pack tiny parts in electronics factories",
-    "url": "https://interestingengineering.com/ai-robotics/asus-gallop-humanoid-robot-unveiled"
+    "url": "https://interestingengineering.com/ai-robotics/asus-gallop-humanoid-robot-unveiled",
+    "accessed": "2026-11-13"
    }
   ],
   "image": {
@@ -984,7 +1058,8 @@
   "seo_title": "ASUS unveils Gallop, a humanoid learning to pack motherboard accessories, with customer pilots planned for 2027",
   "analysis": [
    "ASUS is pitching an advantage most humanoid start-ups lack: its own factories to test in, on real parts and under real quality rules. A single packing station with a published success target is a narrower, more checkable claim than a general-purpose demo, and the 2027 pilots will show whether Gallop can hit it without a person standing beside it."
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "topstar-star-industrial-humanoid-tops-day-2026",
@@ -1003,15 +1078,18 @@
   "sources": [
    {
     "title": "The Robotics Media: Topstar Unveils Star Industrial Humanoid Robot in China",
-    "url": "https://theroboticsmedia.com/article/topstar-star-industrial-humanoid-robot"
+    "url": "https://theroboticsmedia.com/article/topstar-star-industrial-humanoid-robot",
+    "accessed": "2026-11-13"
    },
    {
     "title": "Topstar: TOPS DAY 2026 news release (Chinese)",
-    "url": "https://www.topstarltd.com/lang-cn/newsview/2538.html"
+    "url": "https://www.topstarltd.com/lang-cn/newsview/2538.html",
+    "accessed": "2026-11-13"
    },
    {
     "title": "Gasgoo: Topstar Unveils Industrial Bipedal Humanoid Robot Star",
-    "url": "https://autonews.gasgoo.com/articles/news/topstar-unveils-industrial-bipedal-humanoid-robot-star-2120371531565408257"
+    "url": "https://autonews.gasgoo.com/articles/news/topstar-unveils-industrial-bipedal-humanoid-robot-star-2120371531565408257",
+    "accessed": "2026-11-13"
    }
   ],
   "image": {
@@ -1033,7 +1111,8 @@
     "approved_by": "Daily news brief 2026-11-13: image bank first"
    }
   },
-  "seo_title": "Topstar unveils Star, a 172 cm industrial humanoid for sorting and material handling"
+  "seo_title": "Topstar unveils Star, a 172 cm industrial humanoid for sorting and material handling",
+  "evidence_status": "reported"
  },
  {
   "slug": "agile-robots-500m-series-f-softbank-8-5-billion",
@@ -1052,11 +1131,13 @@
   "sources": [
    {
     "title": "Agile Robots SE: Physical AI leader Agile Robots raises $500 million Series F funding",
-    "url": "https://www.agile-robots.com/de/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/"
+    "url": "https://www.agile-robots.com/de/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+    "accessed": "2026-11-12"
    },
    {
     "title": "Tech.eu: SoftBank leads $500M funding round in Agile Robots",
-    "url": "https://tech.eu/2026/11/12/softbank-leads-500m-funding-round-in-agile-robots/"
+    "url": "https://tech.eu/2026/11/12/softbank-leads-500m-funding-round-in-agile-robots/",
+    "accessed": "2026-11-12"
    }
   ],
   "image": {
@@ -1079,7 +1160,8 @@
    }
   },
   "seo_title": "Agile Robots raises $500 million in a SoftBank-led round at an $8.5 billion valuation",
-  "disclaimer": "This article reports a funding announcement. The valuation, capacity and installation figures come from the company and a news report and have not been independently verified. It is not investment advice."
+  "disclaimer": "This article reports a funding announcement. The valuation, capacity and installation figures come from the company and a news report and have not been independently verified. It is not investment advice.",
+  "evidence_status": "reported"
  },
  {
   "slug": "gxo-apptronik-letter-of-intent-up-to-1000-apollo-humanoids",
@@ -1098,11 +1180,13 @@
   "sources": [
    {
     "title": "GlobeNewswire via FinancialContent: GXO and Apptronik Expand Partnership to Scale Humanoid Deployment",
-    "url": "https://www.financialcontent.com/article/gnwcq-2026-11-12-gxo-and-apptronik-expand-partnership-to-scale-humanoid-deployment"
+    "url": "https://www.financialcontent.com/article/gnwcq-2026-11-12-gxo-and-apptronik-expand-partnership-to-scale-humanoid-deployment",
+    "accessed": "2026-11-12"
    },
    {
     "title": "Unite.AI: GXO Targets Up to 1,000 Apollo Humanoids If Warehouse Trials Succeed",
-    "url": "https://www.unite.ai/gxo-targets-up-to-1-000-apollo-humanoids-if-warehouse-trials-succeed/"
+    "url": "https://www.unite.ai/gxo-targets-up-to-1-000-apollo-humanoids-if-warehouse-trials-succeed/",
+    "accessed": "2026-11-12"
    }
   ],
   "image": {
@@ -1128,7 +1212,8 @@
   "analysis": [
    "A letter of intent with a ceiling of 1,000 robots over four years is a statement of direction, not a delivery schedule. The useful detail is the gating: each workflow has to clear its own KPIs before it scales, which means the eventual fleet size will depend on how many of the listed tasks Apollo can do reliably in live sites."
   ],
-  "disclaimer": "This article reports a company announcement. The rollout figures are the companies' stated intentions, subject to conditions, and have not been independently verified. It is not investment advice."
+  "disclaimer": "This article reports a company announcement. The rollout figures are the companies' stated intentions, subject to conditions, and have not been independently verified. It is not investment advice.",
+  "evidence_status": "reported"
  },
  {
   "slug": "ubtech-yongda-400-u1-pro-humanoids-car-showrooms",
@@ -1146,11 +1231,13 @@
   "sources": [
    {
     "title": "Yicai: UBTECH and Yongda sign purchase contract for first batch of 400 U1 Pro humanoids (Chinese)",
-    "url": "https://www.yicai.com/news/103436828.html"
+    "url": "https://www.yicai.com/news/103436828.html",
+    "accessed": "2026-11-12"
    },
    {
     "title": "Servospace: UBTECH and Yongda Auto sign deal for 400 U1 Pro bionic humanoids for car showrooms",
-    "url": "https://servospace.io/news/ubtech-yongda-400-u1-pro-humanoid-robots-car-dealer-order"
+    "url": "https://servospace.io/news/ubtech-yongda-400-u1-pro-humanoid-robots-car-dealer-order",
+    "accessed": "2026-11-12"
    }
   ],
   "image": {
@@ -1176,7 +1263,8 @@
   "analysis": [
    "This is a channel deal, not a factory deployment. The buyer is a car retailer putting humanoids in showrooms and planning to resell or lease them, so the order says more about UBTECH building a consumer sales network than about robots doing production work. The real test will be whether Yongda reports any robot resale or leasing revenue."
   ],
-  "disclaimer": "Order details come from the companies as reported by Yicai and Servospace. The contract value was not disclosed; the list-price figure is an estimate. This is not investment advice."
+  "disclaimer": "Order details come from the companies as reported by Yicai and Servospace. The contract value was not disclosed; the list-price figure is an estimate. This is not investment advice.",
+  "evidence_status": "announced"
  },
  {
   "slug": "beijing-embodied-robot-plan-200000-units-a-year-2028",
@@ -1196,11 +1284,13 @@
   "sources": [
    {
     "title": "Beijing Municipal Government: Notice on the action plan for high-quality development of the embodied intelligent robot industry, 2026 to 2028 (Chinese)",
-    "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/t20261111_4942067.html"
+    "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/t20261111_4942067.html",
+    "accessed": "2026-11-12"
    },
    {
     "title": "People's Daily Online Beijing: Six projects to accelerate Beijing's embodied robot industry (Chinese)",
-    "url": "http://bj.people.com.cn/n2/2026/1111/c14540-41748014.html"
+    "url": "http://bj.people.com.cn/n2/2026/1111/c14540-41748014.html",
+    "accessed": "2026-11-12"
    }
   ],
   "image": {
@@ -1223,7 +1313,8 @@
    }
   },
   "seo_title": "Beijing targets 200,000 embodied robots a year by 2028 in a new three-year plan",
-  "disclaimer": "This is a summary of a Chinese-language government document, translated by HumanoidBeat. It is not legal advice; see the official text for exact wording."
+  "disclaimer": "This is a summary of a Chinese-language government document, translated by HumanoidBeat. It is not legal advice; see the official text for exact wording.",
+  "evidence_status": "reported"
  },
  {
   "slug": "xixuan-chuangzhi-ubtech-metax-robot-chip-500-million-yuan",
@@ -1242,11 +1333,13 @@
   "sources": [
    {
     "title": "China Securities Journal: Embodied AI chip company Xixuan Chuangzhi completes 500 million yuan financing (Chinese)",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/11/12/detail_2026111210051774.html"
+    "url": "https://www.cs.com.cn/ssgs/01/2026/11/12/detail_2026111210051774.html",
+    "accessed": "2026-11-12"
    },
    {
     "title": "Zhidx: MetaX and UBTECH team up on robot chips, raise 500 million yuan (Chinese)",
-    "url": "https://zhidx.com/p/609605.html"
+    "url": "https://zhidx.com/p/609605.html",
+    "accessed": "2026-11-12"
    }
   ],
   "image": {
@@ -1269,7 +1362,8 @@
    }
   },
   "seo_title": "UBTECH and MetaX's robot chip venture Xixuan Chuangzhi raises 500 million yuan",
-  "disclaimer": "This article reports a funding announcement. The valuation and chip performance goals are the company's own statements as reported by Chinese media and have not been independently verified. It is not investment advice."
+  "disclaimer": "This article reports a funding announcement. The valuation and chip performance goals are the company's own statements as reported by Chinese media and have not been independently verified. It is not investment advice.",
+  "evidence_status": "reported"
  },
  {
   "slug": "joyson-delivers-first-robot-brain-backpack-to-unitree",
@@ -1287,11 +1381,13 @@
   "sources": [
    {
     "title": "PR Newswire via TMCnet: Joyson Electronics Delivered First High-performance Robotic Brain Backpack to Unitree Robotics",
-    "url": "https://www.tmcnet.com/usubmit/2026/11/11/10479863.htm"
+    "url": "https://www.tmcnet.com/usubmit/2026/11/11/10479863.htm",
+    "accessed": "2026-11-12"
    },
    {
     "title": "Yicai: Joyson Electronics delivers first high-compute robot brain backpack to Unitree (Chinese)",
-    "url": "https://www.yicai.com/news/103436211.html"
+    "url": "https://www.yicai.com/news/103436211.html",
+    "accessed": "2026-11-12"
    }
   ],
   "image": {
@@ -1316,7 +1412,8 @@
   "seo_title": "Joyson Electronics delivers its first robot brain backpack compute module to Unitree",
   "analysis": [
    "Bolting extra compute and battery onto a humanoid as a backpack is a practical way to run larger on-board models without redesigning the robot. Without published specifications, though, it is not yet possible to compare the unit with the compute already built into Unitree's robots or with modules from other suppliers."
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "runway-praxis-1-open-weights",
@@ -1335,7 +1432,8 @@
   "sources": [
    {
     "title": "Praxis-1 Is Now Available",
-    "url": "https://runway.com/news/company-news/praxis-1-is-now-available"
+    "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
+    "accessed": "2026-11-11"
    }
   ],
   "image": {
@@ -1357,7 +1455,8 @@
     "approved_by": "Joshua publish brief 2026-11-11: use bank PNG"
    }
   },
-  "seo_title": "Runway releases Praxis-1, an open-weight world action model for robots"
+  "seo_title": "Runway releases Praxis-1, an open-weight world action model for robots",
+  "evidence_status": "announced"
  },
  {
   "slug": "figure-ai-night-shift-coordinator-hiring",
@@ -1378,7 +1477,8 @@
   "sources": [
    {
     "title": "Figure AI Is Hiring a Human to Babysit Humanoid Robots Overnight",
-    "url": "https://www.businessinsider.com/figure-ai-hiring-human-babysit-robots-overnight-2026-11"
+    "url": "https://www.businessinsider.com/figure-ai-hiring-human-babysit-robots-overnight-2026-11",
+    "accessed": "2026-11-11"
    }
   ],
   "image": {
@@ -1400,7 +1500,8 @@
     "approved_by": "Joshua publish brief 2026-11-11: use bank PNG"
    }
   },
-  "seo_title": "Figure AI is hiring a night-shift coordinator to oversee humanoid robots"
+  "seo_title": "Figure AI is hiring a night-shift coordinator to oversee humanoid robots",
+  "evidence_status": "reported"
  },
  {
   "slug": "gemini-robotics-2-5-apollo-mercedes-kitting",
@@ -1421,15 +1522,18 @@
   "sources": [
    {
     "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "accessed": "2026-11-11"
    },
    {
     "title": "Apptronik on X",
-    "url": "https://x.com/Apptronik/status/2120207146113753350"
+    "url": "https://x.com/Apptronik/status/2120207146113753350",
+    "accessed": "2026-11-11"
    },
    {
     "title": "Sundar Pichai on X",
-    "url": "https://x.com/sundarpichai/status/2120321486108119261"
+    "url": "https://x.com/sundarpichai/status/2120321486108119261",
+    "accessed": "2026-11-11"
    }
   ],
   "image": {
@@ -1451,7 +1555,8 @@
     "approved_by": "Joshua publish brief 2026-11-11: use bank PNG"
    }
   },
-  "seo_title": "Gemini Robotics 2.5 helps Apollo 2 kit Mercedes parts at a 96% success rate, DeepMind says"
+  "seo_title": "Gemini Robotics 2.5 helps Apollo 2 kit Mercedes parts at a 96% success rate, DeepMind says",
+  "evidence_status": "reported"
  },
  {
   "slug": "safety-rated-robot-stops",
@@ -1485,11 +1590,13 @@
   "sources": [
    {
     "title": "OSHA: Robotics – Standards",
-    "url": "https://www.osha.gov/robotics/standards"
+    "url": "https://www.osha.gov/robotics/standards",
+    "accessed": "2026-11-11"
    },
    {
     "title": "OSHA Technical Manual, Section IV Chapter 4",
-    "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+    "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4",
+    "accessed": "2026-11-11"
    }
   ],
   "image": {
@@ -1511,7 +1618,8 @@
     "approved_by": "Joshua publish brief 2026-11-11: use bank PNG"
    }
   },
-  "seo_title": "Robot Safety Standards and Safety-Rated Stops: Where Humanoids Fit"
+  "seo_title": "Robot Safety Standards and Safety-Rated Stops: Where Humanoids Fit",
+  "evidence_status": "reported"
  },
  {
   "slug": "what-is-whole-body-control",
@@ -1544,19 +1652,26 @@
   "sources": [
    {
     "title": "MIT Underactuated Robotics: Humanoids",
-    "url": "https://underactuated.mit.edu/humanoids.html"
+    "url": "https://underactuated.mit.edu/humanoids.html",
+    "accessed": "2026-11-11"
    },
    {
     "title": "Kim et al., Prioritized Whole-Body Controller with Contact Constraints (arXiv)",
-    "url": "https://arxiv.org/abs/1807.01222"
+    "url": "https://arxiv.org/abs/1807.01222",
+    "primary": true,
+    "accessed": "2026-11-11"
    },
    {
     "title": "Rouxel, Ivaldi and Mouret, Multi-Contact Whole-Body Force Control (arXiv)",
-    "url": "https://arxiv.org/abs/2312.16465"
+    "url": "https://arxiv.org/abs/2312.16465",
+    "primary": true,
+    "accessed": "2026-11-11"
    },
    {
     "title": "Paredes and Hereid, Safe Whole-Body Task Space Control for Humanoid Robots (arXiv)",
-    "url": "https://arxiv.org/abs/2311.08409"
+    "url": "https://arxiv.org/abs/2311.08409",
+    "primary": true,
+    "accessed": "2026-11-11"
    }
   ],
   "image": {
@@ -1578,7 +1693,8 @@
     "approved_by": "Joshua publish brief 2026-11-11: use bank PNG"
    }
   },
-  "seo_title": "Whole-Body Control: How Humanoids Coordinate Arms, Legs, and Balance"
+  "seo_title": "Whole-Body Control: How Humanoids Coordinate Arms, Legs, and Balance",
+  "evidence_status": "confirmed"
  },
  {
   "slug": "atlas-wheels-motor-research",
@@ -1603,11 +1719,14 @@
   "sources": [
    {
     "title": "Boston Dynamics Puts Atlas on Wheels to Push Its Motors to the Limit",
-    "url": "https://www.humanoidsdaily.com/news/boston-dynamics-atlas-wheels-rl-actuator-test"
+    "url": "https://www.humanoidsdaily.com/news/boston-dynamics-atlas-wheels-rl-actuator-test",
+    "accessed": "2026-11-10"
    },
    {
     "title": "Boston Dynamics blog",
-    "url": "https://bostondynamics.com/blog/"
+    "url": "https://bostondynamics.com/blog/",
+    "primary": true,
+    "accessed": "2026-11-10"
    }
   ],
   "image": {
@@ -1629,7 +1748,8 @@
     "approved_by": "Joshua publish brief 2026-11-10: use bank PNG"
    }
   },
-  "seo_title": "Boston Dynamics puts Atlas on wheels to push its motors to the limit"
+  "seo_title": "Boston Dynamics puts Atlas on wheels to push its motors to the limit",
+  "evidence_status": "announced"
  },
  {
   "slug": "nvidia-isaac-lab-3-corl",
@@ -1655,11 +1775,15 @@
   "sources": [
    {
     "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-    "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
+    "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+    "primary": true,
+    "accessed": "2026-11-10"
    },
    {
     "title": "GR00T 2",
-    "url": "https://research.nvidia.com/labs/gear/gr00t-2/"
+    "url": "https://research.nvidia.com/labs/gear/gr00t-2/",
+    "primary": true,
+    "accessed": "2026-11-10"
    }
   ],
   "image": {
@@ -1681,7 +1805,8 @@
     "approved_by": "Joshua publish brief 2026-11-10: use bank PNG"
    }
   },
-  "seo_title": "Nvidia releases Isaac Lab 3.0 and GR00T 2 at CoRL as robot training shifts to dexterity"
+  "seo_title": "Nvidia releases Isaac Lab 3.0 and GR00T 2 at CoRL as robot training shifts to dexterity",
+  "evidence_status": "announced"
  },
  {
   "slug": "bipedal-balance-basics",
@@ -1708,15 +1833,19 @@
   "sources": [
    {
     "title": "Underactuated Robotics: Humanoids",
-    "url": "https://underactuated.mit.edu/humanoids.html"
+    "url": "https://underactuated.mit.edu/humanoids.html",
+    "accessed": "2026-11-09"
    },
    {
     "title": "Underactuated Robotics: Contact and friction",
-    "url": "https://underactuated.mit.edu/contact.html"
+    "url": "https://underactuated.mit.edu/contact.html",
+    "accessed": "2026-11-09"
    },
    {
     "title": "Learning humanoid locomotion with transformers (arXiv:2311.08409)",
-    "url": "https://arxiv.org/abs/2311.08409"
+    "url": "https://arxiv.org/abs/2311.08409",
+    "primary": true,
+    "accessed": "2026-11-09"
    }
   ],
   "image": {
@@ -1738,7 +1867,8 @@
     "approved_by": "Joshua publish brief 2026-11-09: use bank PNG"
    }
   },
-  "seo_title": "How bipedal robots stay balanced while walking"
+  "seo_title": "How bipedal robots stay balanced while walking",
+  "evidence_status": "confirmed"
  },
  {
   "slug": "deep-robotics-hangzhou-marathon-traffic-patrol",
@@ -1764,11 +1894,13 @@
   "sources": [
    {
     "title": "DEEP Robotics Humanoid Robots Support Traffic Management at the 2026 Hangzhou Marathon",
-    "url": "https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/deep-robotics-humanoid-robots-support-traffic-management-at-the-2026-h-1248687"
+    "url": "https://www.accessnewswire.com/newsroom/en/industrial-and-manufacturing/deep-robotics-humanoid-robots-support-traffic-management-at-the-2026-h-1248687",
+    "accessed": "2026-11-09"
    },
    {
     "title": "Humanoid robot traffic police on duty at 2026 Hangzhou Marathon",
-    "url": "https://www.globaltimes.cn/page/202611/1373413.shtml"
+    "url": "https://www.globaltimes.cn/page/202611/1373413.shtml",
+    "accessed": "2026-11-09"
    }
   ],
   "image": {
@@ -1790,7 +1922,8 @@
     "approved_by": "Joshua publish brief 2026-11-09: use bank PNG"
    }
   },
-  "seo_title": "DEEP Robotics humanoid traffic robots at Hangzhou Marathon"
+  "seo_title": "DEEP Robotics humanoid traffic robots at Hangzhou Marathon",
+  "evidence_status": "announced"
  },
  {
   "slug": "primebot-reports-10000-personal-robots-produced",
@@ -1818,7 +1951,8 @@
   "sources": [
    {
     "title": "PrimeBOT Produces 10,000th Personal Robot as Output Doubles in 14 Days",
-    "url": "https://retailnews.asia/primebot-produces-10000th-personal-robot-as-output-doubles-in-14-days"
+    "url": "https://retailnews.asia/primebot-produces-10000th-personal-robot-as-output-doubles-in-14-days",
+    "accessed": "2026-11-09"
    }
   ],
   "image": {
@@ -1840,7 +1974,8 @@
     "approved_by": "Joshua publish brief 2026-11-09: use bank PNG"
    }
   },
-  "seo_title": "PrimeBOT hits 10,000 personal robots produced"
+  "seo_title": "PrimeBOT hits 10,000 personal robots produced",
+  "evidence_status": "reported"
  },
  {
   "slug": "adcock-figure-f03-keep-running",
@@ -1861,11 +1996,13 @@
   "sources": [
    {
     "title": "Brett Adcock on X: F.03 humanoid robots",
-    "url": "https://x.com/adcock_brett/status/2119127304265949511"
+    "url": "https://x.com/adcock_brett/status/2119127304265949511",
+    "accessed": "2026-11-11"
    },
    {
     "title": "Brett Adcock on X: the plan is to keep running them",
-    "url": "https://x.com/adcock_brett/status/2119155644448305558"
+    "url": "https://x.com/adcock_brett/status/2119155644448305558",
+    "accessed": "2026-11-11"
    }
   ],
   "image": {
@@ -1887,17 +2024,18 @@
     "approved_by": "Joshua publish brief 2026-11-08: use bank PNG"
    }
   },
-  "seo_title": "Brett Adcock: Figure plans to keep running F.03 humanoids"
+  "seo_title": "Brett Adcock: Figure plans to keep running F.03 humanoids",
+  "evidence_status": "reported"
  },
  {
   "slug": "xinhua-ubtech-humanoid-news-anchors",
   "date": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2027-01-01",
   "cat": "Industry",
   "title": "Xinhua and UBTech unveil humanoid robot news anchors Xinyan and Xinyu",
   "summary": "Xinhua unveiled two life-size humanoid robot news anchors, Xinyan and Xinyu, built with UBTech and styled by Zhang Yimou, at the World Media Summit in Beijing on 5 November.",
   "body": [
-   "China's state news agency <a href=\"https://english.news.cn/20261105/5512de653656416f94cf201e908e689b/c.html\">Xinhua unveiled</a> two humanoid robot news anchors at the World Media Summit in Beijing on 5 November, describing them as the world's first bionic humanoid robot news anchors. That \"world's first\" label is Xinhua's own claim.",
+   "China's state news agency <a href=\"https://english.news.cn/20261105/5512de653656416f94cf201e908e689b/c.html\">Xinhua unveiled</a> two humanoid robot news anchors at the World Media Summit in Beijing on 5 November, describing them as what Xinhua called the what Xinhua described as the world's first bionic humanoid robot news anchors. That \"what Xinhua described as the world's first\" label is Xinhua's own claim.",
    "<h2>Who built them</h2>",
    "The life-size anchors are named Xinyan (female) and Xinyu (male), <a href=\"https://eastfrontier.com/2026/11/06/chinas-xinhua-and-ubtech-unveil-humanoid-robot-news-anchors-styled-by-zhang-yimou/\">EastFrontier reported</a>, citing Xinhua. Hong Kong-listed UBTech supplied the technology, from bionic skin, hardware and an operating system to an emotion model and production of the robots. Film director Zhang Yimou was lead image designer, and Xinhua says it fully owns the intellectual property.",
    "<h2>Where their words come from</h2>",
@@ -1908,11 +2046,13 @@
   "sources": [
    {
     "title": "Xinhua launches world's first bionic humanoid robot news anchors",
-    "url": "https://english.news.cn/20261105/5512de653656416f94cf201e908e689b/c.html"
+    "url": "https://english.news.cn/20261105/5512de653656416f94cf201e908e689b/c.html",
+    "accessed": "2027-01-01"
    },
    {
     "title": "China's Xinhua and UBTech unveil humanoid robot news anchors styled by Zhang Yimou",
-    "url": "https://eastfrontier.com/2026/11/06/chinas-xinhua-and-ubtech-unveil-humanoid-robot-news-anchors-styled-by-zhang-yimou/"
+    "url": "https://eastfrontier.com/2026/11/06/chinas-xinhua-and-ubtech-unveil-humanoid-robot-news-anchors-styled-by-zhang-yimou/",
+    "accessed": "2027-01-01"
    }
   ],
   "image": {
@@ -1934,7 +2074,8 @@
     "approved_by": "Joshua publish brief 2026-11-08: use bank PNG"
    }
   },
-  "seo_title": "Xinhua and UBTech unveil humanoid robot news anchors"
+  "seo_title": "Xinhua and UBTech unveil humanoid robot news anchors",
+  "evidence_status": "announced"
  },
  {
   "slug": "embodied-ai-air-wheeled-factory-robot-munich",
@@ -1955,11 +2096,13 @@
   "sources": [
    {
     "title": "Embodied AI Unveils AIR, a Physically Safe Humanoid Robot That Learns on the Job",
-    "url": "https://www.businesswire.com/news/home/20261106661068/en/Embodied-AI-Unveils-AIR-a-Physically-Safe-Humanoid-Robot-That-Learns-on-the-Job"
+    "url": "https://www.businesswire.com/news/home/20261106661068/en/Embodied-AI-Unveils-AIR-a-Physically-Safe-Humanoid-Robot-That-Learns-on-the-Job",
+    "accessed": "2026-11-08"
    },
    {
     "title": "Swiss Startup Embodied AI Unveils AIR, a Wheeled Robot Built to Work Beside Factory Staff Without a Cage",
-    "url": "https://www.humanoidsdaily.com/news/embodied-ai-air-wheeled-humanoid-factory-humanoid-europe"
+    "url": "https://www.humanoidsdaily.com/news/embodied-ai-air-wheeled-humanoid-factory-humanoid-europe",
+    "accessed": "2026-11-08"
    }
   ],
   "image": {
@@ -1981,7 +2124,8 @@
     "approved_by": "Joshua publish brief 2026-11-08: use bank PNG"
    }
   },
-  "seo_title": "Embodied AI unveils wheeled AIR robot for cage-free factory work"
+  "seo_title": "Embodied AI unveils wheeled AIR robot for cage-free factory work",
+  "evidence_status": "announced"
  },
  {
   "slug": "musk-tesla-optimus-probably-rent-not-sell",
@@ -2028,19 +2172,23 @@
   "sources": [
    {
     "title": "Musk: Tesla Will Rent Optimus Robots Instead of Selling Them",
-    "url": "https://www.notateslaapp.com/news/4959/musk-tesla-will-rent-optimus-robots-instead-of-selling-them"
+    "url": "https://www.notateslaapp.com/news/4959/musk-tesla-will-rent-optimus-robots-instead-of-selling-them",
+    "accessed": "2026-11-07"
    },
    {
     "title": "Baron Investment Conference 2026",
-    "url": "https://elonmuskarchive.org/video/baron-investment-conference-2026-11-06"
+    "url": "https://elonmuskarchive.org/video/baron-investment-conference-2026-11-06",
+    "accessed": "2026-11-07"
    },
    {
     "title": "33rd Annual Baron Investment Conference",
-    "url": "https://www.baroncapitalgroup.com/conference-2026"
+    "url": "https://www.baroncapitalgroup.com/conference-2026",
+    "accessed": "2026-11-07"
    },
    {
     "title": "clankr on X: Musk on renting Optimus",
-    "url": "https://x.com/clankrmedia/status/2119008022349349077"
+    "url": "https://x.com/clankrmedia/status/2119008022349349077",
+    "accessed": "2026-11-07"
    }
   ],
   "image": {
@@ -2062,7 +2210,8 @@
     "approved_by": "Joshua publish brief 2026-11-07: use bank PNG"
    }
   },
-  "seo_title": "Tesla Optimus: Musk Says Robots Will Probably Be Rented"
+  "seo_title": "Tesla Optimus: Musk Says Robots Will Probably Be Rented",
+  "evidence_status": "announced"
  },
  {
   "slug": "kist-kapex-humanoid-lg-commercialization-award",
@@ -2084,11 +2233,13 @@
   "sources": [
    {
     "title": "KIST Builds Humanoid Robot With 90% Local Parts, Transfers Tech to LG",
-    "url": "https://en.sedaily.com/technology/2026/11/04/kist-builds-humanoid-robot-with-90-percent-local-parts"
+    "url": "https://en.sedaily.com/technology/2026/11/04/kist-builds-humanoid-robot-with-90-percent-local-parts",
+    "accessed": "2026-11-07"
    },
    {
     "title": "KIST Develops 20kg-Capable Humanoid Robot, Lee Jong-won Receives National Science Award",
-    "url": "https://www.ajupress.com/view/20261104120470808"
+    "url": "https://www.ajupress.com/view/20261104120470808",
+    "accessed": "2026-11-07"
    }
   ],
   "image": {
@@ -2110,7 +2261,8 @@
     "approved_by": "Joshua publish brief 2026-11-07: use bank PNG"
    }
   },
-  "seo_title": "KIST KAPEX humanoid, 90% local parts, transferred to LG"
+  "seo_title": "KIST KAPEX humanoid, 90% local parts, transferred to LG",
+  "evidence_status": "reported"
  },
  {
   "slug": "hyundai-mobis-atlas-actuator-prototypes-uiwang",
@@ -2133,11 +2285,13 @@
   "sources": [
    {
     "title": "Hyundai Mobis Begins Building Actuators for Boston Dynamics' Atlas",
-    "url": "https://theroboticsmedia.com/article/hyundai-mobis-atlas-actuator-prototypes-boston-dynamics"
+    "url": "https://theroboticsmedia.com/article/hyundai-mobis-atlas-actuator-prototypes-boston-dynamics",
+    "accessed": "2026-11-07"
    },
    {
     "title": "Hyundai Mobis posts 17% rise in Q3 operating profit, to produce Atlas actuator prototypes in November",
-    "url": "https://biz.heraldcorp.com/article/10925196"
+    "url": "https://biz.heraldcorp.com/article/10925196",
+    "accessed": "2026-11-07"
    }
   ],
   "image": {
@@ -2159,7 +2313,8 @@
     "approved_by": "Joshua publish brief 2026-11-07: use bank PNG"
    }
   },
-  "seo_title": "Hyundai Mobis builds Boston Dynamics Atlas actuator prototypes"
+  "seo_title": "Hyundai Mobis builds Boston Dynamics Atlas actuator prototypes",
+  "evidence_status": "reported"
  },
  {
   "slug": "agility-hurst-balancing-robot-standards",
@@ -2177,7 +2332,8 @@
   "sources": [
    {
     "title": "Agility on X: Jonathan Hurst GeekWire interview",
-    "url": "https://x.com/agilityrobotics/status/2118749029404492143"
+    "url": "https://x.com/agilityrobotics/status/2118749029404492143",
+    "accessed": "2026-11-07"
    }
   ],
   "image": {
@@ -2199,7 +2355,8 @@
     "approved_by": "Joshua publish brief 2026-11-07: use bank PNG"
    }
   },
-  "seo_title": "Agility CRO Jonathan Hurst on balancing robot safety standards"
+  "seo_title": "Agility CRO Jonathan Hurst on balancing robot safety standards",
+  "evidence_status": "reported"
  },
  {
   "slug": "figure-adcock-one-day-entire-world-video",
@@ -2224,11 +2381,13 @@
   "sources": [
    {
     "title": "Brett Adcock on X: One day the entire world will look like this",
-    "url": "https://x.com/adcock_brett/status/2118830039710285953"
+    "url": "https://x.com/adcock_brett/status/2118830039710285953",
+    "accessed": "2026-11-07"
    },
    {
     "title": "HumanoidBeat: Figure 03 Robots Leave BotQ on Foot (related prior coverage)",
-    "url": "https://humanoidbeat.com/news/figure-03-botq-campus-video-production.html"
+    "url": "https://humanoidbeat.com/news/figure-03-botq-campus-video-production.html",
+    "accessed": "2026-11-07"
    }
   ],
   "image": {
@@ -2249,7 +2408,8 @@
     "recorded": "2026-11-07",
     "approved_by": "Joshua publish brief 2026-11-07: use provided bank PNG"
    }
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "chinese-humanoids-south-korea-factory-trials",
@@ -2272,7 +2432,8 @@
   "sources": [
    {
     "title": "Chinese humanoid robots are hunting for work in South Korea",
-    "url": "https://the-gadgeteer.com/2026/11/06/chinese-humanoid-robots-south-korea/"
+    "url": "https://the-gadgeteer.com/2026/11/06/chinese-humanoid-robots-south-korea/",
+    "accessed": "2026-11-06"
    }
   ],
   "image": {
@@ -2293,7 +2454,8 @@
     "recorded": "2026-11-06",
     "approved_by": "Joshua publish brief 2026-11-06: use provided bank PNG"
    }
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "unitree-gpt-6-painting-chess-ceo-claim",
@@ -2315,7 +2477,8 @@
   "sources": [
    {
     "title": "Powered by GPT-6, Unitree humanoid robots master painting, chess without training, says CEO",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3373423/powered-gpt-6-unitree-humanoid-robots-master-painting-chess-without-training-says-ceo"
+    "url": "https://www.scmp.com/tech/tech-trends/article/3373423/powered-gpt-6-unitree-humanoid-robots-master-painting-chess-without-training-says-ceo",
+    "accessed": "2026-11-06"
    }
   ],
   "image": {
@@ -2336,7 +2499,8 @@
     "recorded": "2026-11-06",
     "approved_by": "Joshua publish brief 2026-11-06: use provided bank PNG"
    }
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "boston-dynamics-security-force-multiplier",
@@ -2356,11 +2520,13 @@
   "sources": [
    {
     "title": "Boston Dynamics on X: mobile robots as security force multiplier",
-    "url": "https://x.com/BostonDynamics/status/2118379824708239688"
+    "url": "https://x.com/BostonDynamics/status/2118379824708239688",
+    "accessed": "2026-11-06"
    },
    {
     "title": "Boston Dynamics linked briefing on security robotics",
-    "url": "https://bosdyn.co/4iZFwWN"
+    "url": "https://bosdyn.co/4iZFwWN",
+    "accessed": "2026-11-06"
    }
   ],
   "image": {
@@ -2381,7 +2547,8 @@
     "recorded": "2026-11-06",
     "approved_by": "Joshua publish brief 2026-11-06: use provided bank PNG"
    }
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "agility-digit-unit-economics-s4-ars-november-2026",
@@ -2406,19 +2573,25 @@
   "sources": [
    {
     "title": "Churchill Capital Corp XI / Agility Robotics Form S-4 registration statement (SEC, filed 4 Sep 2026)",
-    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026097764/0001213900-26-097764.txt"
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026097764/0001213900-26-097764.txt",
+    "primary": true,
+    "accessed": "2026-11-05"
    },
    {
     "title": "Agility Robotics' Nasdaq debut invites scrutiny of humanoid robot market",
-    "url": "https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/"
+    "url": "https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/",
+    "accessed": "2026-11-05"
    },
    {
     "title": "Agility Becomes First U.S. Publicly Listed Pure-Play Humanoid Robotics Company, Begins Trading Today on Nasdaq as AGLT",
-    "url": "https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt"
+    "url": "https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt",
+    "primary": true,
+    "accessed": "2026-11-05"
    },
    {
     "title": "Agility's Investor Day: Digit 5 Launches at a $150,000 Bill of Materials (Humanoids Daily)",
-    "url": "https://www.humanoidsdaily.com/news/agility-investor-day-digit-5-launch-costs-and-a-300m-order-that-unlocks-skill-by-skill"
+    "url": "https://www.humanoidsdaily.com/news/agility-investor-day-digit-5-launch-costs-and-a-300m-order-that-unlocks-skill-by-skill",
+    "accessed": "2026-11-05"
    }
   ],
   "image": {
@@ -2439,7 +2612,8 @@
     "recorded": "2026-11-05",
     "approved_by": "Joshua steering 2026-11-05: hero images ready; use image-map SHA256 in humanoid/photon provenance"
    }
-  }
+  },
+  "evidence_status": "confirmed"
  },
  {
   "slug": "agility-nasdaq-debut-aglt-first-us-pure-play-humanoid",
@@ -2466,15 +2640,20 @@
   "sources": [
    {
     "title": "Agility Robotics on X: Today, Agility begins trading on the Nasdaq as AGLT",
-    "url": "https://x.com/agilityrobotics/status/2118313713396793615"
+    "url": "https://x.com/agilityrobotics/status/2118313713396793615",
+    "accessed": "2026-11-05"
    },
    {
     "title": "Agility Becomes First U.S. Publicly Listed Pure-Play Humanoid Robotics Company, Begins Trading Today on Nasdaq as AGLT",
-    "url": "https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt"
+    "url": "https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt",
+    "primary": true,
+    "accessed": "2026-11-05"
    },
    {
     "title": "Agility Robotics and Churchill Capital Corp XI Complete Business Combination",
-    "url": "https://www.agilityrobotics.com/content/agility-robotics-and-churchill-capital-corp-xi-complete-business-combination"
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-and-churchill-capital-corp-xi-complete-business-combination",
+    "primary": true,
+    "accessed": "2026-11-05"
    }
   ],
   "image": {
@@ -2495,7 +2674,8 @@
     "recorded": "2026-11-05",
     "approved_by": "Joshua steering 2026-11-05: hero images ready; use image-map SHA256 in humanoid/photon provenance"
    }
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "robocolosseum-unitree-g1-humanoid-zero-task-completions",
@@ -2519,27 +2699,34 @@
   "sources": [
    {
     "title": "RoboColosseum on X: Introducing RoboColosseum",
-    "url": "https://x.com/RoboColosseum/status/2117982605274710483"
+    "url": "https://x.com/RoboColosseum/status/2117982605274710483",
+    "accessed": "2026-11-04"
    },
    {
     "title": "arXiv: RoboColosseum paper (2611.02497)",
-    "url": "https://arxiv.org/html/2611.02497"
+    "url": "https://arxiv.org/html/2611.02497",
+    "primary": true,
+    "accessed": "2026-11-04"
    },
    {
     "title": "Hugging Face Papers: RoboColosseum",
-    "url": "https://huggingface.co/papers/2611.02497"
+    "url": "https://huggingface.co/papers/2611.02497",
+    "accessed": "2026-11-04"
    },
    {
     "title": "Hugging Face on X: founding partner of RoboColosseum",
-    "url": "https://x.com/huggingface/status/2118004921597665638"
+    "url": "https://x.com/huggingface/status/2118004921597665638",
+    "accessed": "2026-11-04"
    },
    {
     "title": "Unitree Robotics on X: G1s in the humanoid benchmark category",
-    "url": "https://x.com/UnitreeRobotics/status/2117996574584574130"
+    "url": "https://x.com/UnitreeRobotics/status/2117996574584574130",
+    "accessed": "2026-11-04"
    },
    {
     "title": "Ai2 on X: MolmoAct 2 in RoboColosseum tests",
-    "url": "https://x.com/allen_ai/status/2118008015093968966"
+    "url": "https://x.com/allen_ai/status/2118008015093968966",
+    "accessed": "2026-11-04"
    }
   ],
   "image": {
@@ -2552,7 +2739,8 @@
    "ai": true,
    "alt": "A white humanoid robot standing in a cluttered test room beside a table of household objects, with cameras on tripods recording it",
    "note": "Generic AI-generated scene; not a photo of the actual event or of any named company's robot."
-  }
+  },
+  "evidence_status": "confirmed"
  },
  {
   "slug": "samsung-chairman-visits-rx-robotics-office",
@@ -2576,15 +2764,18 @@
   "sources": [
    {
     "title": "Maeil Business Newspaper (MK): Chairman Lee Jae-yong marks fourth anniversary in office, first stop the robotics hub (27 Oct 2026)",
-    "url": "https://www.mk.co.kr/en/business/12187287"
+    "url": "https://www.mk.co.kr/en/business/12187287",
+    "date": "27 Oct 2026"
    },
    {
     "title": "Businesskorea: Lee Jae-yong visits Samsung robotics office (27 Oct 2026)",
-    "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=279793"
+    "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=279793",
+    "date": "27 Oct 2026"
    },
    {
     "title": "SBS: Lee Jae-yong marks fourth anniversary as Samsung chairman by inspecting robotics operations (27 Oct 2026)",
-    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008817562"
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008817562",
+    "date": "27 Oct 2026"
    }
   ],
   "inline_images": [
@@ -2615,7 +2806,8 @@
    "ai": true,
    "alt": "A generic white humanoid robot standing at a metal workbench in a bright laboratory with city windows (AI-generated image)",
    "note": "Generic illustration; not a photo of Samsung's robots, campus or the visit. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "neura-aims-five-robot-gyms-by-end-2026-nyt",
@@ -2639,15 +2831,18 @@
   "sources": [
    {
     "title": "The Indian Express (New York Times): In the AI robogym, machines train to be more like humans (28 Oct 2026; Times report dated 27 Oct 2026)",
-    "url": "https://indianexpress.com/article/technology/tech-news-technology/in-the-ai-robogym-machines-train-to-be-more-like-humans-10939919/"
+    "url": "https://indianexpress.com/article/technology/tech-news-technology/in-the-ai-robogym-machines-train-to-be-more-like-humans-10939919/",
+    "accessed": "2026-10-29"
    },
    {
     "title": "DNYUZ, carrying the New York Times report: In the A.I. robogym, machines train to be more like humans (27 Oct 2026)",
-    "url": "https://dnyuz.com/2026/10/27/in-the-a-i-robogym-machines-train-to-be-more-like-humans/"
+    "url": "https://dnyuz.com/2026/10/27/in-the-a-i-robogym-machines-train-to-be-more-like-humans/",
+    "date": "27 Oct 2026"
    },
    {
     "title": "The New York Times: In the A.I. robogym, machines train to be more like humans (27 Oct 2026)",
-    "url": "https://www.nytimes.com/2026/10/27/business/neura-robotics-germany-china-ai.html"
+    "url": "https://www.nytimes.com/2026/10/27/business/neura-robotics-germany-china-ai.html",
+    "date": "27 Oct 2026"
    }
   ],
   "inline_images": [
@@ -2678,7 +2873,8 @@
    "ai": true,
    "alt": "Several identical generic humanoid robots stacking boxes at separate tables in a large training hall (AI-generated image)",
    "note": "Generic illustration; not a photo of NEURA's robots or gyms. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "published-humanoid-runtimes-and-recharge-times",
@@ -2703,15 +2899,20 @@
   "sources": [
    {
     "title": "Agility Robotics: Agility Robotics selects Nyobolt as its ultra-fast charging battery technology provider for Digit 5 (15 Oct 2026) (accessed 20 Nov 2026)",
-    "url": "https://www.agilityrobotics.com/content/agility-robotics-selects-nyobolt-as-its-ultra-fast-charging-battery-technology-partner-for-digit-5"
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-selects-nyobolt-as-its-ultra-fast-charging-battery-technology-partner-for-digit-5",
+    "date": "15 Oct 2026",
+    "primary": true
    },
    {
     "title": "1X: NEO order page, battery and price specifications (accessed 20 Nov 2026)",
-    "url": "https://www.1x.tech/order"
+    "url": "https://www.1x.tech/order",
+    "accessed": "2026-11-20"
    },
    {
     "title": "Unitree Robotics: H2 specifications, including battery life (accessed 20 Nov 2026)",
-    "url": "https://www.unitree.com/H2/"
+    "url": "https://www.unitree.com/H2/",
+    "primary": true,
+    "accessed": "2026-11-20"
    }
   ],
   "inline_images": [
@@ -2742,7 +2943,8 @@
    "ai": true,
    "alt": "A generic grey humanoid robot standing beside a plain wall-mounted charging box in a warehouse aisle (AI-generated image)",
    "note": "Generic illustration; not a photo of Digit, NEO, the H2 or any company charger. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "neura-4ne1-gen-4-tum-robogym-munich",
@@ -2764,15 +2966,18 @@
   "sources": [
    {
     "title": "NEURA Robotics: TUM RoboGym opens in Munich as NEURA launches 4NE1 Gen 4 (22 Oct 2026)",
-    "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/"
+    "url": "https://neura-robotics.com/tum-robogym-munich-4ne1-gen4-launch/",
+    "date": "22 Oct 2026"
    },
    {
     "title": "Technical University of Munich: Making robots smarter (22 Oct 2026)",
-    "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/making-robots-smarter"
+    "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/making-robots-smarter",
+    "date": "22 Oct 2026"
    },
    {
     "title": "Interesting Engineering: NEURA's lighter humanoid unveiled (23 Oct 2026)",
-    "url": "https://interestingengineering.com/ai-robotics/neuras-lighter-humanoid-unveiled"
+    "url": "https://interestingengineering.com/ai-robotics/neuras-lighter-humanoid-unveiled",
+    "date": "23 Oct 2026"
    }
   ],
   "inline_images": [
@@ -2799,7 +3004,8 @@
    "alt": "A slim grey-and-white humanoid robot standing in an open work cell in a bright university robotics training hall (AI-generated image)",
    "note": "Generic illustration; not a photo of the actual event, product or company robot."
   },
-  "seo_title": "NEURA unveils lighter 4NE1 Gen 4 humanoid; TUM RoboGym opens"
+  "seo_title": "NEURA unveils lighter 4NE1 Gen 4 humanoid; TUM RoboGym opens",
+  "evidence_status": "announced"
  },
  {
   "slug": "generative-bionics-amd-physical-ai-data-factory-italy",
@@ -2821,11 +3027,13 @@
   "sources": [
    {
     "title": "PR Newswire (Generative Bionics): Generative Bionics to build Europe's largest Physical AI Data Factory with AMD AI infrastructure (21 Oct 2026)",
-    "url": "https://www.prnewswire.com/news-releases/generative-bionics-to-build-europes-largest-physical-ai-data-factory-and-advance-european-humanoid-sovereignty-with-amd-ai-infrastructure-302914884.html"
+    "url": "https://www.prnewswire.com/news-releases/generative-bionics-to-build-europes-largest-physical-ai-data-factory-and-advance-european-humanoid-sovereignty-with-amd-ai-infrastructure-302914884.html",
+    "date": "21 Oct 2026"
    },
    {
     "title": "Robotics & Automation News: Generative Bionics to build European physical AI data factory for humanoid robots (23 Oct 2026)",
-    "url": "https://roboticsandautomationnews.com/2026/10/23/generative-bionics-to-build-european-physical-ai-data-factory-for-humanoid-robots/106245/"
+    "url": "https://roboticsandautomationnews.com/2026/10/23/generative-bionics-to-build-european-physical-ai-data-factory-for-humanoid-robots/106245/",
+    "date": "23 Oct 2026"
    }
   ],
   "inline_images": [
@@ -2852,7 +3060,8 @@
    "alt": "Rows of identical white humanoid robots practising tasks at assembly stations while overhead cameras record them (AI-generated image)",
    "note": "Generic illustration; not a photo of the actual event, product or company robot."
   },
-  "seo_title": "Generative Bionics and AMD plan humanoid data factory in Italy"
+  "seo_title": "Generative Bionics and AMD plan humanoid data factory in Italy",
+  "evidence_status": "announced"
  },
  {
   "slug": "aimoga-mobo-family-companion-humanoid-preorders",
@@ -2874,7 +3083,8 @@
   "sources": [
    {
     "title": "GlobeNewswire (AiMOGA Robotics): Mobo makes global debut and opens pre-orders as AiMOGA unveils its new path to industrialization (22 Oct 2026)",
-    "url": "https://www.globenewswire.com/news-release/2026/10/23/3387030/0/en/mobo-makes-global-debut-and-opens-pre-orders-as-aimoga-unveils-its-new-path-to-industrialization.html"
+    "url": "https://www.globenewswire.com/news-release/2026/10/23/3387030/0/en/mobo-makes-global-debut-and-opens-pre-orders-as-aimoga-unveils-its-new-path-to-industrialization.html",
+    "date": "22 Oct 2026"
    }
   ],
   "inline_images": [
@@ -2893,7 +3103,8 @@
    "alt": "A small white companion robot standing on a rug in a sunny, empty family living room (AI-generated image)",
    "note": "Generic illustration; not a photo of the actual event, product or company robot."
   },
-  "seo_title": "AiMOGA opens pre-orders for Mobo family companion humanoid"
+  "seo_title": "AiMOGA opens pre-orders for Mobo family companion humanoid",
+  "evidence_status": "announced"
  },
  {
   "slug": "chinese-humanoid-makers-seek-trials-in-south-korea",
@@ -2915,11 +3126,13 @@
   "sources": [
    {
     "title": "The Korea Times: China's humanoids go job hunting amid Korea's bets on physical AI (23 Oct 2026)",
-    "url": "https://www.koreatimes.co.kr/business/tech-science/20261023/chinas-humanoids-go-job-hunting-amid-koreas-bets-on-physical-ai"
+    "url": "https://www.koreatimes.co.kr/business/tech-science/20261023/chinas-humanoids-go-job-hunting-amid-koreas-bets-on-physical-ai",
+    "date": "23 Oct 2026"
    },
    {
     "title": "South China Morning Post: China's humanoid robots hunt for work in South Korea as Seoul bets on physical AI (23 Oct 2026)",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3371888/chinas-humanoid-robots-hunt-work-south-korea-seoul-bets-physical-ai"
+    "url": "https://www.scmp.com/tech/tech-trends/article/3371888/chinas-humanoid-robots-hunt-work-south-korea-seoul-bets-physical-ai",
+    "date": "23 Oct 2026"
    }
   ],
   "inline_images": [
@@ -2946,7 +3159,8 @@
    "alt": "A grey humanoid robot handling metal engine parts on a conveyor in a modern factory (AI-generated image)",
    "note": "Generic illustration; not a photo of the actual event, product or company robot."
   },
-  "seo_title": "Chinese humanoid makers seek trials in South Korea"
+  "seo_title": "Chinese humanoid makers seek trials in South Korea",
+  "evidence_status": "reported"
  },
  {
   "slug": "why-ucla-phonebot-smartphone-humanoid-is-trending",
@@ -2971,15 +3185,19 @@
   "sources": [
    {
     "title": "arXiv: PhoneBot: A Low-Cost Open Humanoid Robot Platform Reusing Smartphones (Oct 2026)",
-    "url": "https://arxiv.org/abs/2610.08737"
+    "url": "https://arxiv.org/abs/2610.08737",
+    "primary": true,
+    "accessed": "2026-10-24"
    },
    {
     "title": "New Atlas: UCLA scientists turn an Android phone into a walking robot companion (12 Oct 2026)",
-    "url": "https://newatlas.com/robotics/ucla-scientists-android-phone-walking-robot-companion/"
+    "url": "https://newatlas.com/robotics/ucla-scientists-android-phone-walking-robot-companion/",
+    "date": "12 Oct 2026"
    },
    {
     "title": "X trending story: UCLA's PhoneBot Turns Smartphones into Walking Robots (23 Oct 2026)",
-    "url": "https://x.com/i/trending/2113761953625891247"
+    "url": "https://x.com/i/trending/2113761953625891247",
+    "date": "23 Oct 2026"
    }
   ],
   "inline_images": [
@@ -3006,7 +3224,8 @@
    "alt": "A small two-legged robot made of black servo motors with a smartphone mounted as its torso, on a lab bench (AI-generated image)",
    "note": "Generic illustration; not a photo of the actual event, product or company robot."
   },
-  "seo_title": "Why UCLA's PhoneBot smartphone humanoid is trending"
+  "seo_title": "Why UCLA's PhoneBot smartphone humanoid is trending",
+  "evidence_status": "confirmed"
  },
  {
   "slug": "unitree-rehearsal-self-evolving-robot-ai",
@@ -3025,11 +3244,13 @@
   "sources": [
    {
     "title": "South China Morning Post: Unitree developing AI system to let humanoid robots improve themselves (22 Oct 2026)",
-    "url": "https://www.scmp.com/tech/tech-trends/article/3371818/unitree-developing-ai-system-let-humanoid-robots-improve-themselves"
+    "url": "https://www.scmp.com/tech/tech-trends/article/3371818/unitree-developing-ai-system-let-humanoid-robots-improve-themselves",
+    "date": "22 Oct 2026"
    },
    {
     "title": "PANews: Unitree's Wang Xingxing on aligning AI model inputs and outputs with real robots (22 Oct 2026)",
-    "url": "https://www.panews.io/articles/01a161a4-2b5b-72de-9bdb-f9981a31bd4b"
+    "url": "https://www.panews.io/articles/01a161a4-2b5b-72de-9bdb-f9981a31bd4b",
+    "date": "22 Oct 2026"
    }
   ],
   "image": {
@@ -3061,7 +3282,8 @@
     "note": "Generic scene; not a photo of the actual event, product or company robot."
    }
   ],
-  "seo_title": "Unitree is building Rehearsal, a self-improving robot AI loop"
+  "seo_title": "Unitree is building Rehearsal, a self-improving robot AI loop",
+  "evidence_status": "reported"
  },
  {
   "slug": "why-unitree-h2-x-guardian-video-is-trending",
@@ -3086,15 +3308,18 @@
   "sources": [
    {
     "title": "TechRadar: Unitree reveals its H2-X bodyguard robot (21 Oct 2026)",
-    "url": "https://www.techradar.com/ai-platforms-assistants/unitree-reveals-its-h2-x-bodyguard-robot-a-kung-fu-humanoid-with-an-8-hour-battery-life-and-some-serious-martial-arts-skills"
+    "url": "https://www.techradar.com/ai-platforms-assistants/unitree-reveals-its-h2-x-bodyguard-robot-a-kung-fu-humanoid-with-an-8-hour-battery-life-and-some-serious-martial-arts-skills",
+    "date": "21 Oct 2026"
    },
    {
     "title": "Interesting Engineering: Unitree unveils humanoid robot designed to act as real-life guardian (22 Oct 2026)",
-    "url": "https://interestingengineering.com/ai-robotics/unitree-showcases-h2-x-humanoid-robot"
+    "url": "https://interestingengineering.com/ai-robotics/unitree-showcases-h2-x-humanoid-robot",
+    "date": "22 Oct 2026"
    },
    {
     "title": "CNBC-TV18: Part Kung Fu legend, part bodyguard: Meet Unitree's new humanoid robot (22 Oct 2026)",
-    "url": "https://www.cnbctv18.com/technology/part-kung-fu-legend-part-bodyguard-meet-unitrees-new-humanoid-robot-watch-20017054.htm"
+    "url": "https://www.cnbctv18.com/technology/part-kung-fu-legend-part-bodyguard-meet-unitrees-new-humanoid-robot-watch-20017054.htm",
+    "date": "22 Oct 2026"
    }
   ],
   "image": {
@@ -3125,7 +3350,8 @@
     "brief": "Photoreal scene of a generic humanoid robot standing still inside yellow floor safety markings in a test hall, safety cones and tape, no people, no text or logos.",
     "note": "Generic scene; not a photo of the actual event, product or company robot."
    }
-  ]
+  ],
+  "evidence_status": "reported"
  },
  {
   "slug": "why-figure-03-treadmill-test-is-trending",
@@ -3150,11 +3376,13 @@
   "sources": [
    {
     "title": "Interesting Engineering: Humanoid robot walks 1.2 million steps in a 9-day treadmill stress test (19 Oct 2026)",
-    "url": "https://interestingengineering.com/ai-robotics/figure-03-humanoid-robot-treadmill-test"
+    "url": "https://interestingengineering.com/ai-robotics/figure-03-humanoid-robot-treadmill-test",
+    "date": "19 Oct 2026"
    },
    {
     "title": "TechRepublic: Figure AI's Humanoid Robot Walks 348 Miles in Just 9 Days (22 Oct 2026)",
-    "url": "https://www.techrepublic.com/article/news-figure-03-humanoid-robot-348-mile-endurance-test/"
+    "url": "https://www.techrepublic.com/article/news-figure-03-humanoid-robot-348-mile-endurance-test/",
+    "date": "22 Oct 2026"
    }
   ],
   "image": {
@@ -3186,7 +3414,8 @@
     "note": "Generic scene; not a photo of the actual event, product or company robot."
    }
   ],
-  "seo_title": "Why Figure 03's nine-day treadmill test is trending"
+  "seo_title": "Why Figure 03's nine-day treadmill test is trending",
+  "evidence_status": "reported"
  },
  {
   "slug": "tesla-optimus-deliveries-late-2027",
@@ -3203,7 +3432,8 @@
   "sources": [
    {
     "title": "Electrek: Tesla pushes Optimus deliveries to late 2027",
-    "url": "https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/"
+    "url": "https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/",
+    "accessed": "2026-10-23"
    }
   ],
   "image": {
@@ -3229,7 +3459,8 @@
   ],
   "disclaimer": "The dates, volumes and plans above are statements by Tesla management on an earnings call and are targets, not guarantees. We have not independently verified them. This article is a report of announcements and is not investment advice.",
   "updated": "2026-10-23",
-  "seo_title": "Tesla targets late 2027 for external Optimus deliveries"
+  "seo_title": "Tesla targets late 2027 for external Optimus deliveries",
+  "evidence_status": "reported"
  },
  {
   "slug": "fotex-unitree-hive-grocery-restocking-pilot",
@@ -3246,7 +3477,8 @@
   "sources": [
    {
     "title": "ESM Magazine: Føtex pilots humanoid robots",
-    "url": "https://www.esmmagazine.com/technology/salling-groups-fotex-pilots-humanoid-robots-via-multi-year-hive-partnership-324091"
+    "url": "https://www.esmmagazine.com/technology/salling-groups-fotex-pilots-humanoid-robots-via-multi-year-hive-partnership-324091",
+    "accessed": "2026-10-23"
    }
   ],
   "image": {
@@ -3272,7 +3504,8 @@
   ],
   "disclaimer": "Plans and timelines are those reported by ESM Magazine from the companies' statements and may change. The image is an AI-generated illustration, not a photo of the Føtex trial.",
   "updated": "2026-10-23",
-  "seo_title": "Føtex pilots Unitree humanoids for overnight restocking"
+  "seo_title": "Føtex pilots Unitree humanoids for overnight restocking",
+  "evidence_status": "reported"
  },
  {
   "slug": "supermimic-berkeley-humanoid-control-one-gpu",
@@ -3294,11 +3527,13 @@
   "sources": [
    {
     "title": "SuperMimic project page (UC Berkeley)",
-    "url": "https://supermimic.github.io/"
+    "url": "https://supermimic.github.io/",
+    "accessed": "2026-10-23"
    },
    {
     "title": "arXiv Science: SuperMimic, abstract",
-    "url": "https://arxiv.science/abs/2610.28480"
+    "url": "https://arxiv.science/abs/2610.28480",
+    "accessed": "2026-10-23"
    }
   ],
   "image": {
@@ -3330,7 +3565,8 @@
     "note": "Generic scene; not a photo of the actual event, product or company robot."
    }
   ],
-  "seo_title": "SuperMimic trains humanoid control in 3 hours, authors say"
+  "seo_title": "SuperMimic trains humanoid control in 3 hours, authors say",
+  "evidence_status": "reported"
  },
  {
   "slug": "nvidia-isaac-agile-one-sn-reference-humanoid",
@@ -3346,7 +3582,9 @@
   "sources": [
    {
     "title": "NVIDIA Newsroom: NVIDIA advances Isaac platform",
-    "url": "https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data"
+    "url": "https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data",
+    "primary": true,
+    "accessed": "2026-10-23"
    }
   ],
   "image": {
@@ -3372,7 +3610,8 @@
   ],
   "disclaimer": "This article summarises a company press release. Performance, safety-integration and availability statements are NVIDIA's and Agile Robots' own forward-looking claims and have not been independently verified. NVIDIA is a listed company; this is not investment advice.",
   "updated": "2026-10-23",
-  "seo_title": "NVIDIA expands Isaac; Agile Robots unveils Agile ONE SN"
+  "seo_title": "NVIDIA expands Isaac; Agile Robots unveils Agile ONE SN",
+  "evidence_status": "announced"
  },
  {
   "slug": "schaeffler-taicang-humanoids-build-humanoid-actuators",
@@ -3391,11 +3630,13 @@
   "sources": [
    {
     "title": "Schaeffler: Humanoids making humanoids, lighthouse factory in Taicang (press release, 20 Oct 2026)",
-    "url": "https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88222851"
+    "url": "https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88222851",
+    "accessed": "2026-10-23"
    },
    {
     "title": "Gasgoo: Schaeffler opens Taicang factory integrating humanoid robot production and training",
-    "url": "https://autonews.gasgoo.com/articles/news/schaeffler-opens-taicang-factory-integrating-humanoid-robot-production-and-training-2112476547277017089"
+    "url": "https://autonews.gasgoo.com/articles/news/schaeffler-opens-taicang-factory-integrating-humanoid-robot-production-and-training-2112476547277017089",
+    "accessed": "2026-10-23"
    }
   ],
   "image": {
@@ -3427,7 +3668,8 @@
     "note": "Generic scene; not a photo of the actual event, product or company robot."
    }
   ],
-  "seo_title": "Schaeffler Taicang plant uses humanoids to build humanoid parts"
+  "seo_title": "Schaeffler Taicang plant uses humanoids to build humanoid parts",
+  "evidence_status": "announced"
  },
  {
   "slug": "eka-robotics-150m-series-a-vision-force-action",
@@ -3450,11 +3692,13 @@
   "sources": [
    {
     "title": "Eka Robotics: Eka Robotics Raises $150M (company announcement, 20 Oct 2026)",
-    "url": "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world"
+    "url": "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world",
+    "accessed": "2026-10-23"
    },
    {
     "title": "SiliconANGLE: Eka Robotics nets $150M at a $1.45B valuation for robot hands that sense force",
-    "url": "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/"
+    "url": "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/",
+    "accessed": "2026-10-23"
    }
   ],
   "image": {
@@ -3486,7 +3730,8 @@
     "note": "Generic scene; not a photo of the actual event, product or company robot."
    }
   ],
-  "seo_title": "Eka Robotics announces $150M Series A for robot manipulation"
+  "seo_title": "Eka Robotics announces $150M Series A for robot manipulation",
+  "evidence_status": "reported"
  },
  {
   "slug": "china-100000-humanoids-2026-first-national-standards",
@@ -3505,15 +3750,18 @@
   "sources": [
    {
     "title": "China SCIO: China expects humanoid robot production to exceed 100,000 units this year (20 Oct 2026)",
-    "url": "http://english.scio.gov.cn/pressroom/2026-10/20/content_118741583.html"
+    "url": "http://english.scio.gov.cn/pressroom/2026-10/20/content_118741583.html",
+    "date": "20 Oct 2026"
    },
    {
     "title": "CCTV via China Economic Net: First batch of national standards for humanoid robots released (16 Oct 2026, in Chinese)",
-    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202610/t20261016_3259901.shtml"
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202610/t20261016_3259901.shtml",
+    "accessed": "2026-10-23"
    },
    {
     "title": "MEKAWIRE: China issues first six humanoid robot standards (19 Oct 2026)",
-    "url": "https://mekawire.com/news/china-first-humanoid-robot-national-standards-gb-t-48317-unitree-ubtech-xiaomi-drafted-all-six-20261019"
+    "url": "https://mekawire.com/news/china-first-humanoid-robot-national-standards-gb-t-48317-unitree-ubtech-xiaomi-drafted-all-six-20261019",
+    "date": "19 Oct 2026"
    }
   ],
   "image": {
@@ -3545,7 +3793,8 @@
     "note": "Generic scene; not a photo of the actual event, product or company robot."
    }
   ],
-  "seo_title": "China expects over 100,000 humanoids built in 2026"
+  "seo_title": "China expects over 100,000 humanoids built in 2026",
+  "evidence_status": "announced"
  },
  {
   "slug": "korea-safety-rules-robros-humanoids-factories",
@@ -3562,7 +3811,8 @@
   "sources": [
    {
     "title": "Seoul Economic Daily: Korea clears safety rules for humanoid robots",
-    "url": "https://en.sedaily.com/finance/2026/10/14/korea-clears-safety-rules-to-put-20-humanoid-robots-on"
+    "url": "https://en.sedaily.com/finance/2026/10/14/korea-clears-safety-rules-to-put-20-humanoid-robots-on",
+    "accessed": "2026-10-23"
    }
   ],
   "image": {
@@ -3588,7 +3838,8 @@
   ],
   "disclaimer": "This is a demonstration exemption for one project, as reported by Seoul Economic Daily, not a general change to Korean safety law. Details come from that single report.",
   "updated": "2026-10-23",
-  "seo_title": "South Korea grants Robros humanoid factory pilot an exemption"
+  "seo_title": "South Korea grants Robros humanoid factory pilot an exemption",
+  "evidence_status": "reported"
  },
  {
   "slug": "minerva-humanoids-10m-pre-seed-general-catalyst",
@@ -3604,7 +3855,8 @@
   "sources": [
    {
     "title": "Minerva Humanoids press release",
-    "url": "https://www.minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst"
+    "url": "https://www.minervahumanoids.com/press/minerva-humanoids-raises-10m-pre-seed-led-by-general-catalyst",
+    "accessed": "2026-10-23"
    }
   ],
   "image": {
@@ -3630,7 +3882,8 @@
   ],
   "disclaimer": "All details come from the company's own press release and have not been independently verified; the funding amount is described by the company as approximate. This article reports an announcement and is not investment advice.",
   "updated": "2026-10-23",
-  "seo_title": "Minerva Humanoids says it raised about $10M pre-seed"
+  "seo_title": "Minerva Humanoids says it raised about $10M pre-seed",
+  "evidence_status": "announced"
  },
  {
   "slug": "agility-digit-5-nvidia-igx-thor-pittsburgh-hub",
@@ -3652,15 +3905,20 @@
   "sources": [
    {
     "title": "Agility Robotics: Agility Robotics Expands NVIDIA Collaboration as It Prepares Digit 5 for Commercial Scale (22 Oct 2026)",
-    "url": "https://www.agilityrobotics.com/content/agility-robotics-expands-nvidia-collaboration-as-it-prepares-digit-5-for-commercial-scale"
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-expands-nvidia-collaboration-as-it-prepares-digit-5-for-commercial-scale",
+    "date": "22 Oct 2026",
+    "primary": true
    },
    {
     "title": "Agility Robotics: Agility Robotics Expands Pittsburgh Presence to Support Growing Customer Deployments (21 Oct 2026)",
-    "url": "https://www.agilityrobotics.com/content/agility-robotics-expands-pittsburgh-presence-to-support-growing-customer-deployments"
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-expands-pittsburgh-presence-to-support-growing-customer-deployments",
+    "date": "21 Oct 2026",
+    "primary": true
    },
    {
     "title": "The Next Web: Agility's Digit 5 humanoid robot will run on Nvidia as it heads for Nasdaq (Oct 2026)",
-    "url": "https://thenextweb.com/news/agility-robotics-digit-5-nvidia-igx-thor"
+    "url": "https://thenextweb.com/news/agility-robotics-digit-5-nvidia-igx-thor",
+    "accessed": "2026-10-25"
    }
   ],
   "image": {
@@ -3669,7 +3927,8 @@
    "alt": "A grey bipedal humanoid robot carrying a plastic tote through a bright warehouse aisle (AI-generated image)",
    "note": "Generic illustration; not a photo of Agility's Digit robot or facilities."
   },
-  "seo_title": "Agility moves Digit 5 to NVIDIA IGX Thor, expands in Pittsburgh"
+  "seo_title": "Agility moves Digit 5 to NVIDIA IGX Thor, expands in Pittsburgh",
+  "evidence_status": "announced"
  },
  {
   "slug": "agco-agility-digit-pilot-hesston-kansas",
@@ -3691,7 +3950,8 @@
   "sources": [
    {
     "title": "AGCO: AGCO and Agility Robotics Advance Smart Manufacturing with Humanoid Robot Pilot in Hesston, Kansas, Facility (20 Oct 2026)",
-    "url": "https://news.agcocorp.com/2026-10-20-AGCO-and-Agility-Robotics-Advance-Smart-Manufacturing-with-Humanoid-Robot-Pilot-in-Hesston,-Kansas,-Facility"
+    "url": "https://news.agcocorp.com/2026-10-20-AGCO-and-Agility-Robotics-Advance-Smart-Manufacturing-with-Humanoid-Robot-Pilot-in-Hesston,-Kansas,-Facility",
+    "date": "20 Oct 2026"
    }
   ],
   "image": {
@@ -3700,7 +3960,8 @@
    "alt": "A humanoid robot stacking metal machine parts beside a large green tractor on a factory floor (AI-generated image)",
    "note": "Generic illustration; not a photo of AGCO's facility or Agility's Digit robot."
   },
-  "seo_title": "AGCO plans Agility Digit humanoid pilot in Kansas from 2027"
+  "seo_title": "AGCO plans Agility Digit humanoid pilot in Kansas from 2027",
+  "evidence_status": "reported"
  },
  {
   "slug": "figure-04-design-lock-index-data-helix-3",
@@ -3722,11 +3983,13 @@
   "sources": [
    {
     "title": "Humanoids Daily: Figure 04 Reaches Design Lock as Adcock Details a Multibillion-Dollar AI Push (23 Oct 2026)",
-    "url": "https://www.humanoidsdaily.com/news/figure-all-hands-figure-04-index-data-helix-3"
+    "url": "https://www.humanoidsdaily.com/news/figure-all-hands-figure-04-index-data-helix-3",
+    "date": "23 Oct 2026"
    },
    {
     "title": "TechRadar: Unitree says its 'self-evolving robots' are the next big leap for humanoids (24 Oct 2026)",
-    "url": "https://www.techradar.com/ai-platforms-assistants/unitree-says-its-self-evolving-robots-are-the-next-big-leap-for-humanoids-as-tesla-optimus-production-ramps-up-to-hit-20-000-robots-a-week"
+    "url": "https://www.techradar.com/ai-platforms-assistants/unitree-says-its-self-evolving-robots-are-the-next-big-leap-for-humanoids-as-tesla-optimus-production-ramps-up-to-hit-20-000-robots-a-week",
+    "date": "24 Oct 2026"
    }
   ],
   "image": {
@@ -3735,7 +3998,8 @@
    "alt": "A partly assembled white humanoid robot on a test stand in a clean engineering lab with battery packs on a bench (AI-generated image)",
    "note": "Generic illustration; not a photo of Figure 04 or Figure's facilities."
   },
-  "seo_title": "Figure 04 in design lock, Helix 3.0 teased at all-hands"
+  "seo_title": "Figure 04 in design lock, Helix 3.0 teased at all-hands",
+  "evidence_status": "announced"
  },
  {
   "slug": "alibaba-amap-lambda0-humanoid-model-human-video",
@@ -3756,15 +4020,19 @@
   "sources": [
    {
     "title": "arXiv 2610.18950: λ0: Scaling Open-World Egocentric Human Data for Humanoid Loco-Manipulation (Lambda-humanoid Team, Alibaba)",
-    "url": "https://arxiv.org/abs/2610.18950"
+    "url": "https://arxiv.org/abs/2610.18950",
+    "primary": true,
+    "accessed": "2026-10-25"
    },
    {
     "title": "GitHub: LambdaHumanoid/openlambda",
-    "url": "https://github.com/LambdaHumanoid/openlambda"
+    "url": "https://github.com/LambdaHumanoid/openlambda",
+    "accessed": "2026-10-25"
    },
    {
     "title": "TSN: Alibaba's Amap Releases λ0 Humanoid Model Trained on Human Video (24 Oct 2026)",
-    "url": "https://tsnmedia.org/amap-alibaba-lambda0-humanoid/"
+    "url": "https://tsnmedia.org/amap-alibaba-lambda0-humanoid/",
+    "date": "24 Oct 2026"
    }
   ],
   "image": {
@@ -3773,7 +4041,8 @@
    "alt": "A small grey humanoid robot placing a plastic bottle into a pedal bin in a bright research lab (AI-generated image)",
    "note": "Generic illustration; not a photo of the research team's robot or lab."
   },
-  "seo_title": "Alibaba Amap's λ0 humanoid model learns from human video"
+  "seo_title": "Alibaba Amap's λ0 humanoid model learns from human video",
+  "evidence_status": "confirmed"
  },
  {
   "slug": "xpeng-iron-vla-2-gesture-demo",
@@ -3794,11 +4063,13 @@
   "sources": [
    {
     "title": "Humanoids Daily: XPENG Shows IRON Switching Between Handshakes, Fist Bumps and High-Fives (23 Oct 2026)",
-    "url": "https://www.humanoidsdaily.com/news/xpeng-iron-vla-2-gesture-interaction-demo"
+    "url": "https://www.humanoidsdaily.com/news/xpeng-iron-vla-2-gesture-interaction-demo",
+    "date": "23 Oct 2026"
    },
    {
     "title": "Humanoid Guide: XPENG IRON demonstrates adaptive gestures in humanoid test (24 Oct 2026)",
-    "url": "https://humanoid.guide/xpeng-iron-demonstrates-adaptive-gestures-in-humanoid-test/"
+    "url": "https://humanoid.guide/xpeng-iron-demonstrates-adaptive-gestures-in-humanoid-test/",
+    "date": "24 Oct 2026"
    }
   ],
   "image": {
@@ -3807,7 +4078,8 @@
    "alt": "A sleek humanoid robot raising an open hand for a high five in a bright, empty robotics lab (AI-generated image)",
    "note": "Generic illustration; not a photo of XPENG's IRON robot. No people shown."
   },
-  "seo_title": "XPENG IRON humanoid shows handshakes, fist bumps, high fives"
+  "seo_title": "XPENG IRON humanoid shows handshakes, fist bumps, high fives",
+  "evidence_status": "announced"
  },
  {
   "slug": "eth-zurich-acp-humanoid-climbing-contact-planning",
@@ -3829,7 +4101,8 @@
   "sources": [
    {
     "title": "Humanoids Daily: ETH Zürich Teaches a Humanoid to Climb, Vault and Recover by Planning Body Contacts (25 Oct 2026)",
-    "url": "https://www.humanoidsdaily.com/news/eth-zurich-acp-humanoid-contact-planning"
+    "url": "https://www.humanoidsdaily.com/news/eth-zurich-acp-humanoid-contact-planning",
+    "date": "25 Oct 2026"
    }
   ],
   "image": {
@@ -3837,7 +4110,8 @@
    "ai": true,
    "alt": "A compact grey humanoid robot climbing a short metal ladder onto a concrete platform in an empty research lab (AI-generated image)",
    "note": "Generic illustration; not a photo of the ETH Zürich robot or lab. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "agibot-110-a3-humanoids-guinness-dance-record",
@@ -3858,15 +4132,18 @@
   "sources": [
    {
     "title": "Global Times: 110 humanoid robots set Guinness world record for synchronized dancing in China (25 Oct 2026)",
-    "url": "https://www.globaltimes.cn/page/202610/1372888.shtml"
+    "url": "https://www.globaltimes.cn/page/202610/1372888.shtml",
+    "date": "25 Oct 2026"
    },
    {
     "title": "Dazhong Daily via Tencent News: 110台国产人形机器人齐舞，创下吉尼斯世界纪录 (24 Oct 2026)",
-    "url": "https://news.qq.com/rain/a/20261024A086IF00"
+    "url": "https://news.qq.com/rain/a/20261024A086IF00",
+    "date": "24 Oct 2026"
    },
    {
     "title": "Robrief: AgiBot's 110 A3 humanoids dance 5 minutes 43 seconds for a Guinness record (Oct 2026)",
-    "url": "https://robrief.com/en/articles/agibot-a3-110-humanoids-guinness-dance-record"
+    "url": "https://robrief.com/en/articles/agibot-a3-110-humanoids-guinness-dance-record",
+    "accessed": "2026-10-26"
    }
   ],
   "image": {
@@ -3874,7 +4151,8 @@
    "ai": true,
    "alt": "Rows of identical white humanoid robots standing in formation on a large stage under coloured lights (AI-generated image)",
    "note": "Generic illustration; not a photo of AgiBot's A3 robots or the Jinan event. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "amazon-whole-body-dexterity-humanoid-torso-carrying",
@@ -3896,11 +4174,14 @@
   "sources": [
    {
     "title": "arXiv: Whole-Body Dexterity, Mc Gartoll, Dang, Thangeda et al., arXiv 2610.22184 (Oct 2026)",
-    "url": "https://arxiv.org/abs/2610.22184"
+    "url": "https://arxiv.org/abs/2610.22184",
+    "primary": true,
+    "accessed": "2026-10-26"
    },
    {
     "title": "Latest Robot News: Whole-Body Dexterity: From 4% to 90% by Using the Torso (25 Oct 2026)",
-    "url": "https://latestrobotnews.com/whole-body-dexterity-humanoid-whole-body-manipulation/"
+    "url": "https://latestrobotnews.com/whole-body-dexterity-humanoid-whole-body-manipulation/",
+    "date": "25 Oct 2026"
    }
   ],
   "image": {
@@ -3908,7 +4189,8 @@
    "ai": true,
    "alt": "A slim grey humanoid robot holding a plain cardboard box tucked under one arm beside warehouse shelving (AI-generated image)",
    "note": "Generic illustration; not a photo of the Unitree G1 used in the research. No people shown."
-  }
+  },
+  "evidence_status": "confirmed"
  },
  {
   "slug": "rokae-10000th-humanoid-force-controlled-arm",
@@ -3930,7 +4212,8 @@
   "sources": [
    {
     "title": "ROKAE Robotics via PR Newswire: ROKAE delivers its 10,000th humanoid force-controlled arm (26 Oct 2026)",
-    "url": "https://www.prnewswire.com/news-releases/rokae-delivers-its-10-000th-humanoid-force-controlled-arm-302918216.html"
+    "url": "https://www.prnewswire.com/news-releases/rokae-delivers-its-10-000th-humanoid-force-controlled-arm-302918216.html",
+    "date": "26 Oct 2026"
    }
   ],
   "image": {
@@ -3938,7 +4221,8 @@
    "ai": true,
    "alt": "A wheeled humanoid robot with two slim white robotic arms assembling small metal actuator parts on a clean factory workbench (AI-generated image)",
    "note": "Generic illustration; not a photo of ROKAE's Helios robot or Schaeffler's factory. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "yaskawa-humanoid-launch-within-two-years-tokyo-robotics",
@@ -3960,11 +4244,13 @@
   "sources": [
    {
     "title": "Vuntum: Japanese industrial robot specialist Yaskawa plans to sell a humanoid within one to two years (25 Oct 2026)",
-    "url": "https://vuntum.com/en/news/yaskawa-maker-of-industrial-robots-plans-to-sell-a-humanoid-within-one-to-two-years"
+    "url": "https://vuntum.com/en/news/yaskawa-maker-of-industrial-robots-plans-to-sell-a-humanoid-within-one-to-two-years",
+    "date": "25 Oct 2026"
    },
    {
     "title": "HuRoC: 歩くより「作業力」を。安川電機、東京ロボティクスの知見でヒューマノイドの現場実証と機体設計を加速 (Oct 2026)",
-    "url": "https://media.huroc.org/articles/yaskawa-humanoid-tokyo-robotics-plan/"
+    "url": "https://media.huroc.org/articles/yaskawa-humanoid-tokyo-robotics-plan/",
+    "accessed": "2026-10-26"
    }
   ],
   "image": {
@@ -3972,7 +4258,8 @@
    "ai": true,
    "alt": "A dual-arm humanoid robot torso on a wheeled mobile base working at an assembly bench in a bright modern factory (AI-generated image)",
    "note": "Generic illustration; not a photo of Yaskawa's or Tokyo Robotics' robots. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "realbotix-echo-companion-humanoid-line-2027",
@@ -3995,11 +4282,13 @@
   "sources": [
    {
     "title": "Business Wire: Realbotix Launches Echo Humanoid Robot Line (26 Oct 2026)",
-    "url": "https://www.businesswire.com/news/home/20261026986313/en/Realbotix-Launches-Echo-Humanoid-Robot-Line"
+    "url": "https://www.businesswire.com/news/home/20261026986313/en/Realbotix-Launches-Echo-Humanoid-Robot-Line",
+    "date": "26 Oct 2026"
    },
    {
     "title": "Realbotix: Echo product site",
-    "url": "https://realbotix.com"
+    "url": "https://realbotix.com",
+    "accessed": "2026-10-26"
    }
   ],
   "image": {
@@ -4007,7 +4296,8 @@
    "ai": true,
    "alt": "A white companion robot with a lifelike face seated at a wooden desk in a softly lit living room (AI-generated image)",
    "note": "Generic illustration; not a photo of a Realbotix Echo robot. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "toyota-honda-humanoid-factory-trials-japan",
@@ -4030,19 +4320,23 @@
   "sources": [
    {
     "title": "Automotive News: Why Honda is redesigning cars for humanoid robot workers and how Toyota is already using them (19 Oct 2026)",
-    "url": "https://www.autonews.com/toyota/an-toyota-honda-humanoid-robots-ai-eley-avatar-1019/"
+    "url": "https://www.autonews.com/toyota/an-toyota-honda-humanoid-robots-ai-eley-avatar-1019/",
+    "date": "19 Oct 2026"
    },
    {
     "title": "Seeking Alpha: Toyota and Honda test humanoid robots in Japanese factories (26 Oct 2026)",
-    "url": "https://seekingalpha.com/news/4657066-toyota-and-honda-test-humanoid-robots-in-japanese-factories"
+    "url": "https://seekingalpha.com/news/4657066-toyota-and-honda-test-humanoid-robots-in-japanese-factories",
+    "date": "26 Oct 2026"
    },
    {
     "title": "The Robot Daily: Toyota and Honda put humanoid robots to work on the line (19 Oct 2026)",
-    "url": "https://therobotdaily.com/toyota-honda-humanoids-japan-mobility-show"
+    "url": "https://therobotdaily.com/toyota-honda-humanoids-japan-mobility-show",
+    "date": "19 Oct 2026"
    },
    {
     "title": "TokenPost: Toyota, Honda Bring Humanoid Robots Into Japanese Factory Trials (26 Oct 2026)",
-    "url": "https://www.tokenpost.com/news/technology/40977"
+    "url": "https://www.tokenpost.com/news/technology/40977",
+    "date": "26 Oct 2026"
    }
   ],
   "image": {
@@ -4050,7 +4344,8 @@
    "ai": true,
    "alt": "A white humanoid robot routing a bundle of wire-harness cables inside an unfinished car body on an assembly line (AI-generated image)",
    "note": "Generic illustration; not a photo of Toyota's or Honda's robots or plants. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "faw-volkswagen-ubtech-humanoid-logistics-trials",
@@ -4073,19 +4368,23 @@
   "sources": [
    {
     "title": "ASSEMBLY: FAW-Volkswagen Expands Testing of Humanoid Robots (26 Oct 2026)",
-    "url": "https://www.assemblymag.com/articles/100527-faw-volkswagen-expands-testing-of-humanoid-robots"
+    "url": "https://www.assemblymag.com/articles/100527-faw-volkswagen-expands-testing-of-humanoid-robots",
+    "date": "26 Oct 2026"
    },
    {
     "title": "Interesting Engineering: UBTECH and Volkswagen team up to test humanoid robots in car factories",
-    "url": "https://interestingengineering.com/ai-robotics/ubtech-volkswagen-test-humanoid-robots"
+    "url": "https://interestingengineering.com/ai-robotics/ubtech-volkswagen-test-humanoid-robots",
+    "accessed": "2026-10-26"
    },
    {
     "title": "TechRepublic: Volkswagen's China Partner Taps UBTECH to Test Humanoid Factory Robots",
-    "url": "https://www.techrepublic.com/article/news-ubtech-faw-volkswagen-humanoid-robots-factory-logistics/"
+    "url": "https://www.techrepublic.com/article/news-ubtech-faw-volkswagen-humanoid-robots-factory-logistics/",
+    "accessed": "2026-10-26"
    },
    {
     "title": "Humanoids Daily: UBTECH and FAW-Volkswagen Expand Humanoid Robot Partnership Into Factory Logistics",
-    "url": "https://www.humanoidsdaily.com/news/ubtech-faw-volkswagen-humanoid-robots-logistics"
+    "url": "https://www.humanoidsdaily.com/news/ubtech-faw-volkswagen-humanoid-robots-logistics",
+    "accessed": "2026-10-26"
    }
   ],
   "image": {
@@ -4093,7 +4392,8 @@
    "ai": true,
    "alt": "A grey bipedal humanoid robot carrying a parts tote past shelving in a car factory logistics area (AI-generated image)",
    "note": "Generic illustration; not a photo of UBTECH's robots or FAW-Volkswagen's plants. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "gxo-agility-digit-two-more-sites-three-manufacturing-customers",
@@ -4116,11 +4416,14 @@
   "sources": [
    {
     "title": "Agility Robotics: Agility Robotics Highlights Commercial Momentum and Growing Enterprise Demand for Digit Humanoid Robot (26 Oct 2026)",
-    "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-commercial-momentum-and-growing-enterprise-demand-for-digit-humanoid-robot"
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-commercial-momentum-and-growing-enterprise-demand-for-digit-humanoid-robot",
+    "date": "26 Oct 2026",
+    "primary": true
    },
    {
     "title": "Humanoids Daily: GXO Expands Agility Partnership to Two More U.S. Sites, Starting With Digit 4 (26 Oct 2026)",
-    "url": "https://www.humanoidsdaily.com/news/gxo-agility-digit-two-sites-2027-expansion"
+    "url": "https://www.humanoidsdaily.com/news/gxo-agility-digit-two-sites-2027-expansion",
+    "date": "26 Oct 2026"
    }
   ],
   "image": {
@@ -4128,7 +4431,8 @@
    "ai": true,
    "alt": "A bipedal humanoid robot placing a plastic tote onto a conveyor in a large, brightly lit fulfilment warehouse (AI-generated image)",
    "note": "Generic illustration; not a photo of Agility's Digit or a GXO facility. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "casbot-a-plus-plus-round-shoemaking-mining-robots",
@@ -4151,15 +4455,18 @@
   "sources": [
    {
     "title": "China Securities Journal (中证网): 中科慧灵宣布完成数亿元A++轮融资 (26 Oct 2026)",
-    "url": "https://www.cs.com.cn/ssgs/01/2026/10/26/detail_2026102610047252.html"
+    "url": "https://www.cs.com.cn/ssgs/01/2026/10/26/detail_2026102610047252.html",
+    "date": "26 Oct 2026"
    },
    {
     "title": "Science and Technology Daily (科技日报): 中科慧灵完成数亿元A++轮融资，推动具身智能从概念走向产业 (26 Oct 2026)",
-    "url": "https://www.stdaily.com/web/gdxw/2026-10/26/content_602796.html"
+    "url": "https://www.stdaily.com/web/gdxw/2026-10/26/content_602796.html",
+    "date": "26 Oct 2026"
    },
    {
     "title": "AI Market Watch: CASBOT closes an A++ round worth several hundred million yuan to scale its shoemaking and mining robots (26 Oct 2026)",
-    "url": "https://www.ai-market-watch.com/news/secures-a-multi-billion-yuan-a-round-as-it-scales-embodied-ai-robots-hv6eui"
+    "url": "https://www.ai-market-watch.com/news/secures-a-multi-billion-yuan-a-round-as-it-scales-embodied-ai-robots-hv6eui",
+    "date": "26 Oct 2026"
    }
   ],
   "image": {
@@ -4167,7 +4474,8 @@
    "ai": true,
    "alt": "A white robotic arm pressing a rubber shoe sole onto an upper at a tidy footwear factory workstation (AI-generated image)",
    "note": "Generic illustration; not a photo of CASBOT's robots or the Putian factory. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "mosense-rmb100m-angel-plus-robot-electronic-skin",
@@ -4189,11 +4497,13 @@
   "sources": [
    {
     "title": "TechNode: Robot electronic-skin startup MoSense raises around RMB 100 million in angel-plus funding (27 Oct 2026)",
-    "url": "https://technode.com/2026/10/27/robot-electronic-skin-startup-mosense-raises-around-rmb-100-million-in-angel-plus-funding/"
+    "url": "https://technode.com/2026/10/27/robot-electronic-skin-startup-mosense-raises-around-rmb-100-million-in-angel-plus-funding/",
+    "date": "27 Oct 2026"
    },
    {
     "title": "STAR Market Daily (科创板日报): 模感科技完成亿元级天使+轮融资 鼎晖投资、绿洲资本领投 (26 Oct 2026)",
-    "url": "https://api3.cls.cn/share/article/2515702?app=stib&os=android&sv=247"
+    "url": "https://api3.cls.cn/share/article/2515702?app=stib&os=android&sv=247",
+    "date": "26 Oct 2026"
    }
   ],
   "image": {
@@ -4201,7 +4511,8 @@
    "ai": true,
    "alt": "Close-up of a grey robotic hand and forearm covered in a thin, flexible sensor skin with a fine grid pattern, on a lab bench (AI-generated image)",
    "note": "Generic illustration; not a photo of MoSense products. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "noetix-robotics-hong-kong-ipo-filing-report",
@@ -4223,7 +4534,8 @@
   "sources": [
    {
     "title": "TechNode: Affordable humanoid robot maker Noetix reportedly files for Hong Kong IPO (26 Oct 2026)",
-    "url": "https://technode.com/2026/10/26/affordable-humanoid-robot-maker-noetix-reportedly-files-for-hong-kong-ipo/"
+    "url": "https://technode.com/2026/10/26/affordable-humanoid-robot-maker-noetix-reportedly-files-for-hong-kong-ipo/",
+    "date": "26 Oct 2026"
    }
   ],
   "image": {
@@ -4231,7 +4543,8 @@
    "ai": true,
    "alt": "A small, child-height white humanoid robot standing on a classroom table next to a laptop (AI-generated image)",
    "note": "Generic illustration; not a photo of Noetix's Bumi robot. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "unitree-h2-x-loses-leg-side-flip-hangzhou",
@@ -4252,7 +4565,8 @@
   "sources": [
    {
     "title": "TechNode: Unitree's newly launched H2-X Robot loses a leg in public demonstration (26 Oct 2026)",
-    "url": "https://technode.com/2026/10/26/unitrees-newly-launched-h2-x-robot-loses-a-leg-in-public-demonstration/"
+    "url": "https://technode.com/2026/10/26/unitrees-newly-launched-h2-x-robot-loses-a-leg-in-public-demonstration/",
+    "date": "26 Oct 2026"
    }
   ],
   "image": {
@@ -4260,7 +4574,8 @@
    "ai": true,
    "alt": "A tall dark-grey humanoid robot lying on its side on a black exhibition mat with a detached lower leg beside it, empty stage behind (AI-generated image)",
    "note": "Generic illustration; not a photo of Unitree's H2-X or the Hangzhou event. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "google-gemini-robotics-er-2-public-preview-google-cloud",
@@ -4284,7 +4599,8 @@
   "sources": [
    {
     "title": "Google Cloud Blog: Gemini Robotics Embodied Reasoning 2 is now available on Google Cloud (27 Oct 2026)",
-    "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-robotics-embodied-reasoning-2-is-now-available-on-google-cloud"
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-robotics-embodied-reasoning-2-is-now-available-on-google-cloud",
+    "date": "27 Oct 2026"
    }
   ],
   "image": {
@@ -4292,7 +4608,8 @@
    "ai": true,
    "alt": "An industrial robot arm and a generic white humanoid robot working side by side at a lab bench, a monitor glowing behind them (AI-generated image)",
    "note": "Generic illustration; not a photo of Google robots or products. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "samsung-five-finger-humanoid-hands-rx-division",
@@ -4314,7 +4631,8 @@
   "sources": [
    {
     "title": "The Hankyoreh: Samsung bets on humanlike hands in humanoid robot race (27 Oct 2026)",
-    "url": "https://www.hani.co.kr/arti/english_edition/e_business/1284407.html"
+    "url": "https://www.hani.co.kr/arti/english_edition/e_business/1284407.html",
+    "date": "27 Oct 2026"
    }
   ],
   "image": {
@@ -4322,7 +4640,8 @@
    "ai": true,
    "alt": "Close-up of a grey five-fingered robotic hand with tendon cables along its fingers gripping a small metal tool on a workbench (AI-generated image)",
    "note": "Generic illustration; not a photo of Samsung's robots or products. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "machenta-40m-seed-robots-learn-from-one-demonstration",
@@ -4345,15 +4664,18 @@
   "sources": [
    {
     "title": "Imperial College London: Imperial AI spinout Machenta raises $40 million to make robots instant learners (27 Oct 2026)",
-    "url": "https://www.imperial.ac.uk/news/articles/2026/imperial-ai-spinout-machenta-raises-40-million-to-make-robots-instant-learners/"
+    "url": "https://www.imperial.ac.uk/news/articles/2026/imperial-ai-spinout-machenta-raises-40-million-to-make-robots-instant-learners/",
+    "date": "27 Oct 2026"
    },
    {
     "title": "Tech.eu: London robotics startup Machenta raises $40M seed investment (27 Oct 2026)",
-    "url": "https://tech.eu/2026/10/27/london-robotics-startup-machenta-raises-40m-seed-investment/"
+    "url": "https://tech.eu/2026/10/27/london-robotics-startup-machenta-raises-40m-seed-investment/",
+    "date": "27 Oct 2026"
    },
    {
     "title": "Creandum: Backing Machenta (Oct 2026)",
-    "url": "https://creandum.com/stories/backing-machenta/"
+    "url": "https://creandum.com/stories/backing-machenta/",
+    "accessed": "2026-10-28"
    }
   ],
   "image": {
@@ -4361,7 +4683,8 @@
    "ai": true,
    "alt": "A generic white humanoid robot packing small items into a cardboard box on a table in a bright robotics lab (AI-generated image)",
    "note": "Generic illustration; not a photo of Machenta's robots or products. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "why-reward-ai-om-1-humanoid-delivery-demo-is-trending",
@@ -4390,15 +4713,18 @@
   "sources": [
    {
     "title": "Reward AI on X: OM-1 humanoid tasks indoors and outdoors (27 Oct 2026)",
-    "url": "https://x.com/RewardAI_/status/2115134330578272418"
+    "url": "https://x.com/RewardAI_/status/2115134330578272418",
+    "date": "27 Oct 2026"
    },
    {
     "title": "Reward AI: OM-1 (company blog, Sep 2026)",
-    "url": "https://www.rewardai.com/blog/OM-1/"
+    "url": "https://www.rewardai.com/blog/OM-1/",
+    "accessed": "2026-10-28"
    },
    {
     "title": "RoboActu: Reward AI teste son modèle OM-1 sur la livraison et la manipulation dans les escaliers (28 Oct 2026)",
-    "url": "https://www.roboactu.fr/reward-ai-om1-humanoides-livraison-escaliers/"
+    "url": "https://www.roboactu.fr/reward-ai-om1-humanoides-livraison-escaliers/",
+    "date": "28 Oct 2026"
    }
   ],
   "image": {
@@ -4406,7 +4732,8 @@
    "ai": true,
    "alt": "A generic grey bipedal humanoid robot carrying a plain cardboard parcel up the front steps of a suburban house (AI-generated image)",
    "note": "Generic illustration; not a photo of Reward AI's OM-1 robots or products. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "agibot-worken-robot-work-metric-aha3-go-3-g2-max",
@@ -4431,11 +4758,13 @@
   "sources": [
    {
     "title": "AGIBOT Introduces Worken to Measure Productive Robot Work at AGIBOT Innovation Day 2026 (PR Newswire, 29 Oct 2026)",
-    "url": "https://www.prnewswire.com/news-releases/agibot-introduces-worken-to-measure-productive-robot-work-at-agibot-innovation-day-2026-302923486.html"
+    "url": "https://www.prnewswire.com/news-releases/agibot-introduces-worken-to-measure-productive-robot-work-at-agibot-innovation-day-2026-302923486.html",
+    "accessed": "2026-10-30"
    },
    {
     "title": "AGIBOT Innovation Day 2026: Worken, AI models and G2 Max (Humanoids Daily, 29 Oct 2026)",
-    "url": "https://www.humanoidsdaily.com/news/agibot-innovation-day-2026-worken-ai-models-g2-max"
+    "url": "https://www.humanoidsdaily.com/news/agibot-innovation-day-2026-worken-ai-models-g2-max",
+    "accessed": "2026-10-30"
    }
   ],
   "image": {
@@ -4458,7 +4787,8 @@
     "brief": "Illustrates the dexterous hands and tactile gripper described in the AHA3 paragraph.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "why-tau-robotics-humanoid-home-cleaning-subscription-is-trending",
@@ -4487,27 +4817,33 @@
   "sources": [
    {
     "title": "Alexander Koch on X: recurring subscription for humanoid cleaners (29 Oct 2026)",
-    "url": "https://x.com/alexkoch_ai/status/2115871971393331663"
+    "url": "https://x.com/alexkoch_ai/status/2115871971393331663",
+    "date": "29 Oct 2026"
    },
    {
     "title": "Tau Robotics: Humanoid Cleaning Service in San Francisco, FAQ (accessed 30 Oct 2026)",
-    "url": "https://www.tau-robotics.com/"
+    "url": "https://www.tau-robotics.com/",
+    "accessed": "2026-10-30"
    },
    {
     "title": "Tau Robotics: Book a clean (accessed 30 Oct 2026)",
-    "url": "https://www.tau-robotics.com/book"
+    "url": "https://www.tau-robotics.com/book",
+    "accessed": "2026-10-30"
    },
    {
     "title": "Tau Robotics Terms of Service (last updated 24 Oct 2026)",
-    "url": "https://www.tau-robotics.com/service-terms"
+    "url": "https://www.tau-robotics.com/service-terms",
+    "accessed": "2026-10-30"
    },
    {
     "title": "S.F. tech company wants to send a robot to clean your house for $30 an hour (San Francisco Chronicle, 31 Jul 2026)",
-    "url": "https://www.sfchronicle.com/tech/article/sf-robot-house-cleaning-22369331.php"
+    "url": "https://www.sfchronicle.com/tech/article/sf-robot-house-cleaning-22369331.php",
+    "accessed": "2026-10-30"
    },
    {
     "title": "X trending story: San Francisco startup offers robot home cleaning subscriptions (30 Oct 2026)",
-    "url": "https://x.com/i/trending/2116038345788965275"
+    "url": "https://x.com/i/trending/2116038345788965275",
+    "date": "30 Oct 2026"
    }
   ],
   "image": {
@@ -4530,7 +4866,8 @@
     "brief": "Illustrates the chores Tau lists on its website.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "reported"
  },
  {
   "slug": "us-section-232-robotics-imports-national-security-negotiations-no-new-tariffs",
@@ -4555,19 +4892,23 @@
   "sources": [
    {
     "title": "Adjusting Imports of Robotics, Industrial Machinery, and Their Parts and Components into the United States (The White House, proclamation, 28 Oct 2026)",
-    "url": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/"
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/10/adjusting-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
+    "accessed": "2026-10-30"
    },
    {
     "title": "Fact Sheet: President Donald J. Trump Adjusts Imports of Robotics, Industrial Machinery, and Their Parts and Components (The White House, 28 Oct 2026)",
-    "url": "https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-president-donald-j-trump-adjusts-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/"
+    "url": "https://www.whitehouse.gov/fact-sheets/2026/10/fact-sheet-president-donald-j-trump-adjusts-imports-of-robotics-industrial-machinery-and-their-parts-and-components-into-the-united-states/",
+    "accessed": "2026-10-30"
    },
    {
     "title": "US concludes Section 232 investigation into robotics and industrial machinery imports and directs trade negotiations (EY Tax News, 29 Oct 2026)",
-    "url": "https://taxnews.ey.com/news/2026-2306-us-concludes-section-232-investigation-into-robotics-and-industrial-machinery-imports-and-directs-trade-negotiations"
+    "url": "https://taxnews.ey.com/news/2026-2306-us-concludes-section-232-investigation-into-robotics-and-industrial-machinery-imports-and-directs-trade-negotiations",
+    "accessed": "2026-10-30"
    },
    {
     "title": "White House makes Section 232 determination regarding foreign-made robots (The Robot Report, 29 Oct 2026)",
-    "url": "https://www.therobotreport.com/white-house-makes-section-232-determination-regarding-foreign-made-robots/"
+    "url": "https://www.therobotreport.com/white-house-makes-section-232-determination-regarding-foreign-made-robots/",
+    "accessed": "2026-10-30"
    }
   ],
   "image": {
@@ -4590,7 +4931,8 @@
     "brief": "Illustrates the parts and components that future measures could cover.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "audi-agile-robots-mobile-humanoids-parts-sequencing-ingolstadt",
@@ -4614,19 +4956,23 @@
   "sources": [
    {
     "title": "Agile Robots and Audi to transform automotive logistics with mobile humanoids, supported by Dassault Systèmes and NVIDIA (Audi media release, 21 Oct 2026)",
-    "url": "https://www.audi.com/en/press-releases/agile-robots-and-audi-to-transform-automotive-logistics-with-mobile-humanoids-supported-by-dassault-systemes-and-nvidia-18390"
+    "url": "https://www.audi.com/en/press-releases/agile-robots-and-audi-to-transform-automotive-logistics-with-mobile-humanoids-supported-by-dassault-systemes-and-nvidia-18390",
+    "accessed": "2026-10-30"
    },
    {
     "title": "Agile Robots and Audi to transform automotive logistics (Agile Robots news, 21 Oct 2026)",
-    "url": "https://www.agile-robots.com/en/news/detail/agile-robots-and-audi-to-transform-automotive-logistics/"
+    "url": "https://www.agile-robots.com/en/news/detail/agile-robots-and-audi-to-transform-automotive-logistics/",
+    "accessed": "2026-10-30"
    },
    {
     "title": "Audi unveils humanoid proof of concept to automate parts sequencing in Ingolstadt (Automotive Logistics, 28 Oct 2026)",
-    "url": "https://www.automotivelogistics.media/digitalisation/audi-unveils-humanoid-proof-of-concept-to-automate-parts-sequencing-in-ingolstadt/2758053"
+    "url": "https://www.automotivelogistics.media/digitalisation/audi-unveils-humanoid-proof-of-concept-to-automate-parts-sequencing-in-ingolstadt/2758053",
+    "accessed": "2026-10-30"
    },
    {
     "title": "Audi tests humanoids in car factory (Interesting Engineering, 29 Oct 2026)",
-    "url": "https://interestingengineering.com/ai-robotics/audi-tests-humanoids-in-car-factory"
+    "url": "https://interestingengineering.com/ai-robotics/audi-tests-humanoids-in-car-factory",
+    "accessed": "2026-10-30"
    }
   ],
   "image": {
@@ -4649,7 +4995,8 @@
     "brief": "Illustrates the virtual-twin testing described in the release.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "x-era-e0-5-open-source-3d-world-action-model-zerith-h1-humanoid",
@@ -4674,23 +5021,29 @@
   "sources": [
    {
     "title": "E0.5: From Reconstructive to Future-Predictive 3D Foundations for Robotic World-Action Modeling (arXiv 2610.36011, submitted 26 Oct 2026)",
-    "url": "https://arxiv.org/abs/2610.36011"
+    "url": "https://arxiv.org/abs/2610.36011",
+    "primary": true,
+    "accessed": "2026-10-30"
    },
    {
     "title": "E0.5 project page (X-Era.AI)",
-    "url": "https://www.x-era.com/e05/"
+    "url": "https://www.x-era.com/e05/",
+    "accessed": "2026-10-30"
    },
    {
     "title": "X-EraAI/e05 code repository (GitHub)",
-    "url": "https://github.com/X-EraAI/e05"
+    "url": "https://github.com/X-EraAI/e05",
+    "accessed": "2026-10-30"
    },
    {
     "title": "X-EraAI/e05-robotwin model card (Hugging Face)",
-    "url": "https://huggingface.co/X-EraAI/e05-robotwin"
+    "url": "https://huggingface.co/X-EraAI/e05-robotwin",
+    "accessed": "2026-10-30"
    },
    {
     "title": "X-Era AI releases open-source native 4D world action model E0.5 (RoboSignal, 29 Oct 2026)",
-    "url": "https://robosignal.ai/items/x-era-ai-releases-open-source-native-4d-world-action-model-e0-5-k7fa4w7i6qfus9ziwznt4mwqy"
+    "url": "https://robosignal.ai/items/x-era-ai-releases-open-source-native-4d-world-action-model-e0-5-k7fa4w7i6qfus9ziwznt4mwqy",
+    "accessed": "2026-10-30"
    }
   ],
   "image": {
@@ -4713,7 +5066,8 @@
     "brief": "Illustrates the predicted depth and point maps described in the report.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "confirmed"
  },
  {
   "slug": "agility-robotics-churchill-xi-465m-raise-nasdaq-aglt",
@@ -4737,7 +5091,9 @@
   "sources": [
    {
     "title": "Agility Robotics and Churchill Capital Corp XI Announce Expected Gross Capital Raise of Approximately $465 Million and Anticipated Closing of Business Combination (Agility Robotics, 30 Oct 2026)",
-    "url": "https://www.agilityrobotics.com/content/agility-robotics-and-churchill-capital-corp-xi-announce-expected-gross-capital-raise-of-approximately-465-million-and-anticipated-closing-of-business-combination"
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-and-churchill-capital-corp-xi-announce-expected-gross-capital-raise-of-approximately-465-million-and-anticipated-closing-of-business-combination",
+    "primary": true,
+    "accessed": "2026-10-31"
    }
   ],
   "image": {
@@ -4760,7 +5116,8 @@
     "brief": "Illustrates the customer deployments and fleet plans described in the pipeline paragraph.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "why-tesla-optimus-december-reservations-report-is-trending",
@@ -4788,27 +5145,33 @@
   "sources": [
    {
     "title": "Tesla is set to open reservations for Optimus robot later this year, says industry expert (The San Francisco Standard, 30 Oct 2026, updated the same day)",
-    "url": "https://sfstandard.com/2026/10/30/tesla-optimus-robot-waitlist/"
+    "url": "https://sfstandard.com/2026/10/30/tesla-optimus-robot-waitlist/",
+    "accessed": "2026-10-31"
    },
    {
     "title": "Rachyl Jones on X: Tesla opening Optimus reservations in early December, per a source (30 Oct 2026)",
-    "url": "https://x.com/RachylJones/status/2116245209373966437"
+    "url": "https://x.com/RachylJones/status/2116245209373966437",
+    "date": "30 Oct 2026"
    },
    {
     "title": "Robert Scoble on X: Optimus ordering coming in December? (30 Oct 2026)",
-    "url": "https://x.com/Scobleizer/status/2116245742021230930"
+    "url": "https://x.com/Scobleizer/status/2116245742021230930",
+    "date": "30 Oct 2026"
    },
    {
     "title": "Elon Musk on X: reply \"No\" (30 Oct 2026)",
-    "url": "https://x.com/elonmusk/status/2116291272604516401"
+    "url": "https://x.com/elonmusk/status/2116291272604516401",
+    "date": "30 Oct 2026"
    },
    {
     "title": "Elon Musk Shoots Down Report That Optimus Orders Open in December (TeslaNorth, 30 Oct 2026)",
-    "url": "https://teslanorth.com/2026/10/30/elon-optimus-orders-december/"
+    "url": "https://teslanorth.com/2026/10/30/elon-optimus-orders-december/",
+    "accessed": "2026-10-31"
    },
    {
     "title": "X trending story on Musk's reply to the Optimus reservations report (accessed 31 Oct 2026)",
-    "url": "https://x.com/i/trending/2116256042158059557"
+    "url": "https://x.com/i/trending/2116256042158059557",
+    "accessed": "2026-10-31"
    }
   ],
   "image": {
@@ -4831,7 +5194,8 @@
     "brief": "Illustrates the fast-moving social media exchange described in the X posts paragraph.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "reported"
  },
  {
   "slug": "lightberry-lumi-dow-conditional-approval-fcc-covered-list-exemption",
@@ -4856,15 +5220,18 @@
   "sources": [
    {
     "title": "FCC Public Notice DA 26-1181: Conditional Approvals and Covered List exemptions (FCC, 30 Oct 2026)",
-    "url": "https://docs.fcc.gov/public/attachments/DA-26-1181A1.pdf"
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1181A1.pdf",
+    "accessed": "2026-10-31"
    },
    {
     "title": "Lightberry Lumi is the First and Only American Humanoid Robot Company cleared by the U.S. Government (Lightberry, 30 Oct 2026)",
-    "url": "https://lightberry.com/press/dow-approval"
+    "url": "https://lightberry.com/press/dow-approval",
+    "accessed": "2026-10-31"
    },
    {
     "title": "FCC Updates Covered List with Conditional Approvals for UAS and Robotics (fccid.io, 30 Oct 2026)",
-    "url": "https://fccid.io/news/fcc-pshsb-conditional-approvals-covered-list-exemption-da-26-1181"
+    "url": "https://fccid.io/news/fcc-pshsb-conditional-approvals-covered-list-exemption-da-26-1181",
+    "accessed": "2026-10-31"
    }
   ],
   "image": {
@@ -4887,7 +5254,8 @@
     "brief": "Illustrates the plan to replace sensors and the onboard computer described in the conditions paragraph.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "announced"
  },
  {
   "slug": "syndexy-c1-humanoid-first-small-batch-precision-assembly",
@@ -4911,11 +5279,13 @@
   "sources": [
    {
     "title": "SynDexy Delivers First Small Batch of C1 Dexterous Humanoids for Precision Electronics Assembly (Pandaily, 30 Oct 2026)",
-    "url": "https://pandaily.com/syndexy-c1-dexterous-humanoid-robot-first-small-batch-delivery-visuotactile-precision-assembly"
+    "url": "https://pandaily.com/syndexy-c1-dexterous-humanoid-robot-first-small-batch-delivery-visuotactile-precision-assembly",
+    "accessed": "2026-10-31"
    },
    {
     "title": "SynDexy dexterous manipulation humanoid robot, completes first small-batch delivery (Gasgoo, 31 Oct 2026)",
-    "url": "https://autonews.gasgoo.com/articles/news/syndexy-dexterous-manipulation-humanoid-robot-completes-first-small-batch-delivery-2116424707997593601"
+    "url": "https://autonews.gasgoo.com/articles/news/syndexy-dexterous-manipulation-humanoid-robot-completes-first-small-batch-delivery-2116424707997593601",
+    "accessed": "2026-10-31"
    }
   ],
   "image": {
@@ -4938,7 +5308,8 @@
     "brief": "Illustrates the touch-based cable insertion described in the visuotactile paragraph.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "reported"
  },
  {
   "slug": "catch-it-all-unitree-g1-dexterous-hand-catching-research",
@@ -4961,15 +5332,19 @@
   "sources": [
    {
     "title": "Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand (arXiv 2610.39044, submitted 28 Oct 2026)",
-    "url": "https://arxiv.org/abs/2610.39044"
+    "url": "https://arxiv.org/abs/2610.39044",
+    "primary": true,
+    "accessed": "2026-10-31"
    },
    {
     "title": "Catch It All! project page (UC San Diego, accessed 31 Oct 2026)",
-    "url": "https://arth-shukla.github.io/catch-it-all/"
+    "url": "https://arth-shukla.github.io/catch-it-all/",
+    "accessed": "2026-10-31"
    },
    {
     "title": "catch-it-all code repository (GitHub, accessed 31 Oct 2026)",
-    "url": "https://github.com/arth-shukla/catch-it-all"
+    "url": "https://github.com/arth-shukla/catch-it-all",
+    "accessed": "2026-10-31"
    }
   ],
   "image": {
@@ -4992,7 +5367,8 @@
     "brief": "Illustrates the mix of plush, deformable and bouncy test objects described in the results paragraph.",
     "note": "Generic illustration; no people shown."
    }
-  ]
+  ],
+  "evidence_status": "confirmed"
  },
  {
   "slug": "electric-vs-hydraulic-actuators-humanoid-robots",
@@ -5015,11 +5391,14 @@
   "sources": [
    {
     "title": "Boston Dynamics: An Electric New Era for Atlas (blog, April 2024)",
-    "url": "https://bostondynamics.com/blog/electric-new-era-for-atlas/"
+    "url": "https://bostondynamics.com/blog/electric-new-era-for-atlas/",
+    "primary": true,
+    "accessed": "2026-11-03"
    },
    {
     "title": "Schaeffler: Humanoids making humanoids, lighthouse factory in Taicang (press release, 20 Oct 2026)",
-    "url": "https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88222851"
+    "url": "https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88222851",
+    "accessed": "2026-11-03"
    }
   ],
   "image": {
@@ -5032,7 +5411,8 @@
    "ai": true,
    "alt": "Humanoid robots working at assembly stations on a clean, bright factory line (AI-generated image)",
    "note": "Generic illustration; not a photo of any company robot."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "foxconn-humanoid-robots-texas-deployment-gr00t",
@@ -5052,15 +5432,18 @@
   "sources": [
    {
     "title": "Foxconn working on a new tie-up with OpenAI, says there is no AI bubble (CNA / Reuters, 30 Oct 2026)",
-    "url": "https://www.channelnewsasia.com/business/foxconn-working-new-tie-up-openai-says-there-no-ai-bubble-6506396"
+    "url": "https://www.channelnewsasia.com/business/foxconn-working-new-tie-up-openai-says-there-no-ai-bubble-6506396",
+    "accessed": "2026-11-01"
    },
    {
     "title": "Foxconn Working on a New Tie-Up With OpenAI, Says There Is No AI Bubble (US News / Reuters, 30 Oct 2026)",
-    "url": "https://money.usnews.com/investing/news/articles/2026-10-30/foxconn-working-on-a-new-tie-up-with-openai-says-there-is-no-ai-bubble"
+    "url": "https://money.usnews.com/investing/news/articles/2026-10-30/foxconn-working-on-a-new-tie-up-with-openai-says-there-is-no-ai-bubble",
+    "accessed": "2026-11-01"
    },
    {
     "title": "Foxconn in talks on OpenAI AI hardware tie-up (The Straits Times / Reuters, 30 Oct 2026)",
-    "url": "https://www.straitstimes.com/business/foxconn-working-on-a-new-tie-up-with-openai-says-there-is-no-ai-bubble"
+    "url": "https://www.straitstimes.com/business/foxconn-working-on-a-new-tie-up-with-openai-says-there-is-no-ai-bubble",
+    "accessed": "2026-11-01"
    }
   ],
   "image": {
@@ -5073,7 +5456,8 @@
    "ai": true,
    "alt": "Generic humanoid robots at work in a bright factory setting (AI-generated image)",
    "note": "Generic illustration; not a photo of Foxconn's robots or plants. No people shown."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "humanoid-robot-prices-compared-2026",
@@ -5101,31 +5485,41 @@
   "sources": [
    {
     "title": "Unitree Robotics: G1 humanoid robot specifications and price (accessed 2 Nov 2026)",
-    "url": "https://www.unitree.com/g1"
+    "url": "https://www.unitree.com/g1",
+    "primary": true,
+    "accessed": "2026-11-02"
    },
    {
     "title": "Unitree Robotics: H2 humanoid robot specifications and price (accessed 2 Nov 2026)",
-    "url": "https://www.unitree.com/H2"
+    "url": "https://www.unitree.com/H2",
+    "primary": true,
+    "accessed": "2026-11-02"
    },
    {
     "title": "1X Technologies: NEO order page, pricing and specifications (accessed 2 Nov 2026)",
-    "url": "https://www.1x.tech/order"
+    "url": "https://www.1x.tech/order",
+    "accessed": "2026-11-02"
    },
    {
     "title": "AGIBOT Store: A2 Lite product page and price (accessed 2 Nov 2026)",
-    "url": "https://store.agibot.com/products/a2-lite"
+    "url": "https://store.agibot.com/products/a2-lite",
+    "accessed": "2026-11-02"
    },
    {
     "title": "Figure: Introducing Figure 03 (9 Oct 2025)",
-    "url": "https://www.figure.ai/news/introducing-figure-03"
+    "url": "https://www.figure.ai/news/introducing-figure-03",
+    "date": "9 Oct 2025",
+    "primary": true
    },
    {
     "title": "CNBC: Elon Musk says Optimus robot will be the \"biggest product ever\" (10 Oct 2024)",
-    "url": "https://www.cnbc.com/video/2024/10/10/tesla-ceo-elon-musk-robovan.html"
+    "url": "https://www.cnbc.com/video/2024/10/10/tesla-ceo-elon-musk-robovan.html",
+    "date": "10 Oct 2024"
    },
    {
     "title": "IEEE Spectrum: Apptronik Introduces Apollo Humanoid Robot (23 Aug 2023)",
-    "url": "https://spectrum.ieee.org/humanoid-robot"
+    "url": "https://spectrum.ieee.org/humanoid-robot",
+    "date": "23 Aug 2023"
    }
   ],
   "inline_images": [
@@ -5148,7 +5542,8 @@
    "ai": true,
    "alt": "Five differently sized generic humanoid robots standing in a row in a bright showroom, as if lined up for a price comparison (AI-generated image)",
    "note": "Generic illustration; not a photo of any named company's robot or showroom. No people shown."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "mount-tai-robot-challenge-3100-steps",
@@ -5175,11 +5570,13 @@
   "sources": [
    {
     "title": "Euronews: Humanoid robots climb China's Mount Tai in unusual challenge (2 November 2026)",
-    "url": "https://www.euronews.com/video/2026/11/02/humanoid-robots-climb-chinas-mount-tai-in-unusual-challenge"
+    "url": "https://www.euronews.com/video/2026/11/02/humanoid-robots-climb-chinas-mount-tai-in-unusual-challenge",
+    "date": "2 November 2026"
    },
    {
     "title": "CBS News / AFP: Robots race up sacred China mountain, some carrying eggs and watermelons (2 November 2026)",
-    "url": "https://www.cbsnews.com/news/robots-race-china-mountain-eggs-watermelons/"
+    "url": "https://www.cbsnews.com/news/robots-race-china-mountain-eggs-watermelons/",
+    "date": "2 November 2026"
    }
   ],
   "image": {
@@ -5192,7 +5589,8 @@
    "ai": true,
    "alt": "A generic grey humanoid robot climbing weathered stone steps on a misty mountain path between pine trees",
    "note": "Generic AI-generated scene; not a photo of the actual Mount Tai event or any named team's robot."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "xiaomi-humanoid-eight-hour-auto-parts-sorting",
@@ -5214,7 +5612,8 @@
   "sources": [
    {
     "title": "Humanoids Daily: Xiaomi Puts Two Humanoids Through an Eight-Hour Auto-Parts Sorting Trial",
-    "url": "https://www.humanoidsdaily.com/news/xiaomi-humanoids-eight-hour-auto-factory-sorting"
+    "url": "https://www.humanoidsdaily.com/news/xiaomi-humanoids-eight-hour-auto-factory-sorting",
+    "accessed": "2026-11-03"
    }
   ],
   "image": {
@@ -5228,7 +5627,8 @@
    "alt": "Two white humanoid robots sorting metal car parts into grey bins at a factory workstation",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
   },
-  "publish_at": "2026-11-03T20:02:00Z"
+  "publish_at": "2026-11-03T20:02:00Z",
+  "evidence_status": "announced"
  },
  {
   "slug": "figure-03-botq-campus-video-production",
@@ -5251,7 +5651,8 @@
   "sources": [
    {
     "title": "Humanoids Daily: Figure 03 Robots Leave BotQ on Foot, but Production Scale Remains Unclear",
-    "url": "https://www.humanoidsdaily.com/news/figure-03-robots-leave-botq-campus-video"
+    "url": "https://www.humanoidsdaily.com/news/figure-03-robots-leave-botq-campus-video",
+    "accessed": "2026-11-03"
    }
   ],
   "image": {
@@ -5265,7 +5666,8 @@
    "alt": "A line of grey humanoid robots walking out of a factory building onto a campus walkway",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
   },
-  "publish_at": "2026-11-03T20:01:00Z"
+  "publish_at": "2026-11-03T20:01:00Z",
+  "evidence_status": "announced"
  },
  {
   "slug": "agibot-six-g2-robots-convenience-store-livestream",
@@ -5288,7 +5690,8 @@
   "sources": [
    {
     "title": "Humanoids Daily: AGIBOT Tests Six G2 Robots in a 24-Hour Convenience Store Broadcast",
-    "url": "https://www.humanoidsdaily.com/news/agibot-g2-24-hour-convenience-store-livestream"
+    "url": "https://www.humanoidsdaily.com/news/agibot-g2-24-hour-convenience-store-livestream",
+    "accessed": "2026-11-03"
    }
   ],
   "image": {
@@ -5302,7 +5705,8 @@
    "alt": "A wheeled humanoid robot restocking drink shelves in a convenience store with a camera on a tripod",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
   },
-  "publish_at": "2026-11-03T20:00:00Z"
+  "publish_at": "2026-11-03T20:00:00Z",
+  "evidence_status": "announced"
  },
  {
   "slug": "liberai-liber-0-world-action-model-zero-shot",
@@ -5324,19 +5728,23 @@
   "sources": [
    {
     "title": "LiberAI on X: Introducing Liber-0, our World Action Model",
-    "url": "https://x.com/liberai_robot/status/2117803284039905456"
+    "url": "https://x.com/liberai_robot/status/2117803284039905456",
+    "accessed": "2026-11-11"
    },
    {
     "title": "LiberAI: Liber-0 technical blog",
-    "url": "https://www.liberai.com/blog/liber0/"
+    "url": "https://www.liberai.com/blog/liber0/",
+    "accessed": "2026-11-11"
    },
    {
     "title": "ACCESS Newswire: LiberAI Introduces Liber-0 for Zero-Shot Robot Manipulation",
-    "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/liberai-introduces-liber-0-for-zero-shot-robot-manipulation-1245768"
+    "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/liberai-introduces-liber-0-for-zero-shot-robot-manipulation-1245768",
+    "accessed": "2026-11-11"
    },
    {
     "title": "Robotics & Automation News: From human experience to robot action, LiberAI launches Liber-0 world action model",
-    "url": "https://roboticsandautomationnews.com/2026/11/04/from-human-experience-to-robot-action-liberai-launches-liber-0-world-action-model/106378/"
+    "url": "https://roboticsandautomationnews.com/2026/11/04/from-human-experience-to-robot-action-liberai-launches-liber-0-world-action-model/106378/",
+    "accessed": "2026-11-11"
    }
   ],
   "image": {
@@ -5349,7 +5757,8 @@
    "ai": true,
    "alt": "A white dexterous robot hand placing a clear plastic cup on a lab table beside a thin black sensor glove",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "south-korea-kimm-ai-humanoid-data-factory",
@@ -5375,7 +5784,8 @@
   "sources": [
    {
     "title": "Aju Press: South Korea Opens First AI Humanoid Data Factory at KIMM to Train Robots for Real-World Tasks",
-    "url": "https://www.ajupress.com/view/20261103143728182"
+    "url": "https://www.ajupress.com/view/20261103143728182",
+    "accessed": "2026-11-04"
    }
   ],
   "image": {
@@ -5388,7 +5798,8 @@
    "ai": true,
    "alt": "Two white humanoid robots in a lab kitchen, one opening a fridge and one folding laundry, filmed by cameras on tripods",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "what-is-a-vision-language-action-model-robots",
@@ -5413,19 +5824,24 @@
   "sources": [
    {
     "title": "Google DeepMind: RT-2, new model translates vision and language into action (28 Jul 2023)",
-    "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/"
+    "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+    "date": "28 Jul 2023"
    },
    {
     "title": "Google DeepMind: Gemini Robotics brings AI into the physical world (12 Mar 2025)",
-    "url": "https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/"
+    "url": "https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/",
+    "date": "12 Mar 2025"
    },
    {
     "title": "Physical Intelligence: pi0, our first generalist policy (31 Oct 2024)",
-    "url": "https://www.physicalintelligence.company/blog/pi0"
+    "url": "https://www.physicalintelligence.company/blog/pi0",
+    "date": "31 Oct 2024"
    },
    {
     "title": "Figure: Helix, a vision-language-action model for generalist humanoid control (20 Feb 2025)",
-    "url": "https://www.figure.ai/news/helix"
+    "url": "https://www.figure.ai/news/helix",
+    "date": "20 Feb 2025",
+    "primary": true
    }
   ],
   "image": {
@@ -5438,7 +5854,8 @@
    "ai": true,
    "alt": "Extreme close-up of a humanoid robot's dark glass visor (AI-generated image)",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "boston-dynamics-electric-atlas-explained",
@@ -5460,11 +5877,15 @@
   "sources": [
    {
     "title": "Boston Dynamics: An electric new era for Atlas (blog, April 2024)",
-    "url": "https://bostondynamics.com/blog/electric-new-era-for-atlas/"
+    "url": "https://bostondynamics.com/blog/electric-new-era-for-atlas/",
+    "primary": true,
+    "accessed": "2026-11-11"
    },
    {
     "title": "Boston Dynamics: Atlas product page and specifications",
-    "url": "https://bostondynamics.com/atlas/"
+    "url": "https://bostondynamics.com/atlas/",
+    "primary": true,
+    "accessed": "2026-11-11"
    }
   ],
   "image": {
@@ -5477,7 +5898,8 @@
    "ai": true,
    "alt": "Two humanoid robots at a car-parts assembly station with sparks (AI-generated image)",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "unitree-g1-vs-h1-specs-compared",
@@ -5499,11 +5921,15 @@
   "sources": [
    {
     "title": "Unitree: G1 humanoid product page and parameters",
-    "url": "https://www.unitree.com/g1"
+    "url": "https://www.unitree.com/g1",
+    "primary": true,
+    "accessed": "2026-11-09"
    },
    {
     "title": "Unitree: H1 and H1-2 humanoid product page and parameters",
-    "url": "https://www.unitree.com/h1"
+    "url": "https://www.unitree.com/h1",
+    "primary": true,
+    "accessed": "2026-11-09"
    }
   ],
   "image": {
@@ -5516,7 +5942,8 @@
    "ai": true,
    "alt": "Low-angle shot of humanoid robot legs climbing concrete stairs (AI-generated image)",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "1x-neo-home-robot-explained",
@@ -5540,11 +5967,13 @@
   "sources": [
    {
     "title": "1X: Order NEO (prices and deposit) (accessed 20 Nov 2026)",
-    "url": "https://www.1x.tech/order"
+    "url": "https://www.1x.tech/order",
+    "accessed": "2026-11-20"
    },
    {
     "title": "1X: NEO home robot product page (accessed 20 Nov 2026)",
-    "url": "https://www.1x.tech/neo"
+    "url": "https://www.1x.tech/neo",
+    "accessed": "2026-11-20"
    }
   ],
   "image": {
@@ -5557,18 +5986,19 @@
    "ai": true,
    "alt": "Humanoid robot folding towels in a bright living room (AI-generated image)",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "reported"
  },
  {
   "slug": "nvidia-isaac-gr00t-explained",
   "date": "2026-11-09",
-  "updated": "2026-11-09",
+  "updated": "2027-01-01",
   "cat": "Explainers",
   "title": "NVIDIA Isaac GR00T explained: the open models and tools behind many humanoids",
   "seo_title": "NVIDIA Isaac GR00T explained",
   "summary": "GR00T is NVIDIA's family of open humanoid robot foundation models plus simulation and data tools. GR00T N1 launched in March 2025; NVIDIA now lists GR00T 1.7.",
   "body": [
-   "<strong>Short answer:</strong> Isaac GR00T is NVIDIA's platform for humanoid robot developers: a family of open foundation models that turn instructions and camera input into robot actions, plus tools for collecting data, training in simulation and running the result on NVIDIA's Jetson Thor computer. NVIDIA announced GR00T N1, which it called the world's first open humanoid robot foundation model, on 18 March 2025. Its developer page now lists GR00T 1.7 as the latest open vision-language-action model in the family.",
+   "<strong>Short answer:</strong> Isaac GR00T is NVIDIA's platform for humanoid robot developers: a family of open foundation models that turn instructions and camera input into robot actions, plus tools for collecting data, training in simulation and running the result on NVIDIA's Jetson Thor computer. NVIDIA announced GR00T N1, which it called what NVIDIA called the what NVIDIA described as the world's first open humanoid robot foundation model, on 18 March 2025. Its developer page now lists GR00T 1.7 as the latest open vision-language-action model in the family.",
    "<strong>How the model works.</strong> NVIDIA said GR00T N1 uses a dual-system design. \"System 2\" is a slower vision-language model that reasons about the scene and the instruction and plans actions. \"System 1\" is a fast action model that turns the plan into precise, continuous movements, and NVIDIA said it was trained on human demonstration data and a large amount of synthetic data. Figure's Helix uses a similar split; see <a href=\"what-is-a-vision-language-action-model-robots.html\">what is a VLA model</a>.",
    "<strong>GR00T 1.7.</strong> According to NVIDIA's developer page, GR00T 1.7 is a 3-billion-parameter model with a Cosmos backend and a commercial licence, available on GitHub, Hugging Face and the LeRobot library. NVIDIA says it can run on Jetson Thor at 25 Hz using TensorRT with NVFP4 quantisation.",
    "<strong>The workflow.</strong> NVIDIA describes three steps: capture demonstrations by teleoperation in simulation or on a real robot; post-train GR00T on real or simulated demonstrations and evaluate in Isaac Lab-Arena; then deploy the trained policy on Jetson Thor for on-robot inference. It also offers a GR00T-Ready evaluation for robot makers and a Halos safety offering for humanoids.",
@@ -5578,11 +6008,15 @@
   "sources": [
    {
     "title": "NVIDIA Newsroom: NVIDIA announces Isaac GR00T N1, the world's first open humanoid robot foundation model (18 Mar 2025)",
-    "url": "https://nvidianews.nvidia.com/news/nvidia-isaac-gr00t-n1-open-humanoid-robot-foundation-model-simulation-frameworks"
+    "url": "https://nvidianews.nvidia.com/news/nvidia-isaac-gr00t-n1-open-humanoid-robot-foundation-model-simulation-frameworks",
+    "date": "18 Mar 2025",
+    "primary": true
    },
    {
     "title": "NVIDIA Developer: Isaac GR00T",
-    "url": "https://developer.nvidia.com/isaac/gr00t"
+    "url": "https://developer.nvidia.com/isaac/gr00t",
+    "primary": true,
+    "accessed": "2027-01-01"
    }
   ],
   "image": {
@@ -5595,7 +6029,8 @@
    "ai": true,
    "alt": "White humanoid robot inspecting cables under a raised data centre floor with a flashlight (AI-generated image)",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "how-humanoid-robots-learn-teleoperation-simulation",
@@ -5619,31 +6054,42 @@
   "sources": [
    {
     "title": "Figure: Helix, a vision-language-action model for generalist humanoid control (20 Feb 2025)",
-    "url": "https://www.figure.ai/news/helix"
+    "url": "https://www.figure.ai/news/helix",
+    "date": "20 Feb 2025",
+    "primary": true
    },
    {
     "title": "Google DeepMind: RT-2, new model translates vision and language into action (28 Jul 2023)",
-    "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/"
+    "url": "https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+    "date": "28 Jul 2023"
    },
    {
     "title": "Physical Intelligence: pi0, our first generalist policy (31 Oct 2024)",
-    "url": "https://www.physicalintelligence.company/blog/pi0"
+    "url": "https://www.physicalintelligence.company/blog/pi0",
+    "date": "31 Oct 2024"
    },
    {
     "title": "1X: NEO home robot product page",
-    "url": "https://www.1x.tech/neo"
+    "url": "https://www.1x.tech/neo",
+    "accessed": "2026-11-09"
    },
    {
     "title": "NVIDIA Developer: Isaac GR00T",
-    "url": "https://developer.nvidia.com/isaac/gr00t"
+    "url": "https://developer.nvidia.com/isaac/gr00t",
+    "primary": true,
+    "accessed": "2026-11-09"
    },
    {
     "title": "NVIDIA Newsroom: NVIDIA announces Isaac GR00T N1 (18 Mar 2025)",
-    "url": "https://nvidianews.nvidia.com/news/nvidia-isaac-gr00t-n1-open-humanoid-robot-foundation-model-simulation-frameworks"
+    "url": "https://nvidianews.nvidia.com/news/nvidia-isaac-gr00t-n1-open-humanoid-robot-foundation-model-simulation-frameworks",
+    "date": "18 Mar 2025",
+    "primary": true
    },
    {
     "title": "Boston Dynamics: Atlas product page",
-    "url": "https://bostondynamics.com/atlas/"
+    "url": "https://bostondynamics.com/atlas/",
+    "primary": true,
+    "accessed": "2026-11-09"
    }
   ],
   "image": {
@@ -5656,7 +6102,8 @@
    "ai": true,
    "alt": "Engineer seen from behind adjusting a humanoid robot on a lab test stand (AI-generated image)",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "humanoid-robot-degrees-of-freedom-explained",
@@ -5676,19 +6123,27 @@
   "sources": [
    {
     "title": "Unitree: G1 humanoid product page and parameters",
-    "url": "https://www.unitree.com/g1"
+    "url": "https://www.unitree.com/g1",
+    "primary": true,
+    "accessed": "2026-11-09"
    },
    {
     "title": "Unitree: H1 and H1-2 humanoid product page and parameters",
-    "url": "https://www.unitree.com/h1"
+    "url": "https://www.unitree.com/h1",
+    "primary": true,
+    "accessed": "2026-11-09"
    },
    {
     "title": "Boston Dynamics: Atlas product page and specifications",
-    "url": "https://bostondynamics.com/atlas/"
+    "url": "https://bostondynamics.com/atlas/",
+    "primary": true,
+    "accessed": "2026-11-09"
    },
    {
     "title": "Figure: Helix, a vision-language-action model for generalist humanoid control (20 Feb 2025)",
-    "url": "https://www.figure.ai/news/helix"
+    "url": "https://www.figure.ai/news/helix",
+    "date": "20 Feb 2025",
+    "primary": true
    }
   ],
   "image": {
@@ -5701,7 +6156,8 @@
    "ai": true,
    "alt": "Close-up of a scuffed humanoid robot hand threading a needle through dark fabric (AI-generated image)",
    "note": "Generic AI-generated scene; not a photo of the actual event, product or any named company's hardware."
-  }
+  },
+  "evidence_status": "announced"
  },
  {
   "slug": "nvidia-motionbricks-open-source-real-time-motion-model-unitree-g1-soma",
@@ -5724,15 +6180,18 @@
   "sources": [
    {
     "title": "TAAFT Research on X: NVIDIA open-sourced MotionBricks, a real-time motion model for animated characters and humanoid robots",
-    "url": "https://x.com/TAAFTResearch/status/2124103919928291723"
+    "url": "https://x.com/TAAFTResearch/status/2124103919928291723",
+    "accessed": "2026-11-21"
    },
    {
     "title": "MotionBricks project page (NVIDIA Research, SIGGRAPH 2026)",
-    "url": "https://nvlabs.github.io/motionbricks/"
+    "url": "https://nvlabs.github.io/motionbricks/",
+    "accessed": "2026-11-21"
    },
    {
     "title": "NVlabs/motionbricks on GitHub",
-    "url": "https://github.com/NVlabs/motionbricks"
+    "url": "https://github.com/NVlabs/motionbricks",
+    "accessed": "2026-11-21"
    }
   ],
   "image": {
@@ -5754,7 +6213,8 @@
     "approved_by": "Daily news brief 2026-11-21: image bank first"
    }
   },
-  "seo_title": "NVIDIA just open-sourced the motion engine behind its humanoid stack, and it runs a Unitree G1 in real time"
+  "seo_title": "NVIDIA just open-sourced the motion engine behind its humanoid stack, and it runs a Unitree G1 in real time",
+  "evidence_status": "reported"
  },
  {
   "slug": "foundation-phantom-mkii-humanoid-200-lb-payload-ip67-cortex-ii-military",
@@ -5778,15 +6238,18 @@
   "sources": [
    {
     "title": "OpenEye Comms on X: US firm unveils Phantom MKII battlefield humanoid robot with bigger payload, tougher build",
-    "url": "https://x.com/OpenEyeComms/status/2124073420132384779"
+    "url": "https://x.com/OpenEyeComms/status/2124073420132384779",
+    "accessed": "2026-11-21"
    },
    {
     "title": "Foundation: Phantom MKII",
-    "url": "https://foundation.bot/phantom"
+    "url": "https://foundation.bot/phantom",
+    "accessed": "2026-11-21"
    },
    {
     "title": "Interesting Engineering: US firm unveils Phantom MKII battlefield humanoid robot with bigger payload, tougher build",
-    "url": "https://interestingengineering.com/ai-robotics/us-foundation-phantom-mkii-humanoid-robot"
+    "url": "https://interestingengineering.com/ai-robotics/us-foundation-phantom-mkii-humanoid-robot",
+    "accessed": "2026-11-21"
    }
   ],
   "image": {
@@ -5808,6 +6271,7 @@
     "approved_by": "Daily news brief 2026-11-21: image bank first"
    }
   },
-  "seo_title": "This humanoid carries 200 pounds through rain and snow, and its maker won't rule out arming it"
+  "seo_title": "This humanoid carries 200 pounds through rain and snow, and its maker won't rule out arming it",
+  "evidence_status": "reported"
  }
 ]
