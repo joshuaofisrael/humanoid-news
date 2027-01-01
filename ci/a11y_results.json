@@ -1,0 +1,25 @@
+[
+  {
+    "path": "/",
+    "violations": [],
+    "count": 0
+  },
+  {
+    "path": "/privacy.html",
+    "violations": [],
+    "count": 0
+  },
+  {
+    "path": "/news/nvidia-isaac-gr00t-explained.html",
+    "violations": [
+      {
+        "id": "landmark-complementary-is-top-level",
+        "impact": "moderate",
+        "description": "Ensure the complementary landmark or aside is at top level",
+        "nodes": 4,
+        "help": "Aside should not be contained in another landmark"
+      }
+    ],
+    "count": 1
+  }
+]
